@@ -5,19 +5,22 @@
  "voice": {
   "lines": [
    {
-    "text": "This GTA 6 money glitch is blowing up. Use it before it's patched."
+    "text": "The GTA 6 money glitch everyone's using. Here's exactly where to go."
    },
    {
-    "text": "Fill a stash bag with marked bills or jewelry."
+    "text": "Head to the red Apollo Aggregates warehouse, just east of Hamlet."
    },
    {
-    "text": "Crouch and drop the bag. Don't move, just turn the camera."
+    "text": "Loot the two teddy bear vans there. Switch characters, or drive off and come back, and they refill."
    },
    {
-    "text": "Pick it back up. The bag's value gets added again. Repeat."
+    "text": "Now crouch, drop your bag, turn only the camera, and pick it back up. The value stacks."
    },
    {
-    "text": "Stuck? Switch characters or reload. Did it work? Follow for more GTA 6 tips."
+    "text": "Fill your car with bags, then sell it all to Tyrone in Chapter 3."
+   },
+   {
+    "text": "Farm from Chapter 2, since Chapter 1 cash gets wiped. Did it work? Follow for more GTA 6 tips."
    }
   ]
  },
@@ -26,45 +29,54 @@
    "kind": "title",
    "kicker": "GTA 6 MONEY GLITCH",
    "text": [
-    "DUPLICATE",
-    "*YOUR CASH*"
+    "EXACTLY WHERE",
+    "*TO GO*"
    ],
    "sub": "Before it's patched"
   },
   {
    "kind": "item",
    "badge": "1",
-   "label": "FILL A BAG",
-   "big": "*STASH BAG*",
-   "sub": "marked bills or jewelry",
-   "note": "Source: PC Gamer, Game Rant, ComicBook"
+   "label": "GO HERE",
+   "big": "*APOLLO AGGREGATES*",
+   "sub": "Red warehouse east of Hamlet",
+   "note": "Source: GameSpot, AlcastHQ, Sportskeeda"
   },
   {
    "kind": "item",
    "badge": "2",
-   "label": "DROP IT",
-   "cards": [
-    [
-     "CROUCH",
-     "FIRST"
-    ],
-    [
-     "DROP",
-     "THE BAG"
-    ],
-    [
-     "CAMERA",
-     "TURN ONLY",
-     true
-    ]
-   ]
+   "label": "LOOT",
+   "big": "*TEDDY BEAR VANS*",
+   "sub": "Switch characters to refill"
   },
   {
    "kind": "item",
    "badge": "3",
-   "label": "PICK IT UP",
-   "big": "*VALUE ADDED*",
-   "sub": "Repeat it"
+   "label": "DUPLICATE",
+   "cards": [
+    [
+     "CROUCH",
+     "DROP BAG"
+    ],
+    [
+     "CAMERA",
+     "TURN ONLY"
+    ],
+    [
+     "PICK UP",
+     "STACKS",
+     true
+    ]
+   ],
+   "note": "Source: PC Gamer, Game Rant"
+  },
+  {
+   "kind": "item",
+   "badge": "$",
+   "label": "SELL",
+   "big": "*TYRONE*",
+   "sub": "Whole stash at once, Chapter 3",
+   "note": "Source: GTABoom, AlcastHQ"
   },
   {
    "kind": "cta",
@@ -72,7 +84,7 @@
     "DID IT",
     "*WORK?*"
    ],
-   "sub": "Stuck? Switch characters or reload"
+   "sub": "Farm from Chapter 2 on"
   }
  ]
 }
