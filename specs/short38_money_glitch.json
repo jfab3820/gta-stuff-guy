@@ -1,0 +1,78 @@
+{
+ "title": "short38_money_glitch",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "This GTA 6 money glitch is blowing up. Use it before it's patched."
+   },
+   {
+    "text": "Fill a stash bag with marked bills or jewelry."
+   },
+   {
+    "text": "Crouch and drop the bag. Don't move, just turn the camera."
+   },
+   {
+    "text": "Pick it back up. The bag's value gets added again. Repeat."
+   },
+   {
+    "text": "Stuck? Switch characters or reload. Did it work? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MONEY GLITCH",
+   "text": [
+    "DUPLICATE",
+    "*YOUR CASH*"
+   ],
+   "sub": "Before it's patched"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "FILL A BAG",
+   "big": "*STASH BAG*",
+   "sub": "marked bills or jewelry",
+   "note": "Source: PC Gamer, Game Rant, ComicBook"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "DROP IT",
+   "cards": [
+    [
+     "CROUCH",
+     "FIRST"
+    ],
+    [
+     "DROP",
+     "THE BAG"
+    ],
+    [
+     "CAMERA",
+     "TURN ONLY",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "PICK IT UP",
+   "big": "*VALUE ADDED*",
+   "sub": "Repeat it"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "DID IT",
+    "*WORK?*"
+   ],
+   "sub": "Stuck? Switch characters or reload"
+  }
+ ]
+}
