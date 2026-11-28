@@ -1,2 +1,15 @@
-{"date":"2026-11-28","status":"drafted 3:10 PM CT, publishes immediately on Johnathan's yes",
- "drafts":[{"id":"short38_money_glitch","uploadId":"dabccc94-ab29-4404-93d1-eeed5a1b0d3c","postId":"b5a2f523-9cdb-4d0a-bcda-6ca5674ff82b","revision":"3a698a37","publicationId":"f095fff3-feed-4b07-8098-846212dd4ea8","publishAt":null}]}
+{
+ "date": "2026-11-28",
+ "status": "v2 drafted ~3:45 PM CT, publishes immediately on Johnathan's yes",
+ "drafts": [
+  {
+   "id": "short38_money_glitch",
+   "uploadId": "06a89953-f35a-4cba-b3f5-b88acbf79dd3",
+   "postId": "b5a2f523-9cdb-4d0a-bcda-6ca5674ff82b",
+   "revision": "5bfb390a",
+   "publicationId": "f095fff3-feed-4b07-8098-846212dd4ea8",
+   "publishAt": null,
+   "version": "v2 with location"
+  }
+ ]
+}
