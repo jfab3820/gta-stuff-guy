@@ -71,9 +71,9 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 
 | Short | Claims | Sources | Status |
 | --- | --- | --- | --- |
-| 39 Fences | Marked bills must be fenced before spending; Brian, Donnie, Dunk are drop-off fences; Yasmani (Ch 3) pays most for jewelry and marked bills, cash on the spot | PC Gamer, Beebom, KeenGamer, games.gg, Metaforge | drafted |
-| 40 Gun limit | About 2 sidearms + 2 long guns (guides; Rockstar confirmed a limit); Ammu-Nation stock grows as you buy; extras go to trunk or weapon locker | games.gg, Insider Gaming, Dexerto, allthings.how | drafted |
-| 41 Lose the cops | Break line of sight, clear the red icons (car, outfit), leave the red search zone; same look re-triggers | KeenGamer, AlcastHQ, Beebom, Gfinity | drafted |
+| 39 Fences | Marked bills must be fenced before spending; Brian, Donnie, Dunk are drop-off fences; Yasmani (Ch 3) pays most for jewelry and marked bills, cash on the spot | PC Gamer, Beebom, KeenGamer, games.gg, Metaforge | posted |
+| 40 Gun limit | About 2 sidearms + 2 long guns (guides; Rockstar confirmed a limit); Ammu-Nation stock grows as you buy; extras go to trunk or weapon locker | games.gg, Insider Gaming, Dexerto, allthings.how | posted |
+| 41 Lose the cops | Break line of sight, clear the red icons (car, outfit), leave the red search zone; same look re-triggers | KeenGamer, AlcastHQ, Beebom, Gfinity | posted |
 
 Atlas posted: free Leonida map (Nov 20), bank vault jobs (Nov 24), key cloner (Nov 25), radio on foot, next mission, photo mode, Bret hunting (Nov 26-29).
 
