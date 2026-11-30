@@ -1,0 +1,78 @@
+{
+ "title": "short41_lose_cops",
+ "renderer": "motion",
+ "theme": "ocean",
+ "voice": {
+  "lines": [
+   {
+    "text": "Can't shake the cops in GTA 6? Do it in this order."
+   },
+   {
+    "text": "First, break line of sight. Use alleys and cover."
+   },
+   {
+    "text": "Then clear the red icons under your stars. Ditch the car, change your outfit."
+   },
+   {
+    "text": "Last, get out of the red search zone. Come back looking the same and they're on you again."
+   },
+   {
+    "text": "Still getting caught? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 HOW-TO",
+   "text": [
+    "LOSE THE",
+    "*COPS*"
+   ],
+   "sub": "Do it in this order"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "FIRST",
+   "big": "*BREAK SIGHT*",
+   "sub": "Alleys and cover",
+   "note": "Source: KeenGamer, AlcastHQ, Beebom"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "THEN",
+   "cards": [
+    [
+     "RED ICONS",
+     "CLEAR THEM"
+    ],
+    [
+     "CAR",
+     "DITCH IT"
+    ],
+    [
+     "OUTFIT",
+     "CHANGE IT",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "LAST",
+   "big": "*LEAVE THE ZONE*",
+   "sub": "Don't come back looking the same"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "STILL",
+    "*CAUGHT?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

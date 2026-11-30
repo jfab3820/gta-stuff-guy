@@ -1,0 +1,79 @@
+{
+ "title": "short39_fences",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "Selling stolen stuff in GTA 6? Don't sell to the first fence you find."
+   },
+   {
+    "text": "Marked bills have to be fenced before you can spend them."
+   },
+   {
+    "text": "Early on, Brian, Donnie and Dunk take drop-offs, and the money comes later."
+   },
+   {
+    "text": "From Chapter 3, Yasmani pays most for jewelry and marked bills, and pays on the spot."
+   },
+   {
+    "text": "Who's your go-to fence? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MONEY",
+   "text": [
+    "WHO PAYS",
+    "*THE MOST?*"
+   ],
+   "sub": "For your stolen stuff"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "MARKED BILLS",
+   "big": "*FENCE THEM*",
+   "sub": "before you can spend them",
+   "note": "Source: PC Gamer, Beebom, KeenGamer"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "EARLY",
+   "cards": [
+    [
+     "BRIAN",
+     "DROP-OFF"
+    ],
+    [
+     "DONNIE",
+     "DROP-OFF"
+    ],
+    [
+     "DUNK",
+     "DROP-OFF",
+     true
+    ]
+   ],
+   "sub": "Money comes later"
+  },
+  {
+   "kind": "item",
+   "badge": "$",
+   "label": "CHAPTER 3",
+   "big": "*YASMANI*",
+   "sub": "Jewelry and marked bills, cash now"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "YOUR GO-TO",
+    "*FENCE?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "title": "short40_gun_limit",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {
+    "text": "In GTA 6, you can't carry every gun anymore."
+   },
+   {
+    "text": "Guides say the limit is two sidearms and two long guns."
+   },
+   {
+    "text": "Buy them at Ammu-Nation. The more you buy, the more it stocks."
+   },
+   {
+    "text": "Extra guns go to your car's trunk or the Ammu-Nation weapon locker."
+   },
+   {
+    "text": "What's in your loadout? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 WARNING",
+   "text": [
+    "GUN",
+    "*LIMIT*"
+   ],
+   "sub": "You can't carry everything"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "CARRY",
+   "cards": [
+    [
+     "SIDEARMS",
+     "2"
+    ],
+    [
+     "LONG GUNS",
+     "2",
+     true
+    ]
+   ],
+   "note": "Source: games.gg, Insider Gaming, Dexerto"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "BUY",
+   "big": "*AMMU-NATION*",
+   "sub": "Buy more, unlock more"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "EXTRAS GO TO",
+   "cards": [
+    [
+     "CAR TRUNK",
+     "YES"
+    ],
+    [
+     "WEAPON LOCKER",
+     "YES",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "YOUR",
+    "*LOADOUT?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}
