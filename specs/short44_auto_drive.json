@@ -1,0 +1,83 @@
+{
+ "title": "short44_auto_drive",
+ "renderer": "motion",
+ "theme": "neon",
+ "voice": {
+  "lines": [
+   {
+    "text": "Tired of driving in GTA 6? Let the car drive itself."
+   },
+   {
+    "text": "Get in a car and set a waypoint first."
+   },
+   {
+    "text": "Hold down on the D-pad, then press Options or Menu for the cinematic camera."
+   },
+   {
+    "text": "Hold Circle or B, and you're on autopilot. Use the triggers to change speed."
+   },
+   {
+    "text": "Do you drive or ride? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 HOW-TO",
+   "text": [
+    "AUTO",
+    "*DRIVE*"
+   ],
+   "sub": "Let the car drive itself"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "FIRST",
+   "big": "*SET A WAYPOINT*",
+   "sub": "and get in a car",
+   "note": "Source: Beebom, GamerBlurb, xboxplay"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "CAMERA",
+   "cards": [
+    [
+     "HOLD",
+     "D-PAD DOWN"
+    ],
+    [
+     "PRESS",
+     "OPTIONS/MENU",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "GO",
+   "cards": [
+    [
+     "HOLD",
+     "CIRCLE / B"
+    ],
+    [
+     "SPEED",
+     "TRIGGERS",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "DRIVE OR",
+    "*RIDE?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

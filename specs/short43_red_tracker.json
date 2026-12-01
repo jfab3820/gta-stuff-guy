@@ -1,0 +1,74 @@
+{
+ "title": "short43_red_tracker",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {
+    "text": "Stole a car with a red tracker in GTA 6? Don't slow down."
+   },
+   {
+    "text": "Guides say if you drive too slowly, the cops get your location."
+   },
+   {
+    "text": "You can't register it or keep it. Red tracker cars aren't yours to own."
+   },
+   {
+    "text": "Take it to Randy in Chapter 3. After that, Pay 'n' Spray buys them too."
+   },
+   {
+    "text": "Ever been caught by one? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 WARNING",
+   "text": [
+    "RED",
+    "*TRACKER?*"
+   ],
+   "sub": "Don't slow down"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "DRIVE SLOW",
+   "big": "*COPS FIND YOU*",
+   "sub": "your location goes out",
+   "note": "Source: Shacknews, games.gg, Player.one"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "YOU CAN'T",
+   "cards": [
+    [
+     "REGISTER IT",
+     "NO"
+    ],
+    [
+     "KEEP IT",
+     "NO",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "$",
+   "label": "SELL TO",
+   "big": "*RANDY*",
+   "sub": "Then Pay 'n' Spray buys them too"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "EVER BEEN",
+    "*CAUGHT?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

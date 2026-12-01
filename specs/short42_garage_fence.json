@@ -1,0 +1,83 @@
+{
+ "title": "short42_garage_fence",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "Tired of driving to fences in GTA 6? Let them come to you."
+   },
+   {
+    "text": "In Chapter 3, finish Yasmani's two Payday Loan jobs."
+   },
+   {
+    "text": "Then leave stolen goods in your garage, and pick which fence collects."
+   },
+   {
+    "text": "It costs an extra fee, but it saves the drive. Your partner can sell too, for less."
+   },
+   {
+    "text": "Worth the fee? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MONEY",
+   "text": [
+    "SELL FROM",
+    "*YOUR GARAGE*"
+   ],
+   "sub": "No drive to the fence"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "UNLOCK",
+   "big": "*PAYDAY LOAN JOBS*",
+   "sub": "Two for Yasmani, Chapter 3",
+   "note": "Source: PC Gamer, KeenGamer, Beebom"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "THEN",
+   "cards": [
+    [
+     "DROP GOODS",
+     "GARAGE"
+    ],
+    [
+     "PICK",
+     "A FENCE",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "$",
+   "label": "THE CATCH",
+   "cards": [
+    [
+     "GARAGE PICKUP",
+     "FEE"
+    ],
+    [
+     "PARTNER SELLS",
+     "LESS",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "WORTH",
+    "*THE FEE?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}
