@@ -71,9 +71,9 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 
 | Short | Claims | Sources | Status |
 | --- | --- | --- | --- |
-| 42 Garage fence | After Yasmani's two Payday Loan jobs (Ch 3), leave goods in a garage and pick a fence; extra fee; partner sales pay less | PC Gamer, KeenGamer, Beebom | drafted |
-| 43 Red tracker | Driving slowly sends cops your location (guides); can't register or keep; Randy, then Pay 'n' Spray buys them | Shacknews, games.gg, Player.one, xboxplay | drafted |
-| 44 Auto drive | Waypoint, hold D-pad down, Options/Menu for cinematic camera, hold Circle/B; triggers change speed | Beebom, GamerBlurb, xboxplay | drafted (remake of the 0-view host Short's tip in the motion look) |
+| 42 Garage fence | After Yasmani's two Payday Loan jobs (Ch 3), leave goods in a garage and pick a fence; extra fee; partner sales pay less | PC Gamer, KeenGamer, Beebom | posted |
+| 43 Red tracker | Driving slowly sends cops your location (guides); can't register or keep; Randy, then Pay 'n' Spray buys them | Shacknews, games.gg, Player.one, xboxplay | posted |
+| 44 Auto drive | Waypoint, hold D-pad down, Options/Menu for cinematic camera, hold Circle/B; triggers change speed | Beebom, GamerBlurb, xboxplay | posted (remake of the 0-view host Short's tip in the motion look) |
 
 ## Tuesday Dec 1 (facts checked Nov 30)
 
