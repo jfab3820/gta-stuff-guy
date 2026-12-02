@@ -1,0 +1,74 @@
+{
+ "title": "short45_mission_cash",
+ "renderer": "motion",
+ "theme": "sunset",
+ "voice": {
+  "lines": [
+   {
+    "text": "Next mission won't start in GTA 6? It's probably your bank account."
+   },
+   {
+    "text": "Rockstar says missions alone won't pay enough to move the story."
+   },
+   {
+    "text": "Some story missions wait until you've earned more cash."
+   },
+   {
+    "text": "And stolen loot doesn't count until you fence it."
+   },
+   {
+    "text": "Stuck right now? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 SECRETS",
+   "text": [
+    "MISSION",
+    "*WON'T START?*"
+   ],
+   "sub": "Check your bank account"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "ROCKSTAR SAYS",
+   "big": "*MISSIONS ALONE*",
+   "sub": "won't pay for the story",
+   "note": "Source: Famitsu via Notebookcheck, GamesRadar, Beebom"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "SOME MISSIONS",
+   "big": "*NEED MORE CASH*",
+   "sub": "Earn it, then they start"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "STOLEN LOOT",
+   "cards": [
+    [
+     "FENCE IT",
+     "FIRST"
+    ],
+    [
+     "THEN",
+     "IT COUNTS",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "STUCK",
+    "*RIGHT NOW?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

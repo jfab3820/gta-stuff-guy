@@ -1,0 +1,74 @@
+{
+ "title": "short46_zombix_motion",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {
+    "text": "Zombix not healing you in GTA 6? Here's why."
+   },
+   {
+    "text": "Take pills back to back and you build up a tolerance."
+   },
+   {
+    "text": "Each extra dose heals you less than the last."
+   },
+   {
+    "text": "So get to cover first, then heal. And stock up before big fights."
+   },
+   {
+    "text": "Did you know this one? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 WARNING",
+   "text": [
+    "ZOMBIX NOT",
+    "*HEALING?*"
+   ],
+   "sub": "Here's why"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "BACK TO BACK",
+   "big": "*TOLERANCE*",
+   "sub": "builds up fast",
+   "note": "Source: games.gg, xboxplay, Beebom"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "EACH DOSE",
+   "big": "*HEALS LESS*",
+   "sub": "than the last"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "INSTEAD",
+   "cards": [
+    [
+     "COVER",
+     "FIRST"
+    ],
+    [
+     "SUPPLIES",
+     "STOCK UP",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "DID YOU",
+    "*KNOW THIS?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

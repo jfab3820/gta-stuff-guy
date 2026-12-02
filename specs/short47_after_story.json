@@ -1,0 +1,65 @@
+{
+ "title": "short47_after_story",
+ "renderer": "motion",
+ "theme": "ocean",
+ "voice": {
+  "lines": [
+   {
+    "text": "What happens after you beat GTA 6? No spoilers."
+   },
+   {
+    "text": "After the finale, the game sends you back to right before you chose to end the story."
+   },
+   {
+    "text": "You keep all of Leonida to finish side stuff and explore."
+   },
+   {
+    "text": "And the final mission stays on the map, so you can try for a different ending."
+   },
+   {
+    "text": "Which ending did you get? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "NO SPOILERS",
+   "text": [
+    "AFTER YOU",
+    "*BEAT IT*"
+   ],
+   "sub": "What happens next"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "AFTER THE FINALE",
+   "big": "*BACK IN TIME*",
+   "sub": "to right before the final choice",
+   "note": "Source: Kotaku, Ayther"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "THEN",
+   "big": "*KEEP PLAYING*",
+   "sub": "Finish side content and explore"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "FINAL MISSION",
+   "big": "*STAYS ON THE MAP*",
+   "sub": "Try for a different ending"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "WHICH",
+    "*ENDING?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

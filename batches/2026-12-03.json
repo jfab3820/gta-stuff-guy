@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-03",
+ "shorts": [
+  {
+   "id": "short45_mission_cash",
+   "spec": "specs/short45_mission_cash.json",
+   "slot": "12:30",
+   "title": "GTA 6: Why Your Next Mission Won't Start",
+   "description": "Rockstar says GTA 6 missions alone won't pay for the story, so some missions wait until you've earned more cash. Stolen loot only counts once it's fenced.\nStuck right now? #gta6 #gtavi #shorts",
+   "tags": [
+    "GTA 6",
+    "GTA VI",
+    "Grand Theft Auto VI",
+    "GTA 6 tips",
+    "GTA 6 guide",
+    "GTA 6 missions",
+    "GTA 6 next mission",
+    "GTA 6 money",
+    "GTA 6 stuck",
+    "GTA 6 story"
+   ]
+  },
+  {
+   "id": "short46_zombix_motion",
+   "spec": "specs/short46_zombix_motion.json",
+   "slot": "16:30",
+   "title": "GTA 6: Why Zombix Stops Healing You",
+   "description": "Taking Zombix back to back in GTA 6 builds a tolerance, so each dose heals less. Get to cover first and stock up before big fights.\nDid you know this one? #gta6 #gtavi #shorts",
+   "tags": [
+    "GTA 6",
+    "GTA VI",
+    "Grand Theft Auto VI",
+    "GTA 6 tips",
+    "GTA 6 guide",
+    "GTA 6 Zombix",
+    "GTA 6 how to heal",
+    "GTA 6 health",
+    "GTA 6 warning",
+    "GTA 6 combat tips"
+   ]
+  },
+  {
+   "id": "short47_after_story",
+   "spec": "specs/short47_after_story.json",
+   "slot": "19:30",
+   "title": "GTA 6: What Happens After You Beat It",
+   "description": "No spoilers: after the GTA 6 finale you go back to right before the final choice, keep playing, and the last mission stays on the map for a different ending.\nWhich ending did you get? #gta6 #gtavi #shorts",
+   "tags": [
+    "GTA 6",
+    "GTA VI",
+    "Grand Theft Auto VI",
+    "GTA 6 tips",
+    "GTA 6 guide",
+    "GTA 6 ending",
+    "GTA 6 after story",
+    "GTA 6 endings",
+    "GTA 6 free roam",
+    "GTA 6 no spoilers"
+   ]
+  }
+ ]
+}
