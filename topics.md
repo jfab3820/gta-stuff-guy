@@ -71,9 +71,9 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 
 | Short | Claims | Sources | Status |
 | --- | --- | --- | --- |
-| 45 Mission cash | Missions alone won't pay for the story; some missions wait until you've earned more cash; stolen loot counts only once fenced | Famitsu via Notebookcheck, GamesRadar, Beebom | drafted |
-| 46 Zombix | Back-to-back Zombix builds tolerance, so each dose heals less | games.gg, xboxplay, Beebom | drafted |
-| 47 After story | After the finale you return to right before the final choice, keep playing, and the last mission stays on the map for the other ending | Kotaku, Ayther | drafted. Cut: Brian and Donnie closing after the credits (unverified) |
+| 45 Mission cash | Missions alone won't pay for the story; some missions wait until you've earned more cash; stolen loot counts only once fenced | Famitsu via Notebookcheck, GamesRadar, Beebom | posted |
+| 46 Zombix | Back-to-back Zombix builds tolerance, so each dose heals less | games.gg, xboxplay, Beebom | posted |
+| 47 After story | After the finale you return to right before the final choice, keep playing, and the last mission stays on the map for the other ending | Kotaku, Ayther | posted. Cut: Brian and Donnie closing after the credits (unverified) |
 
 ## Wednesday Dec 2 (facts checked Dec 1)
 
