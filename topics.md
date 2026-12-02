@@ -67,6 +67,14 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Thursday Dec 3 (facts checked Dec 2)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 45 Mission cash | Missions alone won't pay for the story; some missions wait until you've earned more cash; stolen loot counts only once fenced | Famitsu via Notebookcheck, GamesRadar, Beebom | drafted |
+| 46 Zombix | Back-to-back Zombix builds tolerance, so each dose heals less | games.gg, xboxplay, Beebom | drafted |
+| 47 After story | After the finale you return to right before the final choice, keep playing, and the last mission stays on the map for the other ending | Kotaku, Ayther | drafted. Cut: Brian and Donnie closing after the credits (unverified) |
+
 ## Wednesday Dec 2 (facts checked Dec 1)
 
 | Short | Claims | Sources | Status |
