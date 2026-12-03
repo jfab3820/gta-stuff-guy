@@ -71,9 +71,9 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 
 | Short | Claims | Sources | Status |
 | --- | --- | --- | --- |
-| 48 Bank cash | Cash you carry is lost if wasted or busted; bank balance is safe; deposit at an ATM | PC Gamer, GTABase, Beebom, gamesfuze (Rob Nelson quoted) | drafted. Cut: $20K carry cap, home stash, no in-app deposit (sources disagree or single) |
-| 49 Flip car | Exit (Triangle/Y), stand at the side, hold Square/X to push it over; uses stamina; no repair | VGC, Beebom, games.gg, KeenGamer, GamerBlurb | drafted. Cut: which vehicles it works on (sources disagree) |
-| 50 Garages | No houses for sale; safehouses come with the story; garages via Vice City Real Estate app; 8 garages; cheapest about $4,000 | VGC, Beebom, GTABase, Timesaver, Final Boss, Of Zen and Computing | drafted. Cheapest price: most say $4,000, two say $5,000, so "about $4K" |
+| 48 Bank cash | Cash you carry is lost if wasted or busted; bank balance is safe; deposit at an ATM | PC Gamer, GTABase, Beebom, gamesfuze (Rob Nelson quoted) | posted. Cut: $20K carry cap, home stash, no in-app deposit (sources disagree or single) |
+| 49 Flip car | Exit (Triangle/Y), stand at the side, hold Square/X to push it over; uses stamina; no repair | VGC, Beebom, games.gg, KeenGamer, GamerBlurb | posted. Cut: which vehicles it works on (sources disagree) |
+| 50 Garages | No houses for sale; safehouses come with the story; garages via Vice City Real Estate app; 8 garages; cheapest about $4,000 | VGC, Beebom, GTABase, Timesaver, Final Boss, Of Zen and Computing | posted. Cheapest price: most say $4,000, two say $5,000, so "about $4K" |
 
 ## Thursday Dec 3 (facts checked Dec 2)
 
