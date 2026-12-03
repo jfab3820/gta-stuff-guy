@@ -59,6 +59,7 @@ Call `vidiq_voiceover_generate` once with `scriptLines` = that list and voiceId 
 python3 batch.py build batches/DATE.json batches/DATE.voice.json --stills   # look at the stills
 python3 batch.py build batches/DATE.json batches/DATE.voice.json            # final videos + report
 ```
+- **No vidIQ credits (Dec 3):** build with `none` in place of the voice file (`python3 batch.py build batches/DATE.json none`). Each scene then holds for a reading time and the Short is text and music only, so the on-screen text must tell the whole tip.
 - Look at every still, then every contact sheet (`work/<id>_sheet.png`). Fix any text that overflows, overlaps the host or misspells, then rebuild. `batches/DATE.report.json` must show no problems.
 - Commit the specs, batch files and `out/*.mp4`, then push to main.
 

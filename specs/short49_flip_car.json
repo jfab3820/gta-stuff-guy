@@ -1,0 +1,83 @@
+{
+ "title": "short49_flip_car",
+ "renderer": "motion",
+ "theme": "ocean",
+ "voice": {
+  "lines": [
+   {
+    "text": "Car flipped upside down in GTA 6? Don't leave it."
+   },
+   {
+    "text": "Get out with Triangle on PS5, or Y on Xbox."
+   },
+   {
+    "text": "Stand at the side and hold Square, or X on Xbox, to push it back over."
+   },
+   {
+    "text": "It drains stamina, so big cars can take a few tries. And it won't fix the damage."
+   },
+   {
+    "text": "Did you know this one? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 TIPS",
+   "text": [
+    "CAR",
+    "*FLIPPED?*"
+   ],
+   "sub": "Don't leave it behind"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "GET OUT",
+   "cards": [
+    [
+     "PS5",
+     "TRIANGLE"
+    ],
+    [
+     "XBOX",
+     "Y",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "PUSH IT OVER",
+   "cards": [
+    [
+     "PS5",
+     "HOLD SQUARE"
+    ],
+    [
+     "XBOX",
+     "HOLD X",
+     true
+    ]
+   ],
+   "note": "Source: VGC, Beebom, KeenGamer"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "HEADS UP",
+   "big": "*USES STAMINA*",
+   "sub": "Big cars can take a few tries"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "DID YOU",
+    "*KNOW THIS?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

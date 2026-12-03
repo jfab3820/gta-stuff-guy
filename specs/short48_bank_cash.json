@@ -1,0 +1,74 @@
+{
+ "title": "short48_bank_cash",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "Carrying cash in GTA 6? You could lose all of it."
+   },
+   {
+    "text": "Get wasted or busted, and the cash in your pocket is gone."
+   },
+   {
+    "text": "Money in your bank account stays safe."
+   },
+   {
+    "text": "So after every score, find an ATM and deposit it."
+   },
+   {
+    "text": "Do you bank yours? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MONEY",
+   "text": [
+    "CARRYING",
+    "*CASH?*"
+   ],
+   "sub": "You could lose all of it"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "WASTED OR BUSTED",
+   "big": "*POCKET CASH*",
+   "sub": "is gone",
+   "note": "Source: PC Gamer, GTABase, Beebom"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "YOUR BANK",
+   "big": "*STAYS SAFE*",
+   "sub": "Banked money isn't lost"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "AFTER EVERY SCORE",
+   "cards": [
+    [
+     "FIND",
+     "AN ATM"
+    ],
+    [
+     "DEPOSIT",
+     "YOUR CASH",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "DO YOU",
+    "*BANK YOURS?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

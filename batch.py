@@ -7,6 +7,9 @@
       and save the tool's result to batches/2026-11-19.voice.json.
 
   python3 batch.py build  batches/2026-11-19.json batches/2026-11-19.voice.json [--stills]
+  python3 batch.py build  batches/2026-11-19.json none [--stills]
+      "none" builds without a voice (text and music only, for days with no vidIQ credits):
+      each line gets a reading time from its length instead of its audio length.
       Downloads the line audio, times each spec to its own voice, renders the video
       (render_short.py), mixes voice and the channel music, sets loudness to -15 LUFS,
       checks the result and writes out/<id>.mp4 plus batches/<date>.report.json.
@@ -103,6 +106,11 @@ def time_spec(spec, durs):
     return total
 
 
+def read_time(text):
+    """Seconds to show a line when there is no voice: enough to read the scene's text."""
+    return max(2.6, 0.9 + len(text) / 16.0)
+
+
 def publish_at(date, slot):
     h, m = map(int, slot.split(":"))
     y, mo, d = map(int, date.split("-"))
@@ -177,7 +185,10 @@ def check(path, spec):
 def build(batch_path, voice_path, stills):
     batch = load(batch_path)
     texts = all_lines(batch)
-    urls = voice_urls(voice_path) if texts else []
+    if voice_path == "none":
+        urls = [None] * len(texts)
+    else:
+        urls = voice_urls(voice_path) if texts else []
     if len(urls) != len(texts):
         raise SystemExit("voice has %d lines, batch has %d" % (len(urls), len(texts)))
     music = fetch(MUSIC, "channel_music.wav")
@@ -225,8 +236,13 @@ def renderer(spec):
 def render_one(s, spec, urls, k, music, stills):
     sid = s["id"]
     n = len(spec["voice"]["lines"])
-    parts = [fetch(u, hashlib.sha1(u.encode()).hexdigest()[:16] + ".mp3") for u in urls[k:k + n]]
-    durs = [duration(p) for p in parts]
+    silent = urls[k] is None
+    if silent:
+        parts = []
+        durs = [read_time(ln["text"]) for ln in spec["voice"]["lines"]]
+    else:
+        parts = [fetch(u, hashlib.sha1(u.encode()).hexdigest()[:16] + ".mp3") for u in urls[k:k + n]]
+        durs = [duration(p) for p in parts]
     total = time_spec(spec, durs)
     timed = os.path.join(WORK, sid + ".timed.json")
     json.dump(spec, open(timed, "w"), indent=1)
@@ -236,10 +252,14 @@ def render_one(s, spec, urls, k, music, stills):
         print("%s: stills in %s (%.1f s)" % (sid, d, total))
         return None
     voice_wav = os.path.join(WORK, sid + "_voice.wav")
-    inputs = sum([["-i", p] for p in parts], [])
-    cat = "".join("[%d:a]" % i for i in range(n)) + "concat=n=%d:v=0:a=1[a]" % n
-    run(["ffmpeg", "-y", "-v", "error"] + inputs + ["-filter_complex", cat, "-map", "[a]",
-         "-ar", "48000", "-ac", "2", voice_wav])
+    if silent:
+        run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
+             "-t", "%.3f" % total, voice_wav])
+    else:
+        inputs = sum([["-i", p] for p in parts], [])
+        cat = "".join("[%d:a]" % i for i in range(n)) + "concat=n=%d:v=0:a=1[a]" % n
+        run(["ffmpeg", "-y", "-v", "error"] + inputs + ["-filter_complex", cat, "-map", "[a]",
+             "-ar", "48000", "-ac", "2", voice_wav])
     base = os.path.join(WORK, sid + "_base.mp4")
     run(renderer(spec) + [timed, base], cwd=ROOT)
     out = os.path.join(ROOT, "out", sid + ".mp4")

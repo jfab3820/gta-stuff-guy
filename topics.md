@@ -67,6 +67,14 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Friday Dec 4 (facts checked Dec 3; built without voice: vidIQ credits at 0)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 48 Bank cash | Cash you carry is lost if wasted or busted; bank balance is safe; deposit at an ATM | PC Gamer, GTABase, Beebom, gamesfuze (Rob Nelson quoted) | drafted. Cut: $20K carry cap, home stash, no in-app deposit (sources disagree or single) |
+| 49 Flip car | Exit (Triangle/Y), stand at the side, hold Square/X to push it over; uses stamina; no repair | VGC, Beebom, games.gg, KeenGamer, GamerBlurb | drafted. Cut: which vehicles it works on (sources disagree) |
+| 50 Garages | No houses for sale; safehouses come with the story; garages via Vice City Real Estate app; 8 garages; cheapest about $4,000 | VGC, Beebom, GTABase, Timesaver, Final Boss, Of Zen and Computing | drafted. Cheapest price: most say $4,000, two say $5,000, so "about $4K" |
+
 ## Thursday Dec 3 (facts checked Dec 2)
 
 | Short | Claims | Sources | Status |

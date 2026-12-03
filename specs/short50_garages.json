@@ -1,0 +1,74 @@
+{
+ "title": "short50_garages",
+ "renderer": "motion",
+ "theme": "sunset",
+ "voice": {
+  "lines": [
+   {
+    "text": "Want to buy a house in GTA 6? You can't."
+   },
+   {
+    "text": "Safehouses come with the story. You don't buy them."
+   },
+   {
+    "text": "But you can buy garages, in the Vice City Real Estate app on your phone."
+   },
+   {
+    "text": "There are eight, and the cheapest is about four thousand dollars."
+   },
+   {
+    "text": "Which one would you buy? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 SECRETS",
+   "text": [
+    "BUY A",
+    "*HOUSE?*"
+   ],
+   "sub": "Not in GTA 6"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "SAFEHOUSES",
+   "big": "*STORY ONLY*",
+   "sub": "You can't buy them"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "YOU CAN BUY",
+   "big": "*GARAGES*",
+   "sub": "Vice City Real Estate app",
+   "note": "Source: VGC, Beebom, GTABase"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "THE NUMBERS",
+   "cards": [
+    [
+     "GARAGES",
+     "8"
+    ],
+    [
+     "CHEAPEST",
+     "ABOUT $4K",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "WHICH ONE",
+    "*WOULD YOU BUY?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}
