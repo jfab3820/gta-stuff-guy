@@ -1,0 +1,78 @@
+{
+ "title": "short53_no_reload",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {
+    "text": "Want no reload in GTA 6? Head to the shooting range."
+   },
+   {
+    "text": "Ranges like Griffin, near the airport, give you a medal for each challenge."
+   },
+   {
+    "text": "Twenty-five bronze unlocks max ammo, twenty-five silver unlocks infinite ammo, and twenty-five gold unlocks no reload."
+   },
+   {
+    "text": "These cheats unlock after you finish the story."
+   },
+   {
+    "text": "Going for gold? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 SECRETS",
+   "text": [
+    "NO",
+    "*RELOAD?*"
+   ],
+   "sub": "Head to the shooting range"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "WHERE",
+   "big": "*THE RANGE*",
+   "sub": "Like Griffin, near the airport",
+   "note": "Source: Dexerto, KeenGamer, games.gg"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "25 MEDALS EACH",
+   "cards": [
+    [
+     "BRONZE",
+     "MAX AMMO"
+    ],
+    [
+     "SILVER",
+     "INFINITE AMMO"
+    ],
+    [
+     "GOLD",
+     "NO RELOAD",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "HEADS UP",
+   "big": "*STORY FIRST*",
+   "sub": "Cheats unlock after the credits"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "GOING",
+    "*FOR GOLD?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

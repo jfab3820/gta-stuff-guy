@@ -67,6 +67,14 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Saturday Dec 5 (facts checked Dec 4; no voice, vidIQ credits at 0)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 51 Family Savings | BuckMe Family Savings: move cash in from checking; can't be withdrawn; not lost when wasted or busted; each goal raises the checking limit and unlocks perks (cheaper RydeMe) | games.gg, KeenGamer, GTABoom, gaming.net, Player.one | drafted. Cut: interest, tier names and exact thresholds (sources disagree) |
+| 52 Skip time | Use the bed at an unlocked safehouse, choose Sleep, pick a preset wake-up time; other beds don't work | KeenGamer, games.gg, GTABase, Metaforge | drafted. Cut: exact preset times and day length (sources disagree) |
+| 53 No reload | Range medals unlock ammo cheats: 25 bronze max ammo, 25 silver infinite ammo, 25 gold no reload; cheats unlock after the story; Griffin range near the airport | Dexerto, KeenGamer, games.gg, Timesaver, Insider Gaming | drafted. Cut: number of ranges (2 vs 12 in sources) |
+
 ## Friday Dec 4 (facts checked Dec 3; built without voice: vidIQ credits at 0)
 
 | Short | Claims | Sources | Status |

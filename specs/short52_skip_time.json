@@ -1,0 +1,74 @@
+{
+ "title": "short52_skip_time",
+ "renderer": "motion",
+ "theme": "neon",
+ "voice": {
+  "lines": [
+   {
+    "text": "Need it to be night in GTA 6? You can skip time."
+   },
+   {
+    "text": "Go to one of your safehouses and use the bed."
+   },
+   {
+    "text": "Choose Sleep, then pick when to wake up, like morning or night."
+   },
+   {
+    "text": "Random beds around the map won't work. It has to be your safehouse."
+   },
+   {
+    "text": "Night owl? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 TIPS",
+   "text": [
+    "MAKE IT",
+    "*NIGHT*"
+   ],
+   "sub": "Skip time in seconds"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "GO TO",
+   "big": "*YOUR SAFEHOUSE*",
+   "sub": "Use the bed",
+   "note": "Source: KeenGamer, games.gg, GTABase"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "AT THE BED",
+   "cards": [
+    [
+     "CHOOSE",
+     "SLEEP"
+    ],
+    [
+     "PICK",
+     "A WAKE TIME",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "HEADS UP",
+   "big": "*RANDOM BEDS*",
+   "sub": "won't work. Safehouses only."
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "NIGHT",
+    "*OWL?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

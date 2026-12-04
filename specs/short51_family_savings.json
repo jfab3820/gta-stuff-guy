@@ -1,0 +1,83 @@
+{
+ "title": "short51_family_savings",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "There's one place in GTA 6 your money can never be lost."
+   },
+   {
+    "text": "Family Savings, in the BuckMe app. You move cash in from checking."
+   },
+   {
+    "text": "Getting wasted or busted won't touch it. But you can never take it back out."
+   },
+   {
+    "text": "Each savings goal raises your checking limit and unlocks perks, like cheaper RydeMe rides."
+   },
+   {
+    "text": "Worth it? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MONEY",
+   "text": [
+    "MONEY YOU",
+    "*CAN'T LOSE*"
+   ],
+   "sub": "Family Savings in BuckMe"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "BUCKME APP",
+   "big": "*FAMILY SAVINGS*",
+   "sub": "Move cash in from checking",
+   "note": "Source: games.gg, KeenGamer, GTABoom"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "THE CATCH",
+   "cards": [
+    [
+     "WASTED OR BUSTED",
+     "SAFE"
+    ],
+    [
+     "WITHDRAW",
+     "NEVER",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "EACH GOAL",
+   "cards": [
+    [
+     "CHECKING LIMIT",
+     "GOES UP"
+    ],
+    [
+     "PERKS",
+     "CHEAPER RIDES",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "WORTH",
+    "*IT?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}
