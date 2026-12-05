@@ -1,0 +1,83 @@
+{
+ "title": "short54_rob_store",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "Robbing a store in GTA 6? Here's the quick way."
+   },
+   {
+    "text": "Aim at the clerk with L2, or LT on Xbox."
+   },
+   {
+    "text": "Press Square, or X on Xbox, and they empty the register for you."
+   },
+   {
+    "text": "Cover your face first, so witnesses and cameras can't ID you."
+   },
+   {
+    "text": "Which store's first? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MONEY",
+   "text": [
+    "ROB A",
+    "*STORE*"
+   ],
+   "sub": "The quick way"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "AIM AT THE CLERK",
+   "cards": [
+    [
+     "PS5",
+     "L2"
+    ],
+    [
+     "XBOX",
+     "LT",
+     true
+    ]
+   ],
+   "note": "Source: games.gg, Gfinity, allthings.how"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "CASH OUT",
+   "cards": [
+    [
+     "PS5",
+     "SQUARE"
+    ],
+    [
+     "XBOX",
+     "X",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "FIRST",
+   "big": "*COVER YOUR FACE*",
+   "sub": "Witnesses and cameras ID you"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "WHICH STORE",
+    "*FIRST?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

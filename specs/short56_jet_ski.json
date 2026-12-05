@@ -1,0 +1,74 @@
+{
+ "title": "short56_jet_ski",
+ "renderer": "motion",
+ "theme": "sunset",
+ "voice": {
+  "lines": [
+   {
+    "text": "There's a jet ski at Jason's house in GTA 6. Here's how to launch it."
+   },
+   {
+    "text": "Back Jason's truck up to the trailer. It hooks on by itself."
+   },
+   {
+    "text": "Drive straight to line up with the ramp, then reverse without steering."
+   },
+   {
+    "text": "Once the trailer's in the water, press Circle on PS5 or B on Xbox, then swim to the jet ski."
+   },
+   {
+    "text": "Did you find it? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 SECRETS",
+   "text": [
+    "JASON'S",
+    "*JET SKI*"
+   ],
+   "sub": "How to get it in the water"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "BACK UP TO IT",
+   "big": "*AUTO HITCH*",
+   "sub": "No button needed",
+   "note": "Source: PlayNews, xboxplay, Ayther"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "DOWN THE RAMP",
+   "big": "*STRAIGHT BACK*",
+   "sub": "Don't touch the steering"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "IN THE WATER",
+   "cards": [
+    [
+     "PS5",
+     "CIRCLE"
+    ],
+    [
+     "XBOX",
+     "B",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "DID YOU",
+    "*FIND IT?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

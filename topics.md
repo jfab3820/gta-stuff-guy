@@ -67,6 +67,14 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Sunday Dec 6 (facts checked Dec 5; no voice, vidIQ credits at 0)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 54 Rob a store | Aim at the clerk (L2/LT), press Square/X and they empty the register; cover your face so witnesses and cameras can't ID you | games.gg, Gfinity, allthings.how, gamesfuze | drafted. Cut: register payouts (sources disagree) |
+| 55 Impound | Pay in the Scooter Bros app to have it delivered, or break into the lot and drive it out free; breaking out brings the police | Beebom, games.gg, Dot Esports, AltChar | drafted. Cut: fee, Joey, Premium (sources disagree) |
+| 56 Jet ski | Jason's house has a jet ski on a trailer; reverse his truck to auto-hitch; reverse straight down the ramp; Circle/B to unhitch, swim to it | PlayNews, xboxplay, Ayther, AlcastHQ | drafted. Cut: D-pad right unhitch (one source) |
+
 ## Saturday Dec 5 (facts checked Dec 4; no voice, vidIQ credits at 0)
 
 | Short | Claims | Sources | Status |

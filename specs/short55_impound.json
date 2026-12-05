@@ -1,0 +1,65 @@
+{
+ "title": "short55_impound",
+ "renderer": "motion",
+ "theme": "ocean",
+ "voice": {
+  "lines": [
+   {
+    "text": "Car got impounded in GTA 6? You've got two ways to get it back."
+   },
+   {
+    "text": "Pay in the Scooter Bros app on your phone, and they bring it to you."
+   },
+   {
+    "text": "Or sneak into the impound lot and drive it out for free."
+   },
+   {
+    "text": "But breaking it out brings the cops, so be ready to run."
+   },
+   {
+    "text": "Pay or steal? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 TIPS",
+   "text": [
+    "CAR",
+    "*TOWED?*"
+   ],
+   "sub": "Get it back from the impound"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "PAY FOR IT",
+   "big": "*SCOOTER BROS*",
+   "sub": "Phone app. They deliver it.",
+   "note": "Source: Beebom, games.gg, Dot Esports"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "STEAL IT BACK",
+   "big": "*FREE*",
+   "sub": "Drive it out of the lot"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "HEADS UP",
+   "big": "*COPS COME*",
+   "sub": "Breaking it out gets you wanted"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "PAY OR",
+    "*STEAL?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}
