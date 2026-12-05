@@ -71,9 +71,9 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 
 | Short | Claims | Sources | Status |
 | --- | --- | --- | --- |
-| 54 Rob a store | Aim at the clerk (L2/LT), press Square/X and they empty the register; cover your face so witnesses and cameras can't ID you | games.gg, Gfinity, allthings.how, gamesfuze | drafted. Cut: register payouts (sources disagree) |
-| 55 Impound | Pay in the Scooter Bros app to have it delivered, or break into the lot and drive it out free; breaking out brings the police | Beebom, games.gg, Dot Esports, AltChar | drafted. Cut: fee, Joey, Premium (sources disagree) |
-| 56 Jet ski | Jason's house has a jet ski on a trailer; reverse his truck to auto-hitch; reverse straight down the ramp; Circle/B to unhitch, swim to it | PlayNews, xboxplay, Ayther, AlcastHQ | drafted. Cut: D-pad right unhitch (one source) |
+| 54 Rob a store | Aim at the clerk (L2/LT), press Square/X and they empty the register; cover your face so witnesses and cameras can't ID you | games.gg, Gfinity, allthings.how, gamesfuze | posted. Cut: register payouts (sources disagree) |
+| 55 Impound | Pay in the Scooter Bros app to have it delivered, or break into the lot and drive it out free; breaking out brings the police | Beebom, games.gg, Dot Esports, AltChar | posted. Cut: fee, Joey, Premium (sources disagree) |
+| 56 Jet ski | Jason's house has a jet ski on a trailer; reverse his truck to auto-hitch; reverse straight down the ramp; Circle/B to unhitch, swim to it | PlayNews, xboxplay, Ayther, AlcastHQ | posted. Cut: D-pad right unhitch (one source) |
 
 ## Saturday Dec 5 (facts checked Dec 4; no voice, vidIQ credits at 0)
 
