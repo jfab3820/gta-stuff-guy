@@ -1,0 +1,107 @@
+{
+ "title": "short57_scan_car",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "Before you steal a car in GTA 6, scan it first."
+   },
+   {
+    "text": "Hold D-pad up to open the WAiNK app."
+   },
+   {
+    "text": "Aim at a car and hold R1, or RB on Xbox, to scan it."
+   },
+   {
+    "text": "It shows the alarm, the tracker, what it sells for and the cost to register."
+   },
+   {
+    "text": "No tracker means it's the easiest to keep or sell."
+   },
+   {
+    "text": "Best car you've scanned? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MONEY",
+   "text": [
+    "SCAN IT",
+    "*FIRST*"
+   ],
+   "sub": "Before you steal a car",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "OPEN WAINK",
+   "cards": [
+    [
+     "HOLD",
+     "D-PAD UP",
+     true
+    ]
+   ],
+   "note": "Source: games.gg, Player.one, Gfinity"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "AIM, THEN HOLD",
+   "cards": [
+    [
+     "PS5",
+     "R1"
+    ],
+    [
+     "XBOX",
+     "RB",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "IT SHOWS YOU",
+   "cards": [
+    [
+     "ALARM",
+     "YES / NO"
+    ],
+    [
+     "TRACKER",
+     "LEVEL"
+    ],
+    [
+     "SELL VALUE",
+     "$$$",
+     true
+    ],
+    [
+     "TO REGISTER",
+     "$$"
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "BEST PICK",
+   "big": "*NO TRACKER*",
+   "sub": "Easiest to keep or sell"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "BEST CAR",
+    "*SCANNED?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

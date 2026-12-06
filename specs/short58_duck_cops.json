@@ -1,0 +1,75 @@
+{
+ "title": "short58_duck_cops",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {
+    "text": "Cops looking for you in GTA 6? Duck."
+   },
+   {
+    "text": "In a car, hold Circle, or B on Xbox, to duck out of sight."
+   },
+   {
+    "text": "A quick tap only flashes your headlights. You have to hold it."
+   },
+   {
+    "text": "Stay low, and it's harder for the cops to spot you."
+   },
+   {
+    "text": "Did you know this one? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 COPS",
+   "text": [
+    "HIDE FROM",
+    "*COPS*"
+   ],
+   "sub": "Without leaving your car",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "HOLD TO DUCK",
+   "cards": [
+    [
+     "PS5",
+     "CIRCLE"
+    ],
+    [
+     "XBOX",
+     "B",
+     true
+    ]
+   ],
+   "note": "Source: Beebom, KeenGamer, The Tab"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "DON'T JUST TAP",
+   "big": "*HOLD IT*",
+   "sub": "A tap only flashes your lights"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "STAY LOW",
+   "big": "*OUT OF SIGHT*",
+   "sub": "Harder for cops to spot you"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "KNEW THIS",
+    "*ONE?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

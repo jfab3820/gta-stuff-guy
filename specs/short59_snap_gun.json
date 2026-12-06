@@ -1,0 +1,85 @@
+{
+ "title": "short59_snap_gun",
+ "renderer": "motion",
+ "theme": "neon",
+ "voice": {
+  "lines": [
+   {
+    "text": "Want a free lockpick in GTA 6? Get the Snap Gun."
+   },
+   {
+    "text": "In Chapter 3, do one of Yasmani's jewelry jobs."
+   },
+   {
+    "text": "Bring the loot back to Yasmani in Little Cuba, and he hands you the Snap Gun."
+   },
+   {
+    "text": "At a locked door, pick Use Snap Gun instead of Break Open."
+   },
+   {
+    "text": "That door opens without its alarm, but cameras still see you."
+   },
+   {
+    "text": "Got yours yet? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 UNLOCK",
+   "text": [
+    "FREE",
+    "*LOCKPICK*"
+   ],
+   "sub": "Get the Snap Gun",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "CHAPTER 3",
+   "big": "*YASMANI*",
+   "sub": "Do one of his jewelry jobs",
+   "note": "Source: PC Gamer, Destructoid, Gfinity"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "RETURN THE LOOT",
+   "big": "*LITTLE CUBA*",
+   "sub": "He hands you the Snap Gun"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "LOCKED DOOR?",
+   "cards": [
+    [
+     "PICK",
+     "USE SNAP GUN",
+     true
+    ],
+    [
+     "NOT",
+     "BREAK OPEN"
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "QUIET ENTRY",
+   "big": "*NO ALARM*",
+   "sub": "That door only. Cameras still see you"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "GOT YOURS",
+    "*YET?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}
