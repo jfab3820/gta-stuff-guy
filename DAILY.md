@@ -8,8 +8,12 @@ The rules in `CLAUDE.md` still hold: original host only, no leaked footage or is
 
 - If this repo is not on disk, call `add_repo` for `jfab3820/gta-stuff-guy` with push access, run the clone command it returns, then `register_repo_root`.
 - Check `python3 -c "import numpy, scipy, PIL"`, `ffmpeg -version` and that `/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf` exists. The environment's setup script installs them; if one is missing, run `pip install numpy scipy pillow` or fetch the font from `https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/`.
-- `vidiq_balance`. If it is under 150 credits, make one Short and say why.
+- `vidiq_balance`. The voice no longer uses credits (Kokoro, Dec 6); credits only pay for the outliers research below (5). Under 5 credits, skip that step and pick from `topics.md`.
 - If the vidIQ tools are missing from this session, still pick and fact-check the topics and write the specs, then stop. Tell Johnathan the scheduled task needs the vidIQ connector added in the claude.ai routines settings, and do not try another way to upload.
+
+## Weekly: one A Cause for Common Sense Short (Johnathan, Dec 6)
+
+One Short a week for A Cause for Common Sense, in the stick-figure explainer style, with the Kokoro voice. Same gate: Johnathan says yes in the Claude app to the draft he has seen. On its day GTA Stuff Guy posts 2 (vidIQ's free plan allows 3 uploads a day). Cade is building the stick-figure renderer the week of Dec 7; until it is in this repo, skip this step.
 
 ## 1. Pick topics
 
@@ -36,7 +40,7 @@ The rules in `CLAUDE.md` still hold: original host only, no leaked footage or is
 
 - One spec per Short in `specs/`, named `shortNN_slug.json`. Copy the nearest existing spec as the pattern.
 - Put the voice text in `"voice": {"lines": [{"text": ...}]}`, one line per scene, and leave out scene `"dur"`: `batch.py` times scenes to the voice. A scene can take `"lines": 2`.
-- About 20 to 30 seconds, 4 to 6 lines, under 330 characters of voice per Short, so a batch of 3 stays under 1,000 characters (28 credits).
+- About 20 to 30 seconds, 4 to 6 lines, under 330 characters of voice per Short.
 - Line 1 is the hook and scene 1 is `"instant": true`. The last line asks a question and says follow.
 - **Vary the look** across the day so the channel does not read as mass-produced (YouTube's inauthentic content policy):
   - **A, host talk:** `"host"` on, puppet at the bottom (`short03_launch_stream.json`).
@@ -51,15 +55,16 @@ The rules in `CLAUDE.md` still hold: original host only, no leaked footage or is
 
 ## 3. Make them
 
+**Voice: Kokoro (Johnathan approved Dec 6).** Free, open model (Apache 2.0), runs in the container, no credits:
 ```bash
-python3 batch.py lines batches/DATE.json        # prints the voice lines
+pip install -q kokoro-onnx soundfile               # once per session
+python3 kokoro_voice.py batches/DATE.json           # voice am_michael, speed 1.08; models download once into models/
+python3 batch.py build batches/DATE.json batches/DATE.kokoro.json --stills   # look at the stills
+python3 batch.py build batches/DATE.json batches/DATE.kokoro.json            # final videos + report
 ```
-Call `vidiq_voiceover_generate` once with `scriptLines` = that list and voiceId `TX3LPaxmHKxFdv7VOQHJ` (Liam). Save the whole result as `batches/DATE.voice.json`.
-```bash
-python3 batch.py build batches/DATE.json batches/DATE.voice.json --stills   # look at the stills
-python3 batch.py build batches/DATE.json batches/DATE.voice.json            # final videos + report
-```
-- **No vidIQ credits (Dec 3):** build with `none` in place of the voice file (`python3 batch.py build batches/DATE.json none`). Each scene then holds for a reading time and the Short is text and music only, so the on-screen text must tell the whole tip.
+- Kokoro spells out words it doesn't know letter by letter (WAiNK came out "W A I N K"). Keep app and brand names on screen and say a plain word in the voice line ("the scanner app on your phone"). To check a line: `python3 -c "from kokoro_onnx import Kokoro; k=Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin'); print(k.tokenizer.phonemize('LINE','en-us'))"`.
+- vidIQ voice (Liam) is the old way and costs 28 credits a batch; use it only if Johnathan asks.
+- **Fallback, no voice (Dec 3):** if Kokoro fails, build with `none` in place of the voice file (`python3 batch.py build batches/DATE.json none`). Each scene then holds for a reading time and the Short is text and music only, so the on-screen text must tell the whole tip.
 - Look at every still, then every contact sheet (`work/<id>_sheet.png`). Fix any text that overflows, overlaps the host or misspells, then rebuild. `batches/DATE.report.json` must show no problems.
 - Commit the specs, batch files and `out/*.mp4`, then push to main.
 
