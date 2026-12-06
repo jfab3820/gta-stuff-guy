@@ -71,9 +71,9 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 
 | Short | Claims | Sources | Status |
 | --- | --- | --- | --- |
-| 57 Scan a car | Hold D-pad up for the WAiNK app, aim and hold R1/RB; the scan shows security/alarm, tracker, sell value and cost to register; no tracker is easiest to keep or sell | games.gg, Player.one, Of Zen and Computing, Gfinity, GTABase | drafted. Cut: R3 stats view (one source) |
-| 58 Duck from cops | In a vehicle hold Circle/B to duck out of sight; a tap only flashes the headlights; helps you stay unseen by police | Beebom, KeenGamer, The Tab, mp1st | drafted. Cut: Classic layout L3, driving while ducked (not enough sources) |
-| 59 Snap Gun | Chapter 3: do one of Yasmani's jewelry jobs, bring the loot to him in Little Cuba, he gives you the Snap Gun; at a locked door pick Use Snap Gun instead of Break Open; that door's alarm doesn't go off; not every door, cameras still count | PC Gamer, Destructoid, Gfinity, games.gg, AltChar, Insider Gaming | drafted. Cut: which loot item, button prompts (sources disagree) |
+| 57 Scan a car | Hold D-pad up for the WAiNK app, aim and hold R1/RB; the scan shows security/alarm, tracker, sell value and cost to register; no tracker is easiest to keep or sell | games.gg, Player.one, Of Zen and Computing, Gfinity, GTABase | posted. Cut: R3 stats view (one source) |
+| 58 Duck from cops | In a vehicle hold Circle/B to duck out of sight; a tap only flashes the headlights; helps you stay unseen by police | Beebom, KeenGamer, The Tab, mp1st | posted. Cut: Classic layout L3, driving while ducked (not enough sources) |
+| 59 Snap Gun | Chapter 3: do one of Yasmani's jewelry jobs, bring the loot to him in Little Cuba, he gives you the Snap Gun; at a locked door pick Use Snap Gun instead of Break Open; that door's alarm doesn't go off; not every door, cameras still count | PC Gamer, Destructoid, Gfinity, games.gg, AltChar, Insider Gaming | posted. Cut: which loot item, button prompts (sources disagree) |
 
 ## Sunday Dec 6 (facts checked Dec 5; no voice, vidIQ credits at 0)
 
