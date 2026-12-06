@@ -71,7 +71,7 @@
    "badge": "!",
    "label": "QUIET ENTRY",
    "big": "*NO ALARM*",
-   "sub": "That door only. Cameras still see you"
+   "sub": "Cameras can still see you"
   },
   {
    "kind": "cta",
