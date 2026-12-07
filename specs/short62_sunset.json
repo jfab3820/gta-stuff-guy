@@ -1,0 +1,79 @@
+{
+ "title": "short62_sunset",
+ "renderer": "motion",
+ "theme": "sunset",
+ "voice": {
+  "lines": [
+   {
+    "text": "In GTA 6 Chapter 4, stay away from the Y Hotel front desk."
+   },
+   {
+    "text": "Stopping there starts Sunset, a point of no return."
+   },
+   {
+    "text": "It leads straight into Chapter 5, and free roam is locked for several missions."
+   },
+   {
+    "text": "So finish side missions and money jobs first, then save."
+   },
+   {
+    "text": "Where are you at? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 WARNING",
+   "text": [
+    "AVOID THIS",
+    "*DESK*"
+   ],
+   "sub": "Chapter 4, Y Hotel",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "Y HOTEL DESK",
+   "big": "*SUNSET*",
+   "sub": "Starts a point of no return"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "STRAIGHT INTO",
+   "big": "*CHAPTER 5*",
+   "sub": "Free roam locked for a while"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "DO THIS FIRST",
+   "cards": [
+    [
+     "SIDE MISSIONS",
+     "DONE"
+    ],
+    [
+     "MONEY JOBS",
+     "DONE"
+    ],
+    [
+     "MANUAL SAVE",
+     "DONE",
+     true
+    ]
+   ],
+   "note": "Source: PowerPyx, allthings.how, FinalBoss"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "WHERE ARE",
+    "*YOU AT?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

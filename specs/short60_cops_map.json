@@ -1,0 +1,85 @@
+{
+ "title": "short60_cops_map",
+ "renderer": "motion",
+ "theme": "ocean",
+ "voice": {
+  "lines": [
+   {
+    "text": "Can't see the cops on your map in GTA 6? That's on purpose."
+   },
+   {
+    "text": "Police don't show up on the minimap anymore."
+   },
+   {
+    "text": "Use Focus. Click both sticks, L3 and R3, or LS and RS on Xbox."
+   },
+   {
+    "text": "Focus shows you officers, even through walls."
+   },
+   {
+    "text": "Then break their line of sight and slip away."
+   },
+   {
+    "text": "Did you know? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 COPS",
+   "text": [
+    "WHERE ARE",
+    "*THE COPS?*"
+   ],
+   "sub": "Not on your map anymore",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "MINIMAP",
+   "big": "*NO COPS*",
+   "sub": "Police don't show up anymore"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "USE FOCUS",
+   "cards": [
+    [
+     "PS5",
+     "L3 + R3"
+    ],
+    [
+     "XBOX",
+     "LS + RS",
+     true
+    ]
+   ],
+   "note": "Source: Player.one, games.gg, Shacknews, Gfinity"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "IT SHOWS",
+   "big": "*OFFICERS*",
+   "sub": "Even through walls"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "THEN",
+   "big": "*SLIP AWAY*",
+   "sub": "Break their line of sight"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "DID YOU",
+    "*KNOW?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

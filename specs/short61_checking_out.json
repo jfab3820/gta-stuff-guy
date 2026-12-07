@@ -1,0 +1,89 @@
+{
+ "title": "short61_checking_out",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {
+    "text": "In GTA 6 Chapter 2, don't start Checking Out yet."
+   },
+   {
+    "text": "It's the chapter's last mission, and a point of no return."
+   },
+   {
+    "text": "Once it starts, the Starlet Motel stops being your safehouse. No more bed, wardrobe or save point."
+   },
+   {
+    "text": "Finish your Chapter 2 side stuff first."
+   },
+   {
+    "text": "And make a manual save before you go."
+   },
+   {
+    "text": "Which chapter are you on? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 WARNING",
+   "text": [
+    "CHAPTER 2?",
+    "*WAIT*"
+   ],
+   "sub": "Don't start Checking Out yet",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "NO GOING BACK",
+   "big": "*CHECKING OUT*",
+   "sub": "Chapter 2's last mission"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "MOTEL GONE",
+   "cards": [
+    [
+     "BED",
+     "GONE"
+    ],
+    [
+     "WARDROBE",
+     "GONE"
+    ],
+    [
+     "SAVE POINT",
+     "GONE",
+     true
+    ]
+   ],
+   "note": "Source: VGC, IBTimes, KeenGamer, Beebom"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "FIRST",
+   "big": "*SIDE STUFF*",
+   "sub": "Finish your Chapter 2 extras"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "THEN",
+   "big": "*SAVE*",
+   "sub": "Make a manual save"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "WHICH",
+    "*CHAPTER?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

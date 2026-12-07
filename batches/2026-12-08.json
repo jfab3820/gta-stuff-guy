@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-08",
+ "shorts": [
+  {
+   "id": "short60_cops_map",
+   "spec": "specs/short60_cops_map.json",
+   "slot": "12:30",
+   "title": "GTA 6: Why Cops Aren't on Your Map",
+   "description": "Police don't show up on the GTA 6 minimap anymore. Use Focus (L3 + R3, or LS + RS on Xbox) to spot officers, even through walls, then break their line of sight.\nDid you know? #gta6 #gtavi #shorts",
+   "tags": [
+    "GTA 6",
+    "GTA VI",
+    "Grand Theft Auto VI",
+    "GTA 6 tips",
+    "GTA 6 guide",
+    "GTA 6 police",
+    "GTA 6 Focus",
+    "GTA 6 minimap",
+    "GTA 6 wanted level",
+    "GTA 6 cops"
+   ]
+  },
+  {
+   "id": "short61_checking_out",
+   "spec": "specs/short61_checking_out.json",
+   "slot": "16:30",
+   "title": "GTA 6: Don't Start Checking Out Yet",
+   "description": "Checking Out is Chapter 2's last mission and a point of no return in GTA 6. The Starlet Motel stops being your safehouse, so finish your Chapter 2 side stuff and make a manual save first.\nWhich chapter are you on? #gta6 #gtavi #shorts",
+   "tags": [
+    "GTA 6",
+    "GTA VI",
+    "Grand Theft Auto VI",
+    "GTA 6 tips",
+    "GTA 6 guide",
+    "GTA 6 Chapter 2",
+    "GTA 6 Checking Out",
+    "GTA 6 missables",
+    "GTA 6 point of no return",
+    "GTA 6 Starlet Motel"
+   ]
+  },
+  {
+   "id": "short62_sunset",
+   "spec": "specs/short62_sunset.json",
+   "slot": "19:30",
+   "title": "GTA 6: Don't Touch the Y Hotel Desk Yet",
+   "description": "In GTA 6 Chapter 4, the Y Hotel front desk starts Sunset, a point of no return that leads straight into Chapter 5 with free roam locked for a while. Finish side missions and money jobs, then save.\nWhere are you at? #gta6 #gtavi #shorts",
+   "tags": [
+    "GTA 6",
+    "GTA VI",
+    "Grand Theft Auto VI",
+    "GTA 6 tips",
+    "GTA 6 guide",
+    "GTA 6 Chapter 4",
+    "GTA 6 Sunset",
+    "GTA 6 missables",
+    "GTA 6 point of no return",
+    "GTA 6 Y Hotel"
+   ]
+  }
+ ]
+}

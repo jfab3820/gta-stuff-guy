@@ -67,6 +67,16 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Tuesday Dec 8 (facts checked Dec 7; Kokoro voice)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 60 Cops off the map | Police don't show on the minimap; Focus (L3+R3 / LS+RS) reveals officers, even through walls; break line of sight to slip away | Player.one, allthings.how, games.gg, GamesRadar (Rockstar), cheatcc; Focus button: Shacknews, Gfinity, GamerBlurb | drafted. Cut: Focus showing cops on the minimap (sources disagree) |
+| 61 Checking Out | Chapter 2's last mission is the point of no return; the Starlet Motel stops being your safehouse (bed, wardrobe, save point gone); save manually first | VGC, IBTimes, KeenGamer, GTABase, Beebom | drafted. Cut: Gutterball shotgun, motel collectible counts, $15,000 requirement (single or unconfirmed) |
+| 62 Sunset | Chapter 4: the Y Hotel front desk starts Sunset, a point of no return into Chapter 5 with free roam locked for several missions; do side missions and money jobs first | PowerPyx, allthings.how, FinalBoss, games.gg, gurugamer | drafted |
+
+Needs gameplay (location): early Buckingham Maverick helicopter at a Southwind dock (PC Gamer, gamesfuze, Vice; exact dock disputed).
+
 ## Monday Dec 7 (facts checked Dec 6; no voice, vidIQ credits at 0)
 
 | Short | Claims | Sources | Status |
