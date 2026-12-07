@@ -1,5 +1,30 @@
-{"date":"2026-12-08","status":"drafted Dec 7 morning (Kokoro voice), waiting for Johnathan's yes",
- "drafts":[
-  {"id":"short60_cops_map","uploadId":"51104560-0fc1-4fe6-9a77-3e51dea62e72","postId":"0d45ce8f-cad8-4daa-9292-edad286efa8b","revision":"c3a6ebec","publishAt":"2026-12-08T12:30:00-06:00"},
-  {"id":"short61_checking_out","uploadId":"72608dad-a6a6-48e9-b12a-0709af7751a2","postId":"ac81c03b-3bb7-4866-84b5-7625b0d137b1","revision":"3236e84d","publishAt":"2026-12-08T16:30:00-06:00"},
-  {"id":"short62_sunset","uploadId":"b7dc8c57-246a-4ba3-b445-398afee33950","postId":"0fb5ca20-84f8-4b23-887d-f8320e2030b7","revision":"631a79bb","publishAt":"2026-12-08T19:30:00-06:00"}]}
+{
+ "date": "2026-12-08",
+ "status": "published Dec 7 after Johnathan's yes in the Claude app; scheduled Dec 8 12:30/16:30/19:30 CT: vGvn5EHeZjY, XJanNjtmuuQ, WG3lsQdrBXE",
+ "drafts": [
+  {
+   "id": "short60_cops_map",
+   "uploadId": "51104560-0fc1-4fe6-9a77-3e51dea62e72",
+   "postId": "0d45ce8f-cad8-4daa-9292-edad286efa8b",
+   "revision": "c3a6ebec",
+   "publishAt": "2026-12-08T12:30:00-06:00",
+   "youtubeId": "vGvn5EHeZjY"
+  },
+  {
+   "id": "short61_checking_out",
+   "uploadId": "72608dad-a6a6-48e9-b12a-0709af7751a2",
+   "postId": "ac81c03b-3bb7-4866-84b5-7625b0d137b1",
+   "revision": "3236e84d",
+   "publishAt": "2026-12-08T16:30:00-06:00",
+   "youtubeId": "XJanNjtmuuQ"
+  },
+  {
+   "id": "short62_sunset",
+   "uploadId": "b7dc8c57-246a-4ba3-b445-398afee33950",
+   "postId": "0fb5ca20-84f8-4b23-887d-f8320e2030b7",
+   "revision": "631a79bb",
+   "publishAt": "2026-12-08T19:30:00-06:00",
+   "youtubeId": "WG3lsQdrBXE"
+  }
+ ]
+}

@@ -71,9 +71,9 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 
 | Short | Claims | Sources | Status |
 | --- | --- | --- | --- |
-| 60 Cops off the map | Police don't show on the minimap; Focus (L3+R3 / LS+RS) reveals officers, even through walls; break line of sight to slip away | Player.one, allthings.how, games.gg, GamesRadar (Rockstar), cheatcc; Focus button: Shacknews, Gfinity, GamerBlurb | drafted. Cut: Focus showing cops on the minimap (sources disagree) |
-| 61 Checking Out | Chapter 2's last mission is the point of no return; the Starlet Motel stops being your safehouse (bed, wardrobe, save point gone); save manually first | VGC, IBTimes, KeenGamer, GTABase, Beebom | drafted. Cut: Gutterball shotgun, motel collectible counts, $15,000 requirement (single or unconfirmed) |
-| 62 Sunset | Chapter 4: the Y Hotel front desk starts Sunset, a point of no return into Chapter 5 with free roam locked for several missions; do side missions and money jobs first | PowerPyx, allthings.how, FinalBoss, games.gg, gurugamer | drafted |
+| 60 Cops off the map | Police don't show on the minimap; Focus (L3+R3 / LS+RS) reveals officers, even through walls; break line of sight to slip away | Player.one, allthings.how, games.gg, GamesRadar (Rockstar), cheatcc; Focus button: Shacknews, Gfinity, GamerBlurb | posted. Cut: Focus showing cops on the minimap (sources disagree) |
+| 61 Checking Out | Chapter 2's last mission is the point of no return; the Starlet Motel stops being your safehouse (bed, wardrobe, save point gone); save manually first | VGC, IBTimes, KeenGamer, GTABase, Beebom | posted. Cut: Gutterball shotgun, motel collectible counts, $15,000 requirement (single or unconfirmed) |
+| 62 Sunset | Chapter 4: the Y Hotel front desk starts Sunset, a point of no return into Chapter 5 with free roam locked for several missions; do side missions and money jobs first | PowerPyx, allthings.how, FinalBoss, games.gg, gurugamer | posted |
 
 Needs gameplay (location): early Buckingham Maverick helicopter at a Southwind dock (PC Gamer, gamesfuze, Vice; exact dock disputed).
 
