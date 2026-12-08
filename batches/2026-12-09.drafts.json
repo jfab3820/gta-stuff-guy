@@ -1,0 +1,9 @@
+{
+ "status": "drafted Dec 8 morning (Kokoro voice), waiting for Johnathan's yes",
+ "commit": "3fe929d7a76da366b07b13f7422d5e8b54568a52",
+ "drafts": [
+  {"id": "short63_armor", "slot": "2026-12-09T12:30:00-06:00", "uploadId": "62fda5e4-a877-4326-80f3-638a997626d1", "postId": "44f94993-a60c-4468-ab09-bcad8363af3a", "revision": "3cc01e1f"},
+  {"id": "short64_stock_market", "slot": "2026-12-09T16:30:00-06:00", "uploadId": "1e61f5f0-f878-4b21-9245-0863ebb5b3ee", "postId": "08871068-47cd-4901-914c-62d16f290891", "revision": "78cbc251"},
+  {"id": "short65_meditation", "slot": "2026-12-09T19:30:00-06:00", "uploadId": "9ba55274-82a7-42f5-9c33-f1d6211d4fc4", "postId": "a42b9411-2b8d-4471-8e2d-ff5dbb7729c1", "revision": "7785f6ea"}
+ ]
+}
