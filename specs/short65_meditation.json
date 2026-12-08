@@ -1,0 +1,76 @@
+{
+ "title": "short65_meditation",
+ "renderer": "motion",
+ "theme": "neon",
+ "voice": {
+  "lines": [
+   {
+    "text": "In GTA 6 Chapter 1, don't skip meditating with Luseea."
+   },
+   {
+    "text": "One trophy needs all 18 meditation spots."
+   },
+   {
+    "text": "Guides list the first one, at Jason's house, as Chapter 1 only."
+   },
+   {
+    "text": "Talk to Luseea at Jason's house and join her."
+   },
+   {
+    "text": "Some guides say you get another chance later. Don't risk it."
+   },
+   {
+    "text": "Meditated yet? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MISSABLE",
+   "text": [
+    "CHAPTER 1?",
+    "*MEDITATE*"
+   ],
+   "sub": "Don't skip this with Lucia",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "TROPHY",
+   "big": "*ALL 18*",
+   "sub": "Positive Mental Attitude"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "CHAPTER 1 ONLY",
+   "big": "*SPOT #1*",
+   "sub": "Jason's house",
+   "note": "Source: PowerPyx, Beebom, The Click"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "HOW",
+   "big": "*JOIN LUCIA*",
+   "sub": "Talk to her at Jason's house"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "DON'T RISK IT",
+   "big": "*DO IT NOW*",
+   "sub": "A later redo isn't certain"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "MEDITATED",
+    "*YET?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "title": "short63_armor",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {
+    "text": "Bought body armor in GTA 6? You might not be wearing it."
+   },
+   {
+    "text": "Ammu-Nation sells the vest, but buying it doesn't put it on."
+   },
+   {
+    "text": "Hold L1, or LB on Xbox, and pick the vest from the wheel."
+   },
+   {
+    "text": "A blue bar over your health means it's on."
+   },
+   {
+    "text": "When that bar runs out, it won't refill. Buy a new vest."
+   },
+   {
+    "text": "Did you know? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 WARNING",
+   "text": [
+    "BOUGHT",
+    "*ARMOR?*"
+   ],
+   "sub": "You might not be wearing it",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "AMMU-NATION",
+   "big": "*NOT ON*",
+   "sub": "Buying it doesn't equip it"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "EQUIP IT",
+   "cards": [
+    [
+     "PS5",
+     "HOLD L1"
+    ],
+    [
+     "XBOX",
+     "HOLD LB"
+    ],
+    [
+     "WHEEL",
+     "PICK VEST",
+     true
+    ]
+   ],
+   "note": "Source: Beebom, PowerPyx, games.gg"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "CHECK",
+   "big": "*BLUE BAR*",
+   "sub": "Above your health = it's on"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "NO REFILL",
+   "big": "*BUY NEW*",
+   "sub": "An empty vest stays empty"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "DID YOU",
+    "*KNOW?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

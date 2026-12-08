@@ -1,0 +1,85 @@
+{
+ "title": "short64_stock_market",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "Saving up for the stock market in GTA 6? Bad news."
+   },
+   {
+    "text": "GTA 6 has no stock market."
+   },
+   {
+    "text": "Neither exchange from GTA 5 made it into the game."
+   },
+   {
+    "text": "So there's no stock trick to wait for."
+   },
+   {
+    "text": "Your money comes from missions and crime."
+   },
+   {
+    "text": "Miss the market? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MONEY",
+   "text": [
+    "STOCK",
+    "*MARKET?*"
+   ],
+   "sub": "Bad news",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "GTA 6 HAS",
+   "big": "*NONE*",
+   "sub": "No stock market at all"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "BOTH GONE",
+   "cards": [
+    [
+     "LCN",
+     "GONE"
+    ],
+    [
+     "BAWSAQ",
+     "GONE",
+     true
+    ]
+   ],
+   "note": "Source: Mobalytics, games.gg"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "STOCK TRICK",
+   "big": "*DON'T WAIT*",
+   "sub": "There's nothing to invest in"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "REAL MONEY",
+   "big": "*MISSIONS*",
+   "sub": "Plus crime"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "MISS THE",
+    "*MARKET?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

@@ -67,6 +67,14 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Wednesday Dec 9 (facts checked Dec 8; Kokoro voice; vidIQ credits at 0, no outliers run)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 63 Body armor | Sold at Ammu-Nation; buying it doesn't equip it; hold L1/LB and pick the vest from the wheel; a blue bar over health means it's on; it can't be refilled (not even with Zombix), buy a new vest | Beebom, PowerPyx, games.gg, Insider Gaming, GamerFuzion | drafted. Cut: price ($200 to $250, sources disagree), free vest in police cruiser trunks and parachute slot clash (one source each) |
+| 64 No stock market | GTA 6 has no stock market: no LCN or BAWSAQ, nothing to invest in; money comes from missions and crime | Mobalytics, games.gg, gamertagmythras | drafted. Cut: "no trading app on the phone" (gmtreks disagrees) |
+| 65 Chapter 1 meditation | Positive Mental Attitude trophy needs all 18 meditation spots; the first, with Lucia at Jason's house, is listed as Chapter 1 only; guides disagree on a later second chance | PowerPyx, Beebom, The Click, KeenGamer, itemlevel | drafted. Cut: exact unlock mission (one source) |
+
 ## Tuesday Dec 8 (facts checked Dec 7; Kokoro voice)
 
 | Short | Claims | Sources | Status |
