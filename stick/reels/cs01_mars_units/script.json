@@ -1,27 +1,69 @@
 {
-  "name": "cs01_mars_units",
-  "channel": "A Cause for Common Sense",
-  "voice": "am_michael",
-  "speed": 1.08,
-  "lines": [
-    {"text": "NASA once lost a $125 million spacecraft to one tiny mix-up.",
-     "say": "NASA once lost a hundred and twenty five million dollar spacecraft to one tiny mix-up.", "gap": 0.15},
-    {"text": "The builder's software sent its thruster numbers in pounds."},
-    {"text": "NASA's navigation team read them as metric.", "gap": 0.15},
-    {"text": "So every push looked four and a half times smaller than it really was.", "gap": 0.15},
-    {"text": "After nine months in space, it reached Mars flying way too low."},
-    {"text": "In September 1999, the signal went quiet and never came back.",
-     "say": "In September, nineteen ninety-nine, the signal went quiet and never came back.", "gap": 0.4},
-    {"text": "Two smart teams, and nobody asked the dumb question.", "gap": 0.12},
-    {"text": "Which units are we using?", "gap": 0.3},
-    {"text": "Common sense: ask the dumb question first."}
+ "name": "cs01_mars_units",
+ "channel": "A Cause for Common Sense",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "text": "NASA once lost a $125 million spacecraft to one tiny mix-up.",
+   "say": "NASA once lost a hundred and twenty five million dollar spacecraft to one tiny mix-up.",
+   "gap": 0.15
+  },
+  {
+   "text": "The builder's software sent its thruster numbers in pounds."
+  },
+  {
+   "text": "NASA's navigation team read them as metric.",
+   "gap": 0.15
+  },
+  {
+   "text": "So every push looked four and a half times smaller than it really was.",
+   "gap": 0.15
+  },
+  {
+   "text": "After nine months in space, it reached Mars flying way too low."
+  },
+  {
+   "text": "In September 1999, the signal went quiet and never came back.",
+   "say": "In September, nineteen ninety-nine, the signal went quiet and never came back.",
+   "gap": 0.4
+  },
+  {
+   "text": "Two smart teams, and nobody asked the dumb question.",
+   "gap": 0.12
+  },
+  {
+   "text": "Which units are we using?",
+   "gap": 0.3
+  },
+  {
+   "text": "Common sense: ask the dumb question first."
+  }
+ ],
+ "facts": [
+  "Lost Sept 23, 1999 at Mars orbit insertion; launched Dec 11, 1998 (about nine months). NASA mission page + JPL; NSSDC timeline.",
+  "$125 million orbiter. CNN, Sept 30, 1999; Popular Mechanics (via AOL).",
+  "Lockheed Martin (builder, Colorado) ground software gave thruster impulse in pound-force seconds; JPL navigation (California) expected newton-seconds. JPL press release Sept 30, 1999; Mishap Investigation Board Phase I report, Nov 10, 1999; Nature.",
+  "1 lbf-s = 4.45 N-s, so each small-force value was read about 4.45 times too small. MIB report; IEEE Spectrum.",
+  "Arrived about 170 km lower than planned and is believed to have burned up or broken apart in the atmosphere. MIB report; JPL mission page."
+ ],
+ "checked": "2026-12-09",
+ "upload": {
+  "channelId": "UCSaDrg4MJ81wmRueNemmx2Q",
+  "title": "NASA Lost $125 Million Over Pounds vs Metric",
+  "description": "In 1999, NASA's Mars Climate Orbiter reached Mars far too low. One team's software gave thruster numbers in pounds; the navigation team read them as metric. Common Sense and Reality Check put the lesson on the to-do list.\n\nOriginal animated comedy from A Cause for Common Sense. Common Sense and Reality Check are fictional characters. Diagrams are schematic. Original drawings and script; no third-party footage or music.\n\nSources:\nNASA JPL, Sept 30, 1999: https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/\nNASA mission page: https://science.nasa.gov/mission/mars-climate-orbiter\nNASA lessons learned (Mishap Investigation Board): https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf\n\n#Shorts #History #ACauseForCommonSense",
+  "tags": [
+   "history",
+   "NASA",
+   "Mars Climate Orbiter",
+   "metric system",
+   "funny history",
+   "common sense",
+   "space history",
+   "Shorts"
   ],
-  "facts": [
-    "Lost Sept 23, 1999 at Mars orbit insertion; launched Dec 11, 1998 (about nine months). NASA mission page + JPL; NSSDC timeline.",
-    "$125 million orbiter. CNN, Sept 30, 1999; Popular Mechanics (via AOL).",
-    "Lockheed Martin (builder, Colorado) ground software gave thruster impulse in pound-force seconds; JPL navigation (California) expected newton-seconds. JPL press release Sept 30, 1999; Mishap Investigation Board Phase I report, Nov 10, 1999; Nature.",
-    "1 lbf-s = 4.45 N-s, so each small-force value was read about 4.45 times too small. MIB report; IEEE Spectrum.",
-    "Arrived about 170 km lower than planned and is believed to have burned up or broken apart in the atmosphere. MIB report; JPL mission page."
-  ],
-  "checked": "2026-12-09"
+  "categoryId": "27",
+  "aiDisclosure": false,
+  "status": "sample for Johnathan's look review; not uploaded"
+ }
 }
