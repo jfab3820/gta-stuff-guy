@@ -1,0 +1,84 @@
+{
+ "title": "short66_parachute",
+ "renderer": "motion",
+ "theme": "ocean",
+ "voice": {
+  "lines": [
+   {
+    "text": "Jumping off something high in GTA 6? Buy a parachute first."
+   },
+   {
+    "text": "Ammu-Nation sells one. Then equip it from the item wheel."
+   },
+   {
+    "text": "It shares a slot with body armor, so switch to it before you jump."
+   },
+   {
+    "text": "In freefall, press X on PlayStation or A on Xbox to open it."
+   },
+   {
+    "text": "Jumping high? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 HOW TO",
+   "text": [
+    "JUMPING?",
+    "*PARACHUTE*"
+   ],
+   "sub": "Buy one before you fly",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "AMMU-NATION",
+   "big": "*BUY ONE*",
+   "sub": "Then equip it from the wheel"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "SAME SLOT",
+   "cards": [
+    [
+     "BODY ARMOR",
+     "OR"
+    ],
+    [
+     "PARACHUTE",
+     "SWITCH TO IT",
+     true
+    ]
+   ],
+   "note": "Source: Beebom, PowerPyx, games.gg, FinalBoss"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "IN FREEFALL",
+   "cards": [
+    [
+     "PS5",
+     "PRESS X"
+    ],
+    [
+     "XBOX",
+     "PRESS A",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "JUMPING",
+    "*HIGH?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

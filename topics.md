@@ -67,6 +67,14 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Thursday Dec 10 (facts checked Dec 9; Kokoro voice; vidIQ credits at 0, no outliers run)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 66 Parachute | Sold at Ammu-Nation; equip it from the item wheel; it shares a slot with body armor, switch to it; in freefall press X (PS) or A (Xbox) to open | Beebom, PowerPyx, games.gg, PC Gamer, GamerFuzion, FinalBoss | drafted. Cut: price ($250 to $300, sources disagree), free tower/rooftop parachutes and free replacements (one source each), auto-equip when bailing from a plane (one source) |
+| 67 Trading cards | Pawn shops buy collectible cards; rare ones sell for $1,000+; selling doesn't wipe album progress; 480 cards in 18 sets | KeenGamer, Red Bull, NerdSnack, SI, games.gg | drafted. Cut: exact card values, how many sets count for 100% (15 vs 18, sources differ), duplicates (one source) |
+| 68 One pet | No adopting dogs or cats; you can pet street dogs; Jason's snake Dolores is the only pet; her tank breaks in the Chapter 1 fire and she escapes; she's under the back stairs of the Key Lento house | games.gg, Beebom, Gfinity, rosenberryrooms, allthings.how, noping, xboxplay, playnews | drafted. Cut: $5,000 hidden cash (sources disagree on where), feeding for a Focus boost and nest/eggs (one source each) |
+
 ## Wednesday Dec 9 (facts checked Dec 8; Kokoro voice; vidIQ credits at 0, no outliers run)
 
 | Short | Claims | Sources | Status |

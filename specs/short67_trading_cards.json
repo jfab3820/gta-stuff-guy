@@ -1,0 +1,75 @@
+{
+ "title": "short67_trading_cards",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "Got trading cards in GTA 6? Sell them."
+   },
+   {
+    "text": "Pawn shops buy them, and rare ones go for over a thousand dollars."
+   },
+   {
+    "text": "Selling doesn't wipe your progress. The card still counts in your album."
+   },
+   {
+    "text": "There are 480 cards across 18 sets."
+   },
+   {
+    "text": "Best card you've found? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MONEY",
+   "text": [
+    "TRADING",
+    "*CARDS?*"
+   ],
+   "sub": "Sell them",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "PAWN SHOPS",
+   "big": "*$1,000+*",
+   "sub": "For the rare ones"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "STILL COUNTS",
+   "big": "*ALBUM KEPT*",
+   "sub": "Selling doesn't wipe progress",
+   "note": "Source: KeenGamer, Red Bull, NerdSnack"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "TO COLLECT",
+   "cards": [
+    [
+     "CARDS",
+     "480"
+    ],
+    [
+     "SETS",
+     "18",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "BEST",
+    "*CARD?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

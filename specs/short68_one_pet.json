@@ -1,0 +1,76 @@
+{
+ "title": "short68_one_pet",
+ "renderer": "motion",
+ "theme": "sunset",
+ "voice": {
+  "lines": [
+   {
+    "text": "Can you own a pet in GTA 6? Just one, and it's not a dog."
+   },
+   {
+    "text": "You can't adopt a dog or cat, but you can pet dogs on the street."
+   },
+   {
+    "text": "Your one pet is Dolores, Jason's snake."
+   },
+   {
+    "text": "Her tank breaks in the Chapter 1 fire, and she gets away."
+   },
+   {
+    "text": "Go back to the Key Lento house and look under the back stairs."
+   },
+   {
+    "text": "Did you find her? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 SECRET",
+   "text": [
+    "ONE",
+    "*PET*"
+   ],
+   "sub": "And it's not a dog",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "DOGS AND CATS",
+   "big": "*NO DOGS*",
+   "sub": "You can pet street dogs"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "YOUR ONE PET",
+   "big": "*DOLORES*",
+   "sub": "Jason's snake",
+   "note": "Source: games.gg, Beebom, noping, xboxplay"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "CHAPTER 1 FIRE",
+   "big": "*ESCAPED*",
+   "sub": "Her tank breaks in the fire"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "FIND HER",
+   "big": "*KEY LENTO*",
+   "sub": "Under the back stairs"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "FOUND",
+    "*HER?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}
