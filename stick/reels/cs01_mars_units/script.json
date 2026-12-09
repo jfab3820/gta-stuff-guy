@@ -1,0 +1,27 @@
+{
+  "name": "cs01_mars_units",
+  "channel": "A Cause for Common Sense",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lines": [
+    {"text": "NASA once lost a $125 million spacecraft to one tiny mix-up.",
+     "say": "NASA once lost a hundred and twenty five million dollar spacecraft to one tiny mix-up.", "gap": 0.15},
+    {"text": "The builder's software sent its thruster numbers in pounds."},
+    {"text": "NASA's navigation team read them as metric.", "gap": 0.15},
+    {"text": "So every push looked four and a half times smaller than it really was.", "gap": 0.15},
+    {"text": "After nine months in space, it reached Mars flying way too low."},
+    {"text": "In September 1999, the signal went quiet and never came back.",
+     "say": "In September, nineteen ninety-nine, the signal went quiet and never came back.", "gap": 0.4},
+    {"text": "Two smart teams, and nobody asked the dumb question.", "gap": 0.12},
+    {"text": "Which units are we using?", "gap": 0.3},
+    {"text": "Common sense: ask the dumb question first."}
+  ],
+  "facts": [
+    "Lost Sept 23, 1999 at Mars orbit insertion; launched Dec 11, 1998 (about nine months). NASA mission page + JPL; NSSDC timeline.",
+    "$125 million orbiter. CNN, Sept 30, 1999; Popular Mechanics (via AOL).",
+    "Lockheed Martin (builder, Colorado) ground software gave thruster impulse in pound-force seconds; JPL navigation (California) expected newton-seconds. JPL press release Sept 30, 1999; Mishap Investigation Board Phase I report, Nov 10, 1999; Nature.",
+    "1 lbf-s = 4.45 N-s, so each small-force value was read about 4.45 times too small. MIB report; IEEE Spectrum.",
+    "Arrived about 170 km lower than planned and is believed to have burned up or broken apart in the atmosphere. MIB report; JPL mission page."
+  ],
+  "checked": "2026-12-09"
+}
