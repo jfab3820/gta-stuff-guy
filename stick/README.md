@@ -26,8 +26,11 @@ A full 35-second build takes a few minutes (4 render workers).
 
 - `web/`: the engine (Artem Novitckii's MIT stick-figure engine, `LICENSE-engine.txt`), plus
   `kit.js` with the two hosts, sets (studio, office, space), props and text helpers.
-- Hosts: Common Sense Correspondent (`CSC`: navy, glasses, red tie) and Reality Check Reporter
-  (`RCR`: teal, yellow cap). Fictional, original designs.
+- Hosts: always a man and a woman (Johnathan, Dec 9). Common Sense (`CS`, he: navy, glasses, red
+  tie, short dark hair, Kokoro `am_michael`) and Reality Check (`RC`, she: teal, brown ponytail,
+  yellow scrunchie, Kokoro `af_heart`). Fictional, original designs. Write the script as dialogue:
+  give each line a `who`, and `drawHost(ctx, 'CS'|'RC', t, ...)` moves that host's mouth with the
+  voice. `camOn(who, t)` frames one host, `twoShot(t)` both. Captions take the speaker's color.
 - `audio_kit.py`: music styles `playful` (minor/major), `tense`, `button`; effects `pop`,
   `stamp`, `whoosh`, `static`, `wahwah`, `ding`, `boing`, `riser`, `tick`, `scribble` and more.
   Whooshes are added at every whip cut.
