@@ -12,7 +12,7 @@ const fs = require('fs');
   page.on('console', m => console.log('[page]', m.text()));
   page.on('pageerror', e => console.log('[err]', e.message));
   await page.goto('file://' + process.cwd() + '/web/index.html');
-  await page.evaluate(async () => { await document.fonts.load('700 40px Poppins'); });
+  await page.evaluate(async () => { await Promise.all(['700', '800', '900'].map(w => document.fonts.load(w + ' 40px Poppins'))); });
   const total = await page.evaluate(() => window.TOTAL_FRAMES);
   if (mode === 'spans') {
     const info = await page.evaluate(() => ({ spans: window.SHOT_SPANS, tr: SHOTS.map(s => s.tr || ''), dur: window.DUR, frames: window.TOTAL_FRAMES, sfx: window.SFX_CUES || [], music: window.MUSIC_CUES || [] }));

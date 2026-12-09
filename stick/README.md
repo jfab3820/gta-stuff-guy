@@ -36,3 +36,20 @@ A full 35-second build takes a few minutes (4 render workers).
   Whooshes are added at every whip cut.
 - Captions: lowercase, 1 to 2 words, at y 1345. Keep faces out of y 1250 to 1420 and keep
   everything inside x 100 to 980, y 220 to 1500.
+
+## 3D layer (Dec 9 look test)
+
+Johnathan asked for a quality jump, so the hosts now also exist as 3D "vinyl toy" characters.
+`web/k3d.js` builds them with three.js r170 (MIT, `web/three.bundle.js`, `LICENSE-three.txt`)
+and renders in the container's software WebGL at about 0.4 s a frame, so a 30 s Short renders in
+about 4 minutes. A 3D shot renders into an offscreen canvas and is drawn onto the 2D frame with
+`K3.draw(ctx)`, so captions, pop text, sfx and music cues work as before.
+
+- `K3.studio()`: the desk set. Background (slats, shelves, neon sign, string lights) renders at
+  1/4 size and is blurred for depth of field; the desk, props and both hosts render sharp on top.
+- `K3.host(o)`: a rigged host. `pose({ open, blink, gaze, nod, yaw, roll, brows, smile, arms })`
+  every frame; arms are `{ raise, fwd, bend, wristZ }` (shoulder swings forward, elbow bends forward).
+- `K3.space()`: starfield, Mars (fractal-noise texture, atmosphere glow), the orbiter, re-entry fire
+  (`update({ t, heat, breakAt, flow })`) and a dotted course (`course(from, to, k, t, cam)`).
+- Aim the camera (`K3.aim`) before rendering a shot, never after.
+- `reels/cs01_3d_look/` is the first four lines of cs01 rebuilt in 3D (not for upload).

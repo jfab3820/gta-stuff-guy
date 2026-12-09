@@ -1,0 +1,47 @@
+{
+ "channel": "A Cause for Common Sense",
+ "checked": "2026-12-09",
+ "voices": {
+  "CS": {
+   "voice": "am_michael",
+   "speed": 1.08
+  },
+  "RC": {
+   "voice": "af_heart",
+   "speed": 1.05
+  }
+ },
+ "cast": "Common Sense (CS, he) explains; Reality Check (RC, she) reacts and asks the question. Always a man and a woman (Johnathan, Dec 9).",
+ "name": "cs01_3d_look",
+ "note": "3D look test: the first four lines of cs01 (same voices as the stick v2) rebuilt in the 3D style. Not for upload.",
+ "lines": [
+  {
+   "who": "CS",
+   "text": "In 1999, NASA lost a $125 million spacecraft.",
+   "say": "In nineteen ninety-nine, NASA lost a hundred and twenty five million dollar spacecraft.",
+   "gap": 0.2
+  },
+  {
+   "who": "RC",
+   "text": "Lost it? Did they check the couch?",
+   "gap": 0.25
+  },
+  {
+   "who": "CS",
+   "text": "It was headed for Mars. One team sent the thruster numbers in pounds.",
+   "gap": 0.1
+  },
+  {
+   "who": "CS",
+   "text": "NASA's navigators read them as metric.",
+   "gap": 0.2
+  }
+ ],
+ "facts": [
+  "Lost Sept 23, 1999 at Mars orbit insertion; launched Dec 11, 1998 (about nine months). NASA mission page + JPL; NSSDC timeline.",
+  "$125 million orbiter. CNN, Sept 30, 1999; Popular Mechanics (via AOL).",
+  "Lockheed Martin (builder, Colorado) ground software gave thruster impulse in pound-force seconds; JPL navigation (California) expected newton-seconds. JPL press release Sept 30, 1999; Mishap Investigation Board Phase I report, Nov 10, 1999; Nature.",
+  "1 lbf-s = 4.45 N-s, so each small-force value was read about 4.45 times too small. MIB report; IEEE Spectrum.",
+  "Arrived about 170 km lower than planned and is believed to have burned up or broken apart in the atmosphere. MIB report; JPL mission page."
+ ]
+}

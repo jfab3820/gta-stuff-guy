@@ -32,8 +32,9 @@ function drawCaption(ctx, t) {
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.translate(540, 1345); ctx.scale(sc, sc);
   ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 5;
   const ln = (typeof LINES !== 'undefined') && LINES[c.words[0].line], col = (ln && window.CAPTION_COLORS && CAPTION_COLORS[ln.who]) || '#fff';
-  text(ctx, capText(c.text), 0, 0, 70, col, '#111', 13, 'Poppins', 700);
-  ctx.shadowColor = 'transparent'; text(ctx, capText(c.text), 0, 0, 70, col, '#111', 0, 'Poppins', 700);
+  const cw = window.CAPTION_WEIGHT || 700, cs = window.CAPTION_SIZE || 70;
+  text(ctx, capText(c.text), 0, 0, cs, col, '#111', cs * .19, 'Poppins', cw);
+  ctx.shadowColor = 'transparent'; text(ctx, capText(c.text), 0, 0, cs, col, '#111', 0, 'Poppins', cw);
   ctx.restore();
 }
 function renderShot(ctx, i, t) {
