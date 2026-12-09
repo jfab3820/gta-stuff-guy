@@ -108,10 +108,13 @@ function paperSheet(ctx, p, label) {
 }
 
 // ---------- sets ----------
-function studioBG(ctx, cam, t, o = {}) {
-  // back wall, slightly soft for depth: half painted, half bare studs (the studio is still unfinished)
-  applyCam(ctx, cam, .6);
-  ctx.save(); ctx.filter = `blur(${o.blur == null ? 2.5 : o.blur}px)`;
+// the back wall is static, so it is drawn and blurred once, then reused every frame (blurring it
+// live made renders ~15x slower)
+const WALL = { x0: -500, y0: -500, w: 2080, h: 1800, cache: {} };
+function wallLayer(blur) {
+  if (WALL.cache[blur]) return WALL.cache[blur];
+  const raw = document.createElement('canvas'); raw.width = WALL.w; raw.height = WALL.h;
+  const ctx = raw.getContext('2d'); ctx.translate(-WALL.x0, -WALL.y0);
   const g = ctx.createLinearGradient(0, -200, 0, 1200); g.addColorStop(0, '#f6e9d2'); g.addColorStop(1, '#e4cfad');
   ctx.fillStyle = g; ctx.fillRect(-500, -500, 2080, 1800);
   for (let y = -380; y < 1200; y += 64) line(ctx, -500, y, 700, y, 2, 'rgba(160,120,70,.06)');
@@ -123,7 +126,7 @@ function studioBG(ctx, cam, t, o = {}) {
   const books = [['#e0392f', 30, 120], ['#1B3A5C', 26, 140], ['#f2b52a', 34, 110], ['#3ABFBF', 24, 130], ['#7a4bc4', 30, 116]];
   let bx = 80; books.forEach(([c, w, h], i) => { ctx.save(); ctx.translate(bx + w / 2, 640); ctx.rotate(i === 4 ? -.25 : 0); rrect(ctx, -w / 2, -h, w, h, 4); fillStroke(ctx, c, 4); line(ctx, -w / 2 + 5, -h + 18, w / 2 - 5, -h + 18, 3, 'rgba(255,255,255,.5)'); ctx.restore(); bx += w + (i === 3 ? 22 : 2); });
   rrect(ctx, 300, 560, 60, 80, 8); fillStroke(ctx, '#c46a3a', 5);
-  for (let i = 0; i < 6; i++) { ctx.save(); ctx.translate(330, 565); ctx.rotate(-1.1 + i * .45 + Math.sin(t * 1.3 + i) * .04); ellipse(ctx, 0, -55, 18, 52); fillStroke(ctx, i % 2 ? '#3fa35b' : '#2e8a4c', 4); ctx.restore(); }
+  for (let i = 0; i < 6; i++) { ctx.save(); ctx.translate(330, 565); ctx.rotate(-1.1 + i * .45 + 0); ellipse(ctx, 0, -55, 18, 52); fillStroke(ctx, i % 2 ? '#3fa35b' : '#2e8a4c', 4); ctx.restore(); }
   rrect(ctx, 398, 600, 56, 40, 6); fillStroke(ctx, '#e8c04a', 4); circle(ctx, 426, 578, 22); fillStroke(ctx, '#e8c04a', 4); text(ctx, 'DAY 1', 426, 621, 15, INK, INK, 0);
   // show sign with painter's tape
   ctx.save(); ctx.translate(330, 420); ctx.rotate(-.035);
@@ -134,7 +137,14 @@ function studioBG(ctx, cam, t, o = {}) {
   // floor lamp on the stud side
   line(ctx, 990, 1180, 990, 520, 10, '#3b3b46'); ellipse(ctx, 990, 1180, 70, 14); fillStroke(ctx, '#3b3b46', 4);
   ctx.beginPath(); ctx.moveTo(930, 520); ctx.lineTo(1050, 520); ctx.lineTo(1025, 440); ctx.lineTo(955, 440); ctx.closePath(); fillStroke(ctx, '#f2b52a', 5);
-  ctx.restore();
+  const out = document.createElement('canvas'); out.width = WALL.w; out.height = WALL.h;
+  const oc = out.getContext('2d'); oc.filter = `blur(${blur}px)`; oc.drawImage(raw, 0, 0);
+  return (WALL.cache[blur] = out);
+}
+function studioBG(ctx, cam, t, o = {}) {
+  // back wall, slightly soft for depth: half painted, half bare studs (the studio is still unfinished)
+  applyCam(ctx, cam, .6);
+  ctx.drawImage(wallLayer(o.blur == null ? 2.5 : o.blur), WALL.x0, WALL.y0);
   // warm lamp glow and a key light from the upper left
   ctx.save(); ctx.globalCompositeOperation = 'screen';
   let lg = ctx.createRadialGradient(990, 560, 20, 990, 640, 520); lg.addColorStop(0, 'rgba(255,210,120,.55)'); lg.addColorStop(1, 'rgba(255,200,110,0)'); ctx.fillStyle = lg; ctx.fillRect(400, 0, 1200, 1300);
