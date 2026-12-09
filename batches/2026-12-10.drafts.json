@@ -1,0 +1,9 @@
+{
+ "status": "drafted Dec 9 morning (Kokoro voice), waiting for Johnathan's yes",
+ "commit": "312c6c4fdcad21733c36d8c001ed727838ba0366",
+ "drafts": [
+  {"id": "short66_parachute", "slot": "2026-12-10T12:30:00-06:00", "uploadId": "e3fa709f-ee28-4156-9646-6ef5a925afa4", "postId": "47ac9c8d-57fa-48ec-8221-190962eba218", "revision": "8732ae26"},
+  {"id": "short67_trading_cards", "slot": "2026-12-10T16:30:00-06:00", "uploadId": "128a02f1-3ff6-4d7c-9739-9abbb0aa532b", "postId": "ea0342ae-2874-46c7-94ed-f98ad1a64e5c", "revision": "fdde463c"},
+  {"id": "short68_one_pet", "slot": "2026-12-10T19:30:00-06:00", "uploadId": "a4186bb0-912f-43d8-8b0e-e1c76d6762f5", "postId": "3ec46e67-5ab8-4d8f-ae51-c6a06b71eb2b", "revision": "c11e5dad"}
+ ]
+}
