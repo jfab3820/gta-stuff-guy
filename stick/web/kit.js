@@ -1,9 +1,27 @@
 // ---------- shared kit for A Cause for Common Sense stick reels ----------
 // Loaded after words.js (WORDS, LINES, VO_END from make.py) and before the reel's shots.js.
 
-// The two hosts: fictional people, original stick designs.
-const CSC = { cols: ['#1B3A5C', '#1B3A5C'], hat: 'none', glasses: true, tie: '#e0392f', belt: false };   // Common Sense Correspondent
-const RCR = { cols: ['#3ABFBF', '#3ABFBF'], hat: 'cap', hatCol: '#f2b52a', belt: false };               // Reality Check Reporter
+// The two hosts: fictional people, original stick designs. Always a man and a woman (Johnathan, Dec 9).
+// Common Sense (he): navy, glasses, red tie, short dark hair. Reality Check (she): teal, ponytail, yellow scrunchie.
+const CSC = { cols: ['#1B3A5C', '#1B3A5C'], hat: 'none', glasses: true, tie: '#e0392f', belt: false, hair: { style: 'short', col: '#2b2230' } };
+const RCR = { cols: ['#3ABFBF', '#3ABFBF'], hat: 'none', belt: false, lashes: true, earrings: '#f2c230', hair: { style: 'ponytail', col: '#5a3420', tie: '#f2b52a' } };
+const HOST = { CS: CSC, RC: RCR };
+window.CAPTION_COLORS = { CS: '#ffffff', RC: '#ffe14d' };  // captions take the speaker's color
+// where the hosts stand in the studio (feet), and a camera that frames one of them
+const SPOT = { CS: { x: 300, y: 1240, s: 560, flip: 1 }, RC: { x: 775, y: 1240, s: 560, flip: -1 } };
+function camOn(who, t, z = 1.45, a = 2) { const h = handheld(t, a), sp = SPOT[who]; return { x: sp.x + (who === 'CS' ? 40 : -40) + h[0], y: 930 + h[1], z }; }
+function twoShot(t, z = 1, a = 3) { const h = handheld(t, a); return { x: 540 + h[0], y: 960 + h[1], z }; }
+// voice level 0..1 for a host at time t (from make.py), drives the mouth and a little head motion
+const amp = (who, t) => { const A = (window.AMP || {})[who]; if (!A) return 0; const f = t * 30, i = Math.floor(f), k = f - i; return lerp(A[i] || 0, A[i + 1] || 0, k); };
+function drawHost(ctx, who, t, o = {}) {
+  const a = amp(who, t), sp = SPOT[who];
+  const face = Object.assign({ open: a, blink: blinkAt(t, who === 'CS' ? 3.1 : 2.7, who === 'CS' ? 0 : 1.3), turn: .25 }, o.face || {});
+  drawStick(ctx, C(HOST[who], Object.assign({}, sp, o, { face, t,
+    bob: (o.bob || 0) + Math.sin(t * 2.2 + (who === 'CS' ? 0 : 1)) * .004 - a * .008,
+    headTilt: (o.headTilt || 0) + Math.sin(t * 2.7) * .03 * a + Math.sin(t * .9 + (who === 'CS' ? 0 : 2)) * .015 })));
+}
+// a talking hand: gestures with the voice
+const gesture = (who, t, base = [.55, -1.0]) => { const a = amp(who, t); return [base[0] + a * .5 + Math.sin(t * 5) * .08 * a, base[1] + a * .5]; };
 const C = (base, extra) => Object.assign({}, base, extra);
 const SHOTS = [];
 const SFX_CUES = [], MUSIC_CUES = [];
@@ -90,35 +108,66 @@ function paperSheet(ctx, p, label) {
 }
 
 // ---------- sets ----------
-function studioBG(ctx, cam, t) {
+function studioBG(ctx, cam, t, o = {}) {
+  // back wall, slightly soft for depth: half painted, half bare studs (the studio is still unfinished)
   applyCam(ctx, cam, .6);
-  // wall: half painted, half bare studs (the studio is still unfinished)
-  const g = ctx.createLinearGradient(0, -200, 0, 1200); g.addColorStop(0, '#f3e6cf'); g.addColorStop(1, '#e6d2b2');
-  ctx.fillStyle = g; ctx.fillRect(-400, -400, 1880, 1700);
-  ctx.fillStyle = '#d9c7a6'; ctx.fillRect(700, -400, 780, 1700);
-  for (let x = 720; x < 1480; x += 120) { ctx.fillStyle = '#f0a7b5'; ctx.fillRect(x + 22, -400, 98, 1700); ctx.fillStyle = 'rgba(255,255,255,.18)'; for (let y = -380; y < 1300; y += 46) ctx.fillRect(x + 26, y, 90, 14); rrect(ctx, x, -400, 24, 1700, 0); fillStroke(ctx, '#c89b62', 4); }
-  line(ctx, 700, -400, 700, 1300, 8, '#b69a72');
-  // hand-made show sign, painter's tape corners
-  ctx.save(); ctx.translate(330, 470); ctx.rotate(-.035);
+  ctx.save(); ctx.filter = `blur(${o.blur == null ? 2.5 : o.blur}px)`;
+  const g = ctx.createLinearGradient(0, -200, 0, 1200); g.addColorStop(0, '#f6e9d2'); g.addColorStop(1, '#e4cfad');
+  ctx.fillStyle = g; ctx.fillRect(-500, -500, 2080, 1800);
+  for (let y = -380; y < 1200; y += 64) line(ctx, -500, y, 700, y, 2, 'rgba(160,120,70,.06)');
+  ctx.fillStyle = '#d9c7a6'; ctx.fillRect(700, -500, 900, 1800);
+  for (let x = 720; x < 1580; x += 120) { ctx.fillStyle = '#f0a7b5'; ctx.fillRect(x + 22, -500, 98, 1800); ctx.fillStyle = 'rgba(255,255,255,.18)'; for (let y = -480; y < 1300; y += 46) ctx.fillRect(x + 26, y, 90, 14); rrect(ctx, x, -500, 24, 1800, 0); fillStroke(ctx, '#c89b62', 4); }
+  line(ctx, 700, -500, 700, 1300, 8, '#b69a72');
+  // shelf: books, a plant, a trophy that says "DAY 1"
+  rrect(ctx, 60, 640, 420, 22, 4); fillStroke(ctx, '#a0693c', 5);
+  const books = [['#e0392f', 30, 120], ['#1B3A5C', 26, 140], ['#f2b52a', 34, 110], ['#3ABFBF', 24, 130], ['#7a4bc4', 30, 116]];
+  let bx = 80; books.forEach(([c, w, h], i) => { ctx.save(); ctx.translate(bx + w / 2, 640); ctx.rotate(i === 4 ? -.25 : 0); rrect(ctx, -w / 2, -h, w, h, 4); fillStroke(ctx, c, 4); line(ctx, -w / 2 + 5, -h + 18, w / 2 - 5, -h + 18, 3, 'rgba(255,255,255,.5)'); ctx.restore(); bx += w + (i === 3 ? 22 : 2); });
+  rrect(ctx, 300, 560, 60, 80, 8); fillStroke(ctx, '#c46a3a', 5);
+  for (let i = 0; i < 6; i++) { ctx.save(); ctx.translate(330, 565); ctx.rotate(-1.1 + i * .45 + Math.sin(t * 1.3 + i) * .04); ellipse(ctx, 0, -55, 18, 52); fillStroke(ctx, i % 2 ? '#3fa35b' : '#2e8a4c', 4); ctx.restore(); }
+  rrect(ctx, 398, 600, 56, 40, 6); fillStroke(ctx, '#e8c04a', 4); circle(ctx, 426, 578, 22); fillStroke(ctx, '#e8c04a', 4); text(ctx, 'DAY 1', 426, 621, 15, INK, INK, 0);
+  // show sign with painter's tape
+  ctx.save(); ctx.translate(330, 420); ctx.rotate(-.035);
   rrect(ctx, -230, -70, 460, 140, 14); fillStroke(ctx, '#1B3A5C', 7);
   text(ctx, 'COMMON SENSE', 0, -8, 58, '#fff', INK, 0); text(ctx, 'ON AIR-ISH', 0, 44, 28, '#3ABFBF', INK, 0);
   for (const [tx, ty, r] of [[-225, -66, -.6], [225, -66, .6]]) { ctx.save(); ctx.translate(tx, ty); ctx.rotate(r); ctx.fillStyle = 'rgba(70,170,220,.85)'; ctx.fillRect(-34, -12, 68, 24); ctx.restore(); }
   ctx.restore();
+  // floor lamp on the stud side
+  line(ctx, 990, 1180, 990, 520, 10, '#3b3b46'); ellipse(ctx, 990, 1180, 70, 14); fillStroke(ctx, '#3b3b46', 4);
+  ctx.beginPath(); ctx.moveTo(930, 520); ctx.lineTo(1050, 520); ctx.lineTo(1025, 440); ctx.lineTo(955, 440); ctx.closePath(); fillStroke(ctx, '#f2b52a', 5);
+  ctx.restore();
+  // warm lamp glow and a key light from the upper left
+  ctx.save(); ctx.globalCompositeOperation = 'screen';
+  let lg = ctx.createRadialGradient(990, 560, 20, 990, 640, 520); lg.addColorStop(0, 'rgba(255,210,120,.55)'); lg.addColorStop(1, 'rgba(255,200,110,0)'); ctx.fillStyle = lg; ctx.fillRect(400, 0, 1200, 1300);
+  lg = ctx.createRadialGradient(200, 100, 50, 300, 300, 1100); lg.addColorStop(0, 'rgba(255,245,225,.35)'); lg.addColorStop(1, 'rgba(255,245,225,0)'); ctx.fillStyle = lg; ctx.fillRect(-500, -500, 2080, 1800);
+  ctx.restore();
   // floor
   applyCam(ctx, cam, .85);
-  ctx.fillStyle = '#b98252'; ctx.fillRect(-400, 1180, 1880, 1100);
-  for (let i = -8; i < 16; i++) line(ctx, 540 + i * 140, 1180, 540 + i * 330, 2300, 3, 'rgba(90,50,20,.35)');
-  line(ctx, -400, 1180, 1480, 1180, 6, '#8a5a34');
+  const fg = ctx.createLinearGradient(0, 1180, 0, 2200); fg.addColorStop(0, '#a8714a'); fg.addColorStop(1, '#c48d5c');
+  ctx.fillStyle = fg; ctx.fillRect(-500, 1180, 2080, 1200);
+  for (let i = -10; i < 18; i++) line(ctx, 540 + i * 140, 1180, 540 + i * 330, 2300, 3, 'rgba(90,50,20,.3)');
+  line(ctx, -500, 1180, 1580, 1180, 6, '#7a4a28');
+  ctx.save(); ctx.globalAlpha = .35; ellipse(ctx, 540, 1260, 620, 70); ctx.fillStyle = '#3ABFBF'; ctx.fill(); ctx.restore();
 }
 function desk(ctx, cam, y = 1090) {
   applyCam(ctx, cam, 1);
-  rrect(ctx, 90, y, 900, 46, 10); fillStroke(ctx, '#a0693c', 6);
-  rrect(ctx, 120, y + 40, 840, 300, 6); fillStroke(ctx, '#7a4a28', 6);
-  ctx.save(); rrect(ctx, 120, y + 40, 840, 300, 6); ctx.clip(); ctx.fillStyle = 'rgba(40,10,0,.18)'; ctx.fillRect(700, y, 300, 400); ctx.restore();
-  // podcast mic
+  // soft shadow on the floor, then the desk
+  ctx.save(); ctx.globalAlpha = .25; ellipse(ctx, 540, y + 360, 520, 50); ctx.fillStyle = '#2a1408'; ctx.fill(); ctx.restore();
+  rrect(ctx, 120, y + 40, 840, 320, 8); fillStroke(ctx, '#7a4a28', 6);
+  ctx.save(); rrect(ctx, 120, y + 40, 840, 320, 8); ctx.clip();
+  for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.moveTo(120, y + 80 + i * 48); ctx.bezierCurveTo(400, y + 60 + i * 48, 700, y + 110 + i * 48, 960, y + 84 + i * 48); ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(40,15,0,.18)'; ctx.stroke(); }
+  ctx.fillStyle = 'rgba(40,10,0,.2)'; ctx.fillRect(720, y, 300, 400);
+  ctx.restore();
+  rrect(ctx, 90, y, 900, 48, 12); fillStroke(ctx, '#b07a48', 6);
+  ctx.fillStyle = 'rgba(255,255,255,.18)'; ctx.fillRect(100, y + 6, 880, 8);
+  // a stack of notes
+  ctx.save(); ctx.translate(880, y - 6); ctx.rotate(-.04); for (let i = 0; i < 3; i++) { rrect(ctx, -60 + i * 4, -8 - i * 7, 120, 12, 3); fillStroke(ctx, '#fffdf6', 4); } ctx.restore();
+  // podcast mic on an arm
   line(ctx, 540, y, 540, y - 110, 9, '#3b3b46'); rrect(ctx, 516, y - 190, 48, 90, 22); fillStroke(ctx, '#55565f', 5);
   for (let i = 0; i < 4; i++) line(ctx, 522, y - 170 + i * 18, 558, y - 170 + i * 18, 3, '#2b2b33');
   ellipse(ctx, 540, y + 4, 60, 12); fillStroke(ctx, '#3b3b46', 4);
+  // mug
+  rrect(ctx, 150, y - 70, 56, 70, 10); fillStroke(ctx, '#f6f2ea', 5); ctx.beginPath(); ctx.arc(210, y - 38, 16, -1.3, 1.3); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+  rrect(ctx, 150, y - 50, 56, 16, 0); ctx.fillStyle = '#e0392f'; ctx.fill();
 }
 function monitor(ctx, x, y, w, h, drawScreen) {
   rrect(ctx, x - w / 2 - 16, y - h / 2 - 16, w + 32, h + 32, 18); fillStroke(ctx, '#2b2b33', 6);

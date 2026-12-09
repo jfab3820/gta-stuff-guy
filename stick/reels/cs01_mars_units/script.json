@@ -1,43 +1,67 @@
 {
  "name": "cs01_mars_units",
  "channel": "A Cause for Common Sense",
- "voice": "am_michael",
- "speed": 1.08,
  "lines": [
   {
-   "text": "NASA once lost a $125 million spacecraft to one tiny mix-up.",
-   "say": "NASA once lost a hundred and twenty five million dollar spacecraft to one tiny mix-up.",
+   "who": "CS",
+   "text": "In 1999, NASA lost a $125 million spacecraft.",
+   "say": "In nineteen ninety-nine, NASA lost a hundred and twenty five million dollar spacecraft.",
+   "gap": 0.2
+  },
+  {
+   "who": "RC",
+   "text": "Lost it? Did they check the couch?",
+   "gap": 0.25
+  },
+  {
+   "who": "CS",
+   "text": "It was headed for Mars. One team sent the thruster numbers in pounds.",
+   "gap": 0.1
+  },
+  {
+   "who": "CS",
+   "text": "NASA's navigators read them as metric.",
+   "gap": 0.2
+  },
+  {
+   "who": "RC",
+   "text": "So every push got counted four and a half times too small.",
+   "gap": 0.2
+  },
+  {
+   "who": "CS",
+   "text": "After nine months in space, it reached Mars way too low.",
    "gap": 0.15
   },
   {
-   "text": "The builder's software sent its thruster numbers in pounds."
-  },
-  {
-   "text": "NASA's navigation team read them as metric.",
-   "gap": 0.15
-  },
-  {
-   "text": "So every push looked four and a half times smaller than it really was.",
-   "gap": 0.15
-  },
-  {
-   "text": "After nine months in space, it reached Mars flying way too low."
-  },
-  {
+   "who": "CS",
    "text": "In September 1999, the signal went quiet and never came back.",
    "say": "In September, nineteen ninety-nine, the signal went quiet and never came back.",
-   "gap": 0.4
+   "gap": 0.45
   },
   {
-   "text": "Two smart teams, and nobody asked the dumb question.",
-   "gap": 0.12
+   "who": "RC",
+   "text": "Two smart teams, and nobody asked the dumb question?",
+   "gap": 0.15
   },
   {
+   "who": "CS",
+   "text": "Which is?",
+   "gap": 0.15
+  },
+  {
+   "who": "RC",
    "text": "Which units are we using?",
    "gap": 0.3
   },
   {
-   "text": "Common sense: ask the dumb question first."
+   "who": "CS",
+   "text": "That's going on the to-do list.",
+   "gap": 0.15
+  },
+  {
+   "who": "RC",
+   "text": "Top of the list. Ask the dumb question first."
   }
  ],
  "facts": [
@@ -51,7 +75,7 @@
  "upload": {
   "channelId": "UCSaDrg4MJ81wmRueNemmx2Q",
   "title": "NASA Lost $125 Million Over Pounds vs Metric",
-  "description": "In 1999, NASA's Mars Climate Orbiter reached Mars far too low. One team's software gave thruster numbers in pounds; the navigation team read them as metric. Common Sense and Reality Check put the lesson on the to-do list.\n\nOriginal animated comedy from A Cause for Common Sense. Common Sense and Reality Check are fictional characters. Diagrams are schematic. Original drawings and script; no third-party footage or music.\n\nSources:\nNASA JPL, Sept 30, 1999: https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/\nNASA mission page: https://science.nasa.gov/mission/mars-climate-orbiter\nNASA lessons learned (Mishap Investigation Board): https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf\n\n#Shorts #History #ACauseForCommonSense",
+  "description": "In 1999, NASA's Mars Climate Orbiter reached Mars far too low. One team's software gave thruster numbers in pounds; the navigators read them as metric. Common Sense and Reality Check put the lesson at the top of the to-do list.\n\nOriginal animated comedy from A Cause for Common Sense. Common Sense and Reality Check are fictional characters. Diagrams are schematic. Original drawings and script; no third-party footage or music.\n\nSources:\nNASA JPL, Sept 30, 1999: https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/\nNASA mission page: https://science.nasa.gov/mission/mars-climate-orbiter\nNASA lessons learned (Mishap Investigation Board): https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf\n\n#Shorts #History #ACauseForCommonSense",
   "tags": [
    "history",
    "NASA",
@@ -65,5 +89,16 @@
   "categoryId": "27",
   "aiDisclosure": false,
   "status": "sample for Johnathan's look review; not uploaded"
- }
+ },
+ "voices": {
+  "CS": {
+   "voice": "am_michael",
+   "speed": 1.08
+  },
+  "RC": {
+   "voice": "af_heart",
+   "speed": 1.05
+  }
+ },
+ "cast": "Common Sense (CS, he) explains; Reality Check (RC, she) reacts and asks the question. Always a man and a woman (Johnathan, Dec 9)."
 }

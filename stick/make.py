@@ -41,13 +41,19 @@ def load_reel(reel_dir):
     return spec, name
 
 
+def line_voice(spec, ln):
+    """(voice, speed) for a line: its speaker's entry in spec["voices"], else the reel default."""
+    v = spec.get("voices", {}).get(ln.get("who", ""), {})
+    return v.get("voice", spec.get("voice", "am_michael")), v.get("speed", spec.get("speed", 1.08))
+
+
 def voice_lines(spec):
     from kokoro_onnx import Kokoro
-    voice, speed = spec.get("voice", "am_michael"), spec.get("speed", 1.08)
     kokoro = None
     os.makedirs(os.path.join(ROOT, "work", "kokoro"), exist_ok=True)
     clips = []
     for ln in spec["lines"]:
+        voice, speed = line_voice(spec, ln)
         say = ln.get("say", ln["text"])
         key = hashlib.sha1(("%s|%s|%s" % (voice, speed, say)).encode()).hexdigest()[:16]
         path = os.path.join(ROOT, "work", "kokoro", key + ".wav")
@@ -113,7 +119,8 @@ def assemble(spec, clips):
     sr = clips[0][1]
     t, parts, lines, words = LEAD, [np.zeros(int(LEAD * sr))], [], []
     for i, ((x, _), ln) in enumerate(zip(clips, spec["lines"])):
-        lines.append({"s": round(t + PAD_IN, 3), "e": round(t + len(x) / sr - PAD_OUT, 3), "text": ln["text"]})
+        lines.append({"s": round(t + PAD_IN, 3), "e": round(t + len(x) / sr - PAD_OUT, 3), "text": ln["text"],
+                      "who": ln.get("who", "")})
         words += word_times(ln["text"], x, sr, t, i)
         gap = ln.get("gap", GAP) if i < len(clips) - 1 else 0
         parts += [x, np.zeros(int(gap * sr))]
@@ -122,20 +129,45 @@ def assemble(spec, clips):
     return vo, sr, lines, words
 
 
+def mouth_levels(spec, clips, lines, frames):
+    """Per speaker, a 0..1 voice level for each video frame (30 fps): drives the mouths."""
+    amp = {}
+    for (x, sr), ln, info in zip(clips, spec["lines"], lines):
+        who = ln.get("who", "")
+        if not who:
+            continue
+        a = amp.setdefault(who, np.zeros(frames))
+        t0 = info["s"] - PAD_IN
+        hop = sr / 30.0
+        for k in range(int(len(x) / hop)):
+            f = int(round(t0 * 30)) + k
+            if 0 <= f < frames:
+                seg = x[int(k * hop):int((k + 1) * hop)]
+                a[f] = max(a[f], float(np.sqrt(np.mean(seg ** 2))))
+    out = {}
+    for who, a in amp.items():
+        ref = np.percentile(a[a > 0], 90) if np.any(a > 0) else 1
+        lv = np.clip((a / ref - .12) / .88, 0, 1)
+        lv = np.convolve(lv, [.25, .5, .25], mode="same")
+        out[who] = [round(float(v), 2) for v in lv]
+    return out
+
+
 def build_dir(name):
     d = os.path.join(ROOT, "work", "stick", name)
     os.makedirs(d, exist_ok=True)
     return d
 
 
-def stage_web(reel_dir, bdir, lines, words, vo_end):
+def stage_web(reel_dir, bdir, lines, words, vo_end, amp):
     web = os.path.join(bdir, "web")
     if os.path.exists(web):
         shutil.rmtree(web)
     shutil.copytree(os.path.join(HERE, "web"), web)
     shutil.copy(os.path.join(reel_dir, "shots.js"), os.path.join(web, "shots.js"))
     with open(os.path.join(web, "words.js"), "w") as f:
-        f.write("const WORDS=%s;\nconst LINES=%s;\nconst VO_END=%.3f;\n" % (json.dumps(words), json.dumps(lines), vo_end))
+        f.write("const WORDS=%s;\nconst LINES=%s;\nconst VO_END=%.3f;\nwindow.AMP=%s;\n"
+                % (json.dumps(words), json.dumps(lines), vo_end, json.dumps(amp, separators=(",", ":"))))
     with open(os.path.join(web, "warp.js"), "w") as f:
         f.write("window.WARP=null;\n")
 
@@ -163,7 +195,7 @@ def render_video(bdir, n_shots, out_path, audio_path):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(seg, "list.txt"),
                     "-c", "copy", silent], check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-i", audio_path,
-                    "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
                     "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
                     "-ar", "48000", "-shortest", "-movflags", "+faststart", out_path], check=True)
 
@@ -180,11 +212,12 @@ def main():
     sf.write(os.path.join(bdir, "vo.wav"), vo, sr, subtype="PCM_16")
     json.dump({"lines": lines, "words": words}, open(os.path.join(bdir, "timing.json"), "w"), indent=1)
     for i, ln in enumerate(lines):
-        print("L%d %6.2f-%6.2f  %s" % (i, ln["s"], ln["e"], ln["text"]))
+        print("L%d %6.2f-%6.2f  %-3s %s" % (i, ln["s"], ln["e"], ln["who"], ln["text"]))
     print("voice ends at %.2f s" % vo_end)
     if "--voice" in sys.argv:
         return
-    stage_web(reel_dir, bdir, lines, words, vo_end)
+    amp = mouth_levels(spec, clips, lines, int((vo_end + 3) * 30))
+    stage_web(reel_dir, bdir, lines, words, vo_end, amp)
     node(bdir, "spans")
     info = json.load(open(os.path.join(bdir, "spans.json")))
     if "--stills" in sys.argv:

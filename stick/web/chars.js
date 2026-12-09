@@ -78,6 +78,7 @@ function drawStick(ctx, o) {
   // head
   const hr = .19, hx = 0, hy = -.765;
   ctx.save(); ctx.translate(hx, hy); ctx.rotate(o.headTilt || 0); ctx.translate(-hx, -hy);
+  if (!sil && o.hair && o.hair.style === 'ponytail') drawPonytail(ctx, hx, hy, hr, o.hair, lw, o.t || 0);
   if (sil) { circle(ctx, hx, hy, hr); ctx.fillStyle = sil; ctx.fill(); }
   else {
     circle(ctx, hx, hy, hr); ctx.fillStyle = HEAD; ctx.fill();
@@ -95,6 +96,8 @@ function drawStick(ctx, o) {
     else if (hat === 'hardhat') drawHardHat(ctx, hx, hy, hr, o.hatCol || '#f2b52a', lw);
   }
   if (!sil) { circle(ctx, hx, hy, hr); fillStroke(ctx, null, lw); }
+  if (!sil && o.hair) drawHairCap(ctx, hx, hy, hr, o.hair, lw);
+  if (!sil && o.earrings) for (const side of [-1, 1]) { circle(ctx, hx + side * hr * .97, hy + hr * .3, .022); fillStroke(ctx, o.earrings, .008); }
   // face
   drawFace(ctx, hx, hy, hr, o.face || {}, o, sil);
   if (!sil && o.glasses) drawGlasses(ctx, hx, hy, o.face || {});
@@ -169,6 +172,7 @@ function drawFace(ctx, hx, hy, hr, f, o, sil) {
     if (pr > .012) { circle(ctx, px - pr * .35, py - pr * .35, pr * .3); ctx.fillStyle = '#fff'; ctx.fill(); }
     if (k === 'smug' || k === 'half') { ctx.fillStyle = sil || HEAD; ctx.fillRect(x - r - .01, y - r - .01, r * 2 + .02, r * (k === 'half' ? .9 : 1.05)); line(ctx, x - r, y - r * (k === 'half' ? .1 : -.05), x + r, y - r * (k === 'half' ? .1 : -.05), .014); }
     ctx.restore();
+    if (o.lashes && blink < .5) { const ly = k === 'smug' || k === 'half' ? y : y - r * .55; line(ctx, x + side * r * .72, ly, x + side * (r * .72 + .028), ly - .02, .011); line(ctx, x + side * r * .35, ly - r * .3, x + side * (r * .42 + .016), ly - r * .3 - .026, .011); }
   }
   if (glow) return;
   // brows
@@ -183,7 +187,14 @@ function drawFace(ctx, hx, hy, hr, f, o, sil) {
   // mouth
   const mx = hx + turn * .06, my = hy + .085; const m = f.mouth || 'smile';
   ctx.lineWidth = .014; ctx.strokeStyle = INK; ctx.lineCap = 'round';
-  if (m === 'smile') { ctx.beginPath(); ctx.arc(mx, my - .04, .045, .5, Math.PI - .5); ctx.stroke(); }
+  if ((f.open || 0) > .06) { // talking: open mouth sized by the voice level
+    const oh = .012 + .05 * Math.min(1, f.open), ow = .04 + .012 * Math.min(1, f.open);
+    ctx.save(); ellipse(ctx, mx, my + oh * .3, ow, oh); ctx.fillStyle = '#5a1e24'; ctx.fill(); ctx.clip();
+    ellipse(ctx, mx, my + oh * 1.05, ow * .7, oh * .55); ctx.fillStyle = '#e8707a'; ctx.fill();
+    ctx.fillStyle = '#fff'; ctx.fillRect(mx - ow, my + oh * .3 - oh, ow * 2, oh * .32); ctx.restore();
+    ellipse(ctx, mx, my + oh * .3, ow, oh); ctx.lineWidth = .013; ctx.strokeStyle = INK; ctx.stroke();
+  }
+  else if (m === 'smile') { ctx.beginPath(); ctx.arc(mx, my - .04, .045, .5, Math.PI - .5); ctx.stroke(); }
   else if (m === 'flat') { line(ctx, mx - .03, my, mx + .03, my, .014); }
   else if (m === 'frown') { ctx.beginPath(); ctx.arc(mx, my + .04, .04, Math.PI + .6, -.6); ctx.stroke(); }
   else if (m === 'smirk') { ctx.beginPath(); ctx.moveTo(mx - .035, my + .005); ctx.quadraticCurveTo(mx + .01, my + .02, mx + .045, my - .02); ctx.stroke(); }
@@ -266,4 +277,45 @@ function drawHeadset(ctx, hx, hy, hr, turn) {
   const cx = hx - hr * .98; rrect(ctx, cx - .03, hy - .05, .06, .1, .025); fillStroke(ctx, '#3b3b46', .01);
   ctx.beginPath(); ctx.moveTo(cx + .01, hy + .04); ctx.quadraticCurveTo(hx - hr * .6, hy + hr * .75, hx - .02 + turn * .06, hy + hr * .55); ctx.lineWidth = .012; ctx.strokeStyle = '#2b2b33'; ctx.stroke();
   circle(ctx, hx - .02 + turn * .06, hy + hr * .55, .02); ctx.fillStyle = '#2b2b33'; ctx.fill();
+}
+
+// ---------- hair (added for the Common Sense hosts) ----------
+function drawPonytail(ctx, hx, hy, hr, h, lw, t) {
+  const tx = hx - hr * .62, ty = hy - hr * .78, sw = (h.swing || 0) + Math.sin(t * 2.3) * .06;
+  ctx.save(); ctx.translate(tx, ty); ctx.rotate(sw);
+  ctx.beginPath(); ctx.moveTo(.02, -.02);
+  ctx.bezierCurveTo(-.16, -.06, -.2, .12, -.13, .3);
+  ctx.quadraticCurveTo(-.11, .36, -.07, .33);
+  ctx.bezierCurveTo(-.1, .2, -.06, .06, .04, .03); ctx.closePath();
+  fillStroke(ctx, h.col, lw);
+  ctx.save(); ctx.clip(); ctx.fillStyle = 'rgba(255,255,255,.12)'; ctx.beginPath(); ctx.ellipse(-.1, .1, .025, .12, .2, 0, TAU); ctx.fill(); ctx.restore();
+  ctx.restore();
+}
+function hairCapPath(ctx, hx, hy, hr, style) {
+  const R = hr + .012;
+  ctx.beginPath();
+  if (style === 'short') { // short hair with a front swoop
+    ctx.moveTo(hx - R * .98, hy - R * .1);
+    ctx.arc(hx, hy, R, Math.PI + .1, -.1);
+    ctx.lineTo(hx + R * .99, hy - R * .05);
+    ctx.quadraticCurveTo(hx + R * .75, hy - R * .55, hx + R * .2, hy - R * .58);
+    ctx.quadraticCurveTo(hx - R * .2, hy - R * .45, hx - R * .45, hy - R * .62);
+    ctx.quadraticCurveTo(hx - R * .7, hy - R * .45, hx - R * .98, hy - R * .1);
+  } else { // long hair: side part, bangs swept to one side, locks down the sides
+    ctx.moveTo(hx - R * 1.0, hy + R * .55);
+    ctx.arc(hx, hy, R + .008, Math.PI - .5, -.5 + Math.PI * 2 - Math.PI * 2, false);
+    ctx.lineTo(hx + R * .98, hy + R * .45);
+    ctx.quadraticCurveTo(hx + R * .8, hy - R * .05, hx + R * .62, hy - R * .42);
+    ctx.quadraticCurveTo(hx + R * .1, hy - R * .52, hx - R * .3, hy - R * .82);
+    ctx.quadraticCurveTo(hx - R * .62, hy - R * .3, hx - R * .78, hy + R * .1);
+    ctx.lineTo(hx - R * .8, hy + R * .55); ctx.closePath();
+  }
+}
+function drawHairCap(ctx, hx, hy, hr, h, lw) {
+  hairCapPath(ctx, hx, hy, hr, h.style === 'short' ? 'short' : 'long'); fillStroke(ctx, h.col, lw);
+  ctx.save(); hairCapPath(ctx, hx, hy, hr, h.style === 'short' ? 'short' : 'long'); ctx.clip();
+  ctx.fillStyle = 'rgba(30,10,40,.22)'; ctx.fillRect(hx + hr * .3, hy - hr * 1.3, hr, hr * 2.6);
+  ctx.strokeStyle = 'rgba(255,255,255,.22)'; ctx.lineWidth = .012; ctx.beginPath(); ctx.arc(hx - .02, hy + .02, hr * .82, Math.PI + .5, Math.PI + 1.1); ctx.stroke();
+  ctx.restore();
+  if (h.tie) { circle(ctx, hx - hr * .62, hy - hr * .8, .032); fillStroke(ctx, h.tie, lw * .8); }
 }
