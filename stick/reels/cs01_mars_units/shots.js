@@ -109,9 +109,9 @@ seq([
     const fly = clamp((t - (tRead - .7)) / .7);
     if (!caught && fly > 0) paperPx(ctx, lerp(-120, 600, easeOut(fly)), lerp(560, 860, fly), .9, (1 - fly) * 4);
     drawStick(ctx, C(NAV, { x: 560, y: 1250, s: 560, t,
-      arms: caught ? { L: { ik: [-.13, -.6], bend: -1 }, R: { ik: [.13, -.6], bend: 1 } } : { L: [.3, -.1], R: [.9, -.6] },
+      arms: caught ? { L: { ik: [-.12, -.48], bend: -1 }, R: { ik: [.12, -.48], bend: 1 } } : { L: [.3, -.1], R: [.9, -.6] },
       face: { look: caught ? [0, .7] : [-.7, -.2], mouth: t > tM ? 'smile' : 'flat', blink: blinkAt(t, 3.3), browUp: t > tM ? .5 : 0 } }));
-    if (caught) paperPx(ctx, 560, 900, 1.15, -.04);
+    if (caught) paperPx(ctx, 560, 975, 1.0, -.04);
     consoleDesk(ctx, 80, 1000, 1100);
     stampMark(ctx, 'METRIC', 540, 760, 86, '#2e9a50', t, tM, .1);
   } },
