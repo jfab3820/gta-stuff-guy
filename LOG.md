@@ -81,4 +81,4 @@ One row per published Short. The playbook's Log table holds the same rows throug
 | Dec 10, 7:30 PM CT (scheduled) | Short 68: GTA 6, the only pet you can own | D, sunset theme, Kokoro voice | https://www.youtube.com/watch?v=9V9qfv5bsAg | games.gg, Beebom, noping, xboxplay | Same approval. |
 | Dec 11, 12:30 PM CT (scheduled) | Short 69: GTA 6, Randy pays less for every dent | D, money theme, Kokoro voice | https://www.youtube.com/watch?v=rjG2Os6Ou8c | GTA Boss, allthings.how, iTechPost, Player.one | Approved by Johnathan in the Claude app, Dec 10. |
 | Dec 11, 4:30 PM CT (scheduled) | Short 70: GTA 6, that gun you picked up is gone | D, ember theme, Kokoro voice | https://www.youtube.com/watch?v=7iHOaa8Rdf4 | GTABase, games.gg, xboxplay, GamesFuze | Same approval. |
-| Dec 11, 7:30 PM CT (scheduled) | Short 71: GTA 6, where to find the hidden UFO | D, sunset theme, Kokoro voice | UFO_URL | Beebom, Gfinity, FinalBoss, GamesFuze | Same approval. |
+| Dec 11, 7:30 PM CT (scheduled) | Short 71: GTA 6, where to find the hidden UFO | D, sunset theme, Kokoro voice | https://www.youtube.com/watch?v=jr3LB7dpQyg | Beebom, Gfinity, FinalBoss, GamesFuze | Same approval. |
