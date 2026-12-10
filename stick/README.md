@@ -53,3 +53,7 @@ about 4 minutes. A 3D shot renders into an offscreen canvas and is drawn onto th
   (`update({ t, heat, breakAt, flow })`) and a dotted course (`course(from, to, k, t, cam)`).
 - Aim the camera (`K3.aim`) before rendering a shot, never after.
 - `reels/cs01_3d_look/` is the first four lines of cs01 rebuilt in 3D (not for upload).
+
+## Blender layer (Dec 10, school track 2)
+
+`stick/blender/host.py` builds the hosts in real Blender (`pip install bpy`), and `stick/blender/still.py OUT.png [samples]` renders a portrait still. It takes about 40 s at 720x1280. The lessons and their status are in `school/README.md`.

@@ -11,9 +11,22 @@ The rules in `CLAUDE.md` still hold: original host only, no leaked footage or is
 - `vidiq_balance`. The voice no longer uses credits (Kokoro, Dec 6); credits only pay for the outliers research below (5). Under 5 credits, skip that step and pick from `topics.md`.
 - If the vidIQ tools are missing from this session, still pick and fact-check the topics and write the specs, then stop. Tell Johnathan the scheduled task needs the vidIQ connector added in the claude.ai routines settings, and do not try another way to upload.
 
+## 0b. School: one craft lesson (about 5 minutes, Johnathan, Dec 10)
+
+Before picking topics, follow `school/README.md` track 1:
+- Take the next question in the rotation.
+- Research it with 1 or 2 WebSearches.
+- Apply one change to today's Shorts if it fits the rules.
+- Log 3 lines in `school/LOG.md`.
+
+After the drafts are sent, do one step of the 3D track (track 2) if the run has time:
+- Spend about 30 minutes.
+- Save a homework render in `school/3d/` and log it.
+- If the 3D work hits a problem, the drafts still go out first.
+
 ## Weekly: one A Cause for Common Sense Short (Johnathan, Dec 6)
 
-One Short a week for A Cause for Common Sense, in the stick-figure explainer style. Always a man and a woman on screen (Johnathan, Dec 9): Common Sense (he, Kokoro am_michael) explains, Reality Check (she, Kokoro af_heart) reacts, jokes and asks the sharp question. Same gate: Johnathan says yes in the Claude app to the draft he has seen. On its day GTA Stuff Guy posts 2 (vidIQ's free plan allows 3 uploads a day). The renderer is in `stick/` (see `stick/README.md`); the first sample is `stick/reels/cs01_mars_units`. Until Johnathan approves the look, skip this step on daily runs. After that: fact-check the story against two sources, write `script.json` and `shots.js`, run `python3 stick/make.py stick/reels/NAME`, review stills, then upload `out/NAME.mp4` and draft it for channel UCSaDrg4MJ81wmRueNemmx2Q (connected in vidIQ, can publish). YouTube's AI disclosure stays off and the fictional-characters line stays in the description (Johnathan, Nov 15).
+One Short a week for A Cause for Common Sense, in the stick-figure explainer style. Always a man and a woman on screen (Johnathan, Dec 9): Common Sense (he, Kokoro am_michael) explains, Reality Check (she, Kokoro af_heart) reacts, jokes and asks the sharp question. Same gate: Johnathan says yes in the Claude app to the draft he has seen. On its day GTA Stuff Guy posts 2 (vidIQ's free plan allows 3 uploads a day). The renderer is in `stick/` (see `stick/README.md`); the first sample is `stick/reels/cs01_mars_units`. Until Johnathan approves the look, skip this step on daily runs. Dec 10: he said the 3D look isn't ready yet; the plan to get there is `school/README.md` track 2 (Blender). After that: fact-check the story against two sources, write `script.json` and `shots.js`, run `python3 stick/make.py stick/reels/NAME`, review stills, then upload `out/NAME.mp4` and draft it for channel UCSaDrg4MJ81wmRueNemmx2Q (connected in vidIQ, can publish). YouTube's AI disclosure stays off and the fictional-characters line stays in the description (Johnathan, Nov 15).
 
 ## 1. Pick topics
 
