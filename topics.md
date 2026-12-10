@@ -67,6 +67,16 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Friday Dec 11 (facts checked Dec 10; Kokoro voice; vidIQ credits at 0, no outliers run)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 69 Randy dents | Randy's Wish List opens in Chapter 3 after Clonin' Keys, Makin' Gs (key cloner mission); Randy pays about the car's value minus damage; a car in top condition earns a bonus | GTA Boss, allthings.how, iTechPost, Player.one, KeenGamer | drafted. Cut: car count (15 to 18, sources disagree), exact payouts and $190K total (one source), Tempesta reward |
+| 70 Picked-up guns | Guns picked up from enemies or the world aren't owned and are lost when wasted or busted; buying at Ammu-Nation makes a gun owned; owned guns come back from your personal car's trunk or the Ammu-Nation weapon locker | GTABase, games.gg, xboxplay, GamesFuze, Dot Esports, Beebom, Insider Gaming | drafted. Cut: attachments lost on death and owned longarms vanishing (one source each), legendary weapons kept (one source), white icon (one source) |
+| 71 UFO | From Chapter 2; Kelly County, roads northwest of the Starlet Motel; after 2 AM in-game; go alone; parked car with flashing lights, follow the trail into the woods; unlocks The Truth Is Out There; not guaranteed, try another night; leads to Alien Dreams with a permanent stat boost | Beebom, PowerPyx, Gfinity, FinalBoss, GamesFuze, Vice, Dexerto | drafted. Cut: exact trophy moment (sources differ), Dexerto's "2 PM" (typo vs the others), waking up 3 days later (one source) |
+
+Dropped Dec 10: alligators (sources conflict), street race prize money and unlock (sources conflict), death/cash loss (already Short 48), Bret hunting (Atlas posted).
+
 ## Thursday Dec 10 (facts checked Dec 9; Kokoro voice; vidIQ credits at 0, no outliers run)
 
 | Short | Claims | Sources | Status |

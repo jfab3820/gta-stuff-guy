@@ -1,0 +1,75 @@
+{
+ "title": "short71_ufo",
+ "renderer": "motion",
+ "theme": "sunset",
+ "voice": {
+  "lines": [
+   {
+    "text": "GTA 6 has a hidden UFO. Here's where to find it."
+   },
+   {
+    "text": "From Chapter 2, go alone to the roads northwest of the Starlet Motel, after 2 AM."
+   },
+   {
+    "text": "Look for a parked car with flashing lights, then follow the trail into the woods."
+   },
+   {
+    "text": "That unlocks The Truth Is Out There, and a quest with a permanent stat boost."
+   },
+   {
+    "text": "No car? Try another night. Seen it yet? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 SECRET",
+   "text": [
+    "HIDDEN",
+    "*UFO*"
+   ],
+   "sub": "Here's where to find it",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "CHAPTER 2+",
+   "cards": [
+    [
+     "WHERE",
+     "STARLET MOTEL"
+    ],
+    [
+     "WHEN",
+     "AFTER 2 AM",
+     true
+    ]
+   ],
+   "note": "Source: Beebom, Gfinity, FinalBoss, GamesFuze, Vice"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "LOOK FOR",
+   "big": "*FLASHING CAR*",
+   "sub": "Follow the trail into the woods"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "TROPHY",
+   "big": "*THE TRUTH IS OUT THERE*",
+   "sub": "Plus a quest with a stat boost"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "SEEN IT",
+    "*YET?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

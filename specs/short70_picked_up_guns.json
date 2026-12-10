@@ -1,0 +1,84 @@
+{
+ "title": "short70_picked_up_guns",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {
+    "text": "That gun you took off a guard in GTA 6? Die once and it's gone."
+   },
+   {
+    "text": "Guns you pick up aren't yours. Get wasted or busted and you lose them."
+   },
+   {
+    "text": "Buy it at Ammu-Nation and it's yours to keep."
+   },
+   {
+    "text": "Lost an owned gun? Check your car's trunk or the Ammu-Nation weapon locker."
+   },
+   {
+    "text": "Lost a good one? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 WARNING",
+   "text": [
+    "PICKED UP?",
+    "*IT'S GONE*"
+   ],
+   "sub": "Die once and you lose it",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "PICKED UP",
+   "cards": [
+    [
+     "WASTED",
+     "LOST"
+    ],
+    [
+     "BUSTED",
+     "LOST",
+     true
+    ]
+   ],
+   "note": "Source: GTABase, games.gg, xboxplay, GamesFuze, Dot Esports"
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "AMMU-NATION",
+   "big": "*BUY IT*",
+   "sub": "Bought guns are yours to keep"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "GET IT BACK",
+   "cards": [
+    [
+     "YOUR CAR",
+     "TRUNK"
+    ],
+    [
+     "AMMU-NATION",
+     "LOCKER",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "LOST A",
+    "*GOOD ONE?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

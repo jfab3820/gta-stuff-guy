@@ -1,0 +1,75 @@
+{
+ "title": "short69_randy_damage",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "In GTA 6, Randy pays you less for every dent."
+   },
+   {
+    "text": "Randy's Wish List opens in Chapter 3, after the key cloner mission."
+   },
+   {
+    "text": "He pays about what the car is worth, minus any damage."
+   },
+   {
+    "text": "Bring it in spotless and he adds a bonus. So drive it in slow."
+   },
+   {
+    "text": "Which car is on your list? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MONEY",
+   "text": [
+    "EVERY DENT",
+    "*COSTS YOU*"
+   ],
+   "sub": "Randy's Wish List",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "CHAPTER 3",
+   "big": "*WISH LIST*",
+   "sub": "Opens after the key cloner mission"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "RANDY PAYS",
+   "cards": [
+    [
+     "CAR VALUE",
+     "FULL"
+    ],
+    [
+     "DAMAGE",
+     "MINUS",
+     true
+    ]
+   ],
+   "note": "Source: GTA Boss, allthings.how, iTechPost, Player.one"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "NO SCRATCHES",
+   "big": "*BONUS*",
+   "sub": "Drive it in slow"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "WHICH CAR",
+    "*IS NEXT?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}
