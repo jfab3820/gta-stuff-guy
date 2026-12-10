@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-11",
+ "status": "drafted, waiting for Johnathan's yes",
+ "drafts": [
+  {"id": "short69_randy_damage", "postId": "14c74217-9d7f-4c6d-9d8d-8c9ff8fd4570", "revision": "c6e9fcfd", "uploadId": "3092a5f5-f232-417a-8925-1e0c7d28b610", "publishAt": "2026-12-11T12:30:00-06:00"},
+  {"id": "short70_picked_up_guns", "postId": "c569b79a-8652-4e20-81cd-3940c4c845c1", "revision": "29fb1707", "uploadId": "cfbe0ae1-5e41-49b4-a353-3dd06be41504", "publishAt": "2026-12-11T16:30:00-06:00"},
+  {"id": "short71_ufo", "postId": "29bedb23-e20f-497d-89d1-2dfea29da795", "revision": "5dddb3b4", "uploadId": "b977bc3c-607f-4c1f-a5d9-33b70184d3bb", "publishAt": "2026-12-11T19:30:00-06:00"}
+ ]
+}
