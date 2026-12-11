@@ -1,4 +1,4 @@
-"""Common Sense hosts built in Blender (bpy). Lesson 2 of school/3D.
+"""Common Sense hosts built in Blender (bpy). Lessons 2 and 3 of school/3D.
 
 Shapes are fused primitives (voxel remesh) for a soft vinyl-toy look,
 then smoothed. Run with: python3 stick/blender/still.py
@@ -121,14 +121,93 @@ def suit_mat(name, top, tie):
     # tie: narrow band inside the V
     tw = N.new("ShaderNodeMath"); tw.operation = 'LESS_THAN'; tw.inputs[1].default_value = 0.1; L.new(ax.outputs[0], tw.inputs[0])
     t = N.new("ShaderNodeMath"); t.operation = 'MULTIPLY'; L.new(tw.outputs[0], t.inputs[0]); L.new(v.outputs[0], t.inputs[1])
-    m1 = N.new("ShaderNodeMix"); m1.data_type = 'RGBA'; m1.inputs[6].default_value = hexc(top); m1.inputs[7].default_value = hexc('#122843')
+    m1 = N.new("ShaderNodeMix"); m1.data_type = 'RGBA'; m1.inputs[6].default_value = hexc(top); m1.inputs[7].default_value = hexc(top)
     L.new(lap.outputs[0], m1.inputs[0])
     m2 = N.new("ShaderNodeMix"); m2.data_type = 'RGBA'; m2.inputs[7].default_value = hexc('#f2f0ea')
     L.new(m1.outputs[2], m2.inputs[6]); L.new(v.outputs[0], m2.inputs[0])
-    m3 = N.new("ShaderNodeMix"); m3.data_type = 'RGBA'; m3.inputs[7].default_value = hexc(tie)
+    m3 = N.new("ShaderNodeMix"); m3.data_type = 'RGBA'; m3.inputs[7].default_value = hexc('#f2f0ea')
     L.new(m2.outputs[2], m3.inputs[6]); L.new(t.outputs[0], m3.inputs[0])
     L.new(m3.outputs[2], b.inputs["Base Color"])
     return m
+
+
+def taper_curve(name, pts):
+    """Taper profile: x runs 0..1 along the clump, y is the radius factor."""
+    cu = bpy.data.curves.new(name, 'CURVE'); sp = cu.splines.new('BEZIER'); sp.bezier_points.add(len(pts) - 1)
+    for bp, (x, y) in zip(sp.bezier_points, pts):
+        bp.co = (x, y, 0); bp.handle_left_type = bp.handle_right_type = 'AUTO'
+    o = bpy.data.objects.new(name, cu); bpy.context.collection.objects.link(o); o.hide_render = True; o.hide_viewport = True
+    return o
+
+def ellipse_curve(name, w, t, n=16):
+    cu = bpy.data.curves.new(name, 'CURVE'); sp = cu.splines.new('POLY'); sp.points.add(n - 1)
+    for i, pt in enumerate(sp.points):
+        a = 2 * math.pi * i / n; pt.co = (w * math.cos(a), t * math.sin(a), 0, 1)
+    sp.use_cyclic_u = True
+    o = bpy.data.objects.new(name, cu); bpy.context.collection.objects.link(o); o.hide_render = True; o.hide_viewport = True
+    return o
+
+def hair_clumps(H, m):
+    """Stylized hair: a cap plus tapered, flattened clumps laid on the skull (lesson 3)."""
+    objs = []
+    C = H + Vector((0, 0.08, 0.2)); R = Vector((1.04, 1.06, 1.0))
+    def S(az, el, lift=0.0):
+        a, e = math.radians(az), math.radians(el)
+        d = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e)))
+        return C + Vector((d.x * R.x, d.y * R.y, d.z * R.z)) * (1.0 + lift)
+    tap = taper_curve('hair_taper', [(0, 0.55), (0.3, 1.0), (0.75, 0.7), (1.0, 0.0)])
+    prof = ellipse_curve('hair_prof', 0.2, 0.085)
+    paths = []
+    # top mass, right of the part: from the crown forward, tips flick to screen right
+    for i, az in enumerate([-22, -6, 10, 26, 42, 58]):
+        q = 0.16 if i < 3 else 0.09
+        paths.append([S(170 + 12 * i, 74, 0.02), S(az - 10, 84, q * 0.6), S(az, 52, q), S(az + 14, 32, q * 0.7), S(az + 26, 24, 0.03)])
+    # left of the part: sweeps down toward the ear
+    for az in (-48, -62, -76):
+        paths.append([S(-30, 80, 0.03), S(az, 62, 0.08), S(az - 10, 40, 0.06), S(az - 16, 22, 0.02)])
+    # front-left: covers the forehead corner left of the part
+    paths.append([S(-28, 78, 0.03), S(-34, 56, 0.08), S(-48, 36, 0.05), S(-62, 26, 0.02)])
+    paths.append([S(-38, 74, 0.03), S(-52, 52, 0.07), S(-70, 34, 0.04), S(-86, 22, 0.02)])
+    paths.append([S(-60, 70, 0.03), S(-80, 48, 0.06), S(-96, 30, 0.03), S(-104, 16, 0.02)])
+    # sides
+    for sx in (1, -1):
+        for az in (88, 100, 112, 124):
+            paths.append([S(sx * az, 66, 0.04), S(sx * (az - 4), 40, 0.05), S(sx * (az - 10), 14, 0.02)])
+    # back
+    for off in (-56, -28, 0, 28, 56):
+        paths.append([S(180 + off * 0.5, 80, 0.03), S(180 + off, 45, 0.05), S(180 + off * 1.1, 5, 0.03)])
+    for i, pts in enumerate(paths):
+        o = curve('clump%d' % i, pts, 0.0, m)
+        o.data.bevel_mode = 'OBJECT'; o.data.bevel_object = prof; o.data.taper_object = tap
+        o.data.twist_mode = 'MINIMUM'; o.data.use_fill_caps = True; o.data.resolution_u = 16
+        objs.append(o)
+    return objs
+
+def strip(name, inner, outer, m, target, thick=0.035, gap=0.012):
+    """A flat panel between two edge lines, projected onto the target along Y (lapels, tie)."""
+    me = bpy.data.meshes.new(name); n = len(inner)
+    me.from_pydata([tuple(v) for v in inner] + [tuple(v) for v in outer], [],
+                   [(i, i + 1, n + i + 1, n + i) for i in range(n - 1)])
+    o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o)
+    s = o.modifiers.new('sd', 'SUBSURF'); s.subdivision_type = 'SIMPLE'; s.levels = s.render_levels = 3
+    w = o.modifiers.new('sw', 'SHRINKWRAP'); w.wrap_method = 'PROJECT'; w.use_project_y = True
+    w.use_negative_direction = True; w.use_positive_direction = True; w.target = target; w.offset = gap + thick / 2
+    so = o.modifiers.new('so', 'SOLIDIFY'); so.thickness = thick; so.offset = 0
+    b = o.modifiers.new('sm', 'SUBSURF'); b.levels = b.render_levels = 1
+    o.data.materials.append(m); select_only([o]); bpy.ops.object.shade_smooth()
+    return o
+
+def mitten(wrist, fwd, skin):
+    """Mitten hand: palm, finger mass and a thumb, fused. Local +Y is the finger direction, +Z the thumb side."""
+    parts = [sph((0, 0.15, 0), (0.085, 0.17, 0.15)),
+             sph((0.0, 0.31, -0.01), (0.075, 0.13, 0.135), rot=(0.25, 0, 0))]
+    parts += capsule((0.0, 0.08, 0.08), (-0.02, 0.2, 0.2), 0.052)
+    h = fuse(parts, 'hand', voxel=0.01, smooth=10)
+    bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)
+    h.modifiers.new('sub', 'SUBSURF').levels = 1
+    h.rotation_mode = 'QUATERNION'; h.rotation_quaternion = Vector(fwd).normalized().to_track_quat('Y', 'Z')
+    h.location = wrist; h.data.materials.append(skin)
+    return h
 
 CS = dict(skin='#e9b48f', top='#1B3A5C', hair='#2b2230', iris='#5a3a22', tie='#e0392f', glasses='#14161c')
 
@@ -168,36 +247,75 @@ def build_host(P, origin=(0, 0, 0)):
         objs.append(b)
     # mouth: a smile line
     objs.append(curve('mouth', [H + Vector((-0.2, -0.93, -0.47)), H + Vector((0, -0.99, -0.55)), H + Vector((0.2, -0.93, -0.47))], 0.022, dark))
-    # hair volume
-    hp = [sph(H + Vector((0, 0.14, 0.5)), (1.05, 1.06, 0.8)),
-          sph(H + Vector((0, 0.62, 0.02)), (0.94, 0.52, 0.82)),
-          sph(H + Vector((0.92, 0.22, 0.4)), (0.16, 0.48, 0.3)),
-          sph(H + Vector((-0.92, 0.22, 0.4)), (0.16, 0.48, 0.3)),
-          # one big front swoop from the part (screen left) across the forehead
-          sph(H + Vector((0.12, -0.6, 0.78)), (0.82, 0.4, 0.3), rot=(0.42, -0.18, 0.12)),
-          sph(H + Vector((-0.52, -0.5, 0.86)), (0.42, 0.42, 0.26), rot=(0.2, 0.3, 0.0))]
-    hair = fuse(hp, 'hair', voxel=0.014, smooth=12, factor=0.6)
-    d = hair.modifiers.new('d', 'DISPLACE'); tx = bpy.data.textures.new('clump', 'CLOUDS'); tx.noise_scale = 0.6; d.texture = tx; d.strength = 0.012
-    hair.modifiers.new('sub', 'SUBSURF').levels = 1
+    # hair: a snug cap under tapered clumps (lesson 3)
+    hp = [sph(H + Vector((0, 0.12, 0.36)), (1.03, 1.05, 0.86)),
+          sph(H + Vector((0, 0.6, 0.0)), (0.93, 0.5, 0.8)),
+          sph(H + Vector((0.9, 0.2, 0.36)), (0.16, 0.46, 0.3)),
+          sph(H + Vector((-0.9, 0.2, 0.36)), (0.16, 0.46, 0.3))]
+    hair = fuse(hp, 'hair', voxel=0.012, smooth=40, factor=0.8)
+    hair.modifiers.new('sub', 'SUBSURF').levels = 2
     hair.data.materials.append(hairm); objs.append(hair)
-    # body (bust)
-    bp = [sph((0, 0.12, 0.95), (0.96, 0.55, 1.15)), cyl((0, 0.12, 0.2), 0.9, 1.0)]
+    objs += hair_clumps(H, hairm)
+    # body (bust): torso, shoulders and upper arms in one piece
+    bp = [sph((0, 0.12, 0.95), (0.98, 0.56, 1.15)), cyl((0, 0.12, 0.2), 0.9, 1.0)]
     bp[1].scale = (1, 0.6, 1)
+    EL = {1: Vector((1.1, -0.12, 0.8)), -1: Vector((-1.1, -0.12, 0.8))}
+    WR = {1: Vector((0.5, -1.0, 0.86)), -1: Vector((-0.5, -1.0, 0.86))}
     for sx in (1, -1):
-        bp += capsule((0.25 * sx, 0.1, 1.85), (1.02 * sx, 0.12, 1.62), 0.26)
-        bp += capsule((1.02 * sx, 0.12, 1.55), (1.1 * sx, 0.0, 0.3), 0.27)
+        bp += capsule((0.25 * sx, 0.1, 1.85), (1.02 * sx, 0.12, 1.62), 0.27)
+        bp += capsule((1.04 * sx, 0.12, 1.55), EL[sx], 0.25)
     body = fuse(bp, 'body', voxel=0.022, smooth=14); body.modifiers.new('sub', 'SUBSURF').levels = 1
-    body.data.materials.append(suit_mat('suit', P['top'], P['tie'])); objs.append(body)
+    suit = suit_mat('suit', P['top'], P['tie'])
+    body.data.materials.append(suit); objs.append(body)
     shirt = mat('shirt', '#f2f0ea', rough=0.6, sheen=0.3)
+    jacket = mat('jacket', P['top'], rough=0.55, sheen=0.4)
+    # forearms bent forward, white cuffs, mitten hands
+    for sx in (1, -1):
+        d = WR[sx] - EL[sx]
+        fa = fuse([sph(EL[sx], (0.25, 0.25, 0.25)), rod(EL[sx], WR[sx] - d.normalized() * 0.02, 0.21, jacket, verts=32)], 'forearm', voxel=0.02, smooth=8)
+        fa.modifiers.new('sub', 'SUBSURF').levels = 1; fa.data.materials.clear(); fa.data.materials.append(jacket); objs.append(fa)
+        cf = rod(WR[sx] - d.normalized() * 0.05, WR[sx] + d.normalized() * 0.05, 0.175, shirt, verts=32)
+        bv = cf.modifiers.new('b', 'BEVEL'); bv.width = 0.02; bv.segments = 3; objs.append(cf)
+        objs.append(mitten(WR[sx] + d.normalized() * 0.04, (-0.55 * sx, -0.8, 0.15), skin))
+    # lapels: real panels along the V, widest at the notch
+    bpy.context.view_layer.update()
+    for sx in (1, -1):
+        inner, outer = [], []
+        for i in range(9):
+            t = i / 8; z = 0.8 + t * 0.98
+            xi = (z - 0.8) * 0.55; w = 0.04 + 0.27 * t ** 1.3
+            inner.append(Vector((sx * xi, -1.4, z))); outer.append(Vector((sx * (xi + w), -1.4, z - 0.06 * t)))
+        objs.append(strip('lapel', inner, outer, jacket, body, thick=0.04))
+    # jacket collar: a band around the back of the neck, open at the front
+    cv, cf_ = [], []
+    n = 14
+    for i in range(n + 1):
+        a = math.radians(55 + (360 - 110) * i / n)
+        for r, z in ((0.4, 1.9), (0.36, 2.14)):
+            cv.append((r * math.sin(a), 0.1 - r * math.cos(a), z))
+    for i in range(n):
+        cf_.append((2 * i, 2 * i + 2, 2 * i + 3, 2 * i + 1))
+    me = bpy.data.meshes.new('collar'); me.from_pydata(cv, [], cf_)
+    col = bpy.data.objects.new('collar', me); bpy.context.collection.objects.link(col)
+    so = col.modifiers.new('so', 'SOLIDIFY'); so.thickness = 0.05; so.offset = 0
+    sb = col.modifiers.new('sm', 'SUBSURF'); sb.levels = sb.render_levels = 2
+    col.data.materials.append(jacket); select_only([col]); bpy.ops.object.shade_smooth(); objs.append(col)
     for sx in (1, -1):
         bpy.ops.mesh.primitive_cube_add(size=1, location=(0.16 * sx, -0.32, 1.98), rotation=(0.45, 0.0, 0.55 * sx))
         c = bpy.context.object; c.scale = (0.24, 0.05, 0.16)
         bv = c.modifiers.new('b', 'BEVEL'); bv.width = 0.03; bv.segments = 3; c.data.materials.append(shirt); objs.append(c)
     if P.get('tie'):
         tm = mat('tie', P['tie'], rough=0.45, sheen=0.3)
-        bpy.ops.mesh.primitive_cube_add(size=1, location=(0, -0.42, 1.86), rotation=(0.35, 0, 0))
-        k = bpy.context.object; k.scale = (0.13, 0.08, 0.12)
-        bv = k.modifiers.new('b', 'BEVEL'); bv.width = 0.04; bv.segments = 3; k.data.materials.append(tm); objs.append(k)
+        # tie blade: narrow under the knot, widest near the bottom, then a point
+        zs = [1.86, 1.6, 1.3, 1.05, 0.92, 0.86]; ws = [0.06, 0.08, 0.11, 0.13, 0.13, 0.0]
+        inner = [Vector((-w, -1.4, z)) for z, w in zip(zs, ws)]; outer = [Vector((w, -1.4, z)) for z, w in zip(zs, ws)]
+        inner[-1] = outer[-1] = Vector((0, -1.4, 0.8))
+        objs.append(strip('tie', inner, outer, tm, body, thick=0.03, gap=0.02))
+        bpy.ops.mesh.primitive_cone_add(vertices=24, radius1=0.065, radius2=0.11, depth=0.15, location=(0, -0.36, 1.9), rotation=(0.3, 0, 0))
+        k = bpy.context.object; k.scale = (1, 0.6, 1)
+        bv = k.modifiers.new('b', 'BEVEL'); bv.width = 0.025; bv.segments = 3
+        k.modifiers.new('sub', 'SUBSURF').levels = 1; k.data.materials.append(tm)
+        bpy.ops.object.shade_smooth(); objs.append(k)
     # glasses
     if P.get('glasses'):
         gm = mat('glasses', P['glasses'], rough=0.25, coat=0.6)

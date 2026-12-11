@@ -27,3 +27,8 @@ Newest first. Each entry: who, the question, what we learned (with sources), and
 **Next 3D lesson:** 3 (hair, hands, clothes).
 
 **Craft lesson:** this starts on the Dec 11 run (rotation item 1). Already known from Dec 9 research: the first 1 to 3 seconds decide; open on the most dramatic image; change the picture every 1.5 to 2 seconds ([OpusClip](https://www.opus.pro/blog/youtube-shorts-hook-formulas), [vidIQ](https://vidiq.com/blog/post/viral-video-hooks-youtube-shorts/)).
+
+### Dec 11, 3D lesson 3: hair, hands and clothes (about 30 min)
+- Learned: stylized hair reads as hair when it's clumps, not one blob. A bezier curve with a flattened ellipse bevel and a taper curve makes one clump; 27 of them laid on the skull in spherical coordinates, over a smooth cap. Clothing panels (lapels, tie) are flat strips projected onto the body with a Shrinkwrap modifier, then Solidify, which beats painting them on with a shader.
+- Changed: `stick/blender/host.py` now has `hair_clumps`, `strip`, `mitten` and a jacket collar. Arms bend forward with cuffs and mitten hands. Homework: `3d/2026-12-11_cs_v5.jpg`, before/after in `3d/2026-12-11_compare.jpg`.
+- Next 3D lesson: 4, the woman host (Reality Check) built to the same standard, in a side-by-side lineup. Next craft lesson: 2 (pacing).
