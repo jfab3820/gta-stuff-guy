@@ -24,6 +24,16 @@ After the drafts are sent, do one step of the 3D track (track 2) if the run has 
 - Save a homework render in `school/3d/` and log it.
 - If the 3D work hits a problem, the drafts still go out first.
 
+## Weekly: Sunday numbers read (10 credits, see `CONTENT_PLAN.md`)
+
+Do this on Sunday runs when credits allow:
+- Run `vidiq_user_videos` and `vidiq_channel_analytics` for GTA Stuff Guy.
+- Log the top and bottom 3 Shorts by views in `school/LOG.md` as "our own numbers".
+- Cut the worst topic type or theme from the next week's picks.
+- Tell Johnathan in one short message, with the credits left.
+
+Never spend credits that aren't in the plan without his yes.
+
 ## Weekly: one A Cause for Common Sense Short (Johnathan, Dec 6)
 
 One Short a week for A Cause for Common Sense, in the stick-figure explainer style. Always a man and a woman on screen (Johnathan, Dec 9): Common Sense (he, Kokoro am_michael) explains, Reality Check (she, Kokoro af_heart) reacts, jokes and asks the sharp question. Same gate: Johnathan says yes in the Claude app to the draft he has seen. On its day GTA Stuff Guy posts 2 (vidIQ's free plan allows 3 uploads a day). The renderer is in `stick/` (see `stick/README.md`); the first sample is `stick/reels/cs01_mars_units`. Until Johnathan approves the look, skip this step on daily runs. Dec 10: he said the 3D look isn't ready yet; the plan to get there is `school/README.md` track 2 (Blender). After that: fact-check the story against two sources, write `script.json` and `shots.js`, run `python3 stick/make.py stick/reels/NAME`, review stills, then upload `out/NAME.mp4` and draft it for channel UCSaDrg4MJ81wmRueNemmx2Q (connected in vidIQ, can publish). YouTube's AI disclosure stays off and the fictional-characters line stays in the description (Johnathan, Nov 15).
