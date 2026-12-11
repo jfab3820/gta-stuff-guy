@@ -1,0 +1,67 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "model": "Kokoro-82M v1.0 (Apache 2.0)",
+ "lines": [
+  {
+   "text": "Your car can run out of gas in GTA 6. Here's the 10-second fix.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/57d4454a8d5d8018.wav"
+  },
+  {
+   "text": "Press down on the D-pad to see your fuel gauge. It's the gas pump icon by your map.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/5ca8fc284506adbd.wav"
+  },
+  {
+   "text": "Run the tank dry and the engine cuts out.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/8caed9db961e7652.wav"
+  },
+  {
+   "text": "Pull up to any gas station pump. A fill-up takes about 10 seconds. Electric cars use chargers.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/eb3da58e4c56d782.wav"
+  },
+  {
+   "text": "Ever run out mid-chase? Follow for more GTA 6 tips.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/73cd481a3b3b203b.wav"
+  },
+  {
+   "text": "Want a gun in GTA 6 you never lose? Find a gold one.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/25c0dba8d90907a6.wav"
+  },
+  {
+   "text": "Legendary weapons show up as a gold gun icon on your map.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/58324f7221adb3e1.wav"
+  },
+  {
+   "text": "Pick one up, and it's added to your loadout for good.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/148551af73c69b05.wav"
+  },
+  {
+   "text": "Get wasted or busted? Grab it again from the Ammu-Nation weapon locker.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/335b6b5f52634a99.wav"
+  },
+  {
+   "text": "The catch: you can't modify them. Found one yet? Follow for more GTA 6 tips.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/af508f3a57ca8ffe.wav"
+  },
+  {
+   "text": "A bathroom poster in GTA 6 gives you more stamina. Forever.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/13f4fd0671f9d084.wav"
+  },
+  {
+   "text": "Go to the restroom in the only building on Corsair Key, and find the Don't Flush poster.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/e603d5acf864c0b5.wav"
+  },
+  {
+   "text": "Scan its QR code with your in-game phone, and reply TRUTH.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/c242f5d746c79fe7.wav"
+  },
+  {
+   "text": "Follow the trail to Doctor Merle and finish The Final Flush for a permanent stamina boost.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/90a0d726d1e332d2.wav"
+  },
+  {
+   "text": "Weirdest mission yet? Follow for more GTA 6 tips.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/264b263582f77781.wav"
+  }
+ ]
+}

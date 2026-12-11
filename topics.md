@@ -67,6 +67,16 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Saturday Dec 12 (facts checked Dec 11; Kokoro voice; vidIQ credits at 0, no outliers run)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 72 Gas | Cars burn fuel; D-pad down shows the fuel gauge (pump icon by the map); an empty tank shuts the engine off; any gas station pump refills in about 10 seconds (Rockstar); electric cars use chargers | KeenGamer, Beebom, GTABase, Dexerto (Rockstar quote), GamesRadar, Nerdschalk | drafted. Cut: price (not stated), 57 stations and compass marker (one source each), gauge colors (sources differ) |
+| 73 Gold guns | Legendary weapons show as a gold/yellow gun icon on the map; picking one up adds it to your loadout permanently; after wasted/busted get it back from the Ammu-Nation weapon locker; they can't be modified | Beebom, GamesFuze, TechWiser, games.gg, KeenGamer | drafted. Cut: "all free" (some are bought), counts (117 to 129, sources disagree), underwater wrecks (one source) |
+| 74 Final Flush | "Don't Flush" poster in the restroom of the only building on Corsair Key; scan the QR code with the WAiNK app and reply TRUTH; meet Dr. Merle; finishing The Final Flush permanently raises max stamina | GTABase, VGC, Beebom, Dexerto, guided.news, GameLeap, readdork | drafted. Cut: character-specific reward (unconfirmed), password and diner details, Chapter 1 start (kept off screen) |
+
+Dropped Dec 11: stash bags (third "you lose it when busted" topic in a row), armored trucks (Atlas covered vaults), permanent stat boost list (mission names differ by source), street races (still conflicting).
+
 ## Friday Dec 11 (facts checked Dec 10; Kokoro voice; vidIQ credits at 0, no outliers run)
 
 | Short | Claims | Sources | Status |

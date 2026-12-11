@@ -1,0 +1,75 @@
+{
+ "title": "short74_final_flush",
+ "renderer": "motion",
+ "theme": "sunset",
+ "voice": {
+  "lines": [
+   {
+    "text": "A bathroom poster in GTA 6 gives you more stamina. Forever."
+   },
+   {
+    "text": "Go to the restroom in the only building on Corsair Key, and find the Don't Flush poster."
+   },
+   {
+    "text": "Scan its QR code with your in-game phone, and reply TRUTH."
+   },
+   {
+    "text": "Follow the trail to Doctor Merle and finish The Final Flush for a permanent stamina boost."
+   },
+   {
+    "text": "Weirdest mission yet? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 SECRET",
+   "text": [
+    "+STAMINA",
+    "*FOREVER*"
+   ],
+   "sub": "From a bathroom poster",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "CORSAIR KEY",
+   "big": "*DON'T FLUSH*",
+   "sub": "Poster in the restroom"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "SCAN IT",
+   "cards": [
+    [
+     "WAiNK APP",
+     "QR CODE"
+    ],
+    [
+     "REPLY",
+     "TRUTH",
+     true
+    ]
+   ],
+   "note": "Source: GTABase, VGC, Beebom, Dexerto, guided.news"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "THE FINAL FLUSH",
+   "big": "*MORE STAMINA*",
+   "sub": "Meet Dr. Merle, finish the mission"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "WEIRDEST",
+    "*MISSION?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

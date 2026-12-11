@@ -1,0 +1,75 @@
+{
+ "title": "short73_gold_guns",
+ "renderer": "motion",
+ "theme": "neon",
+ "voice": {
+  "lines": [
+   {
+    "text": "Want a gun in GTA 6 you never lose? Find a gold one."
+   },
+   {
+    "text": "Legendary weapons show up as a gold gun icon on your map."
+   },
+   {
+    "text": "Pick one up, and it's added to your loadout for good."
+   },
+   {
+    "text": "Get wasted or busted? Grab it again from the Ammu-Nation weapon locker."
+   },
+   {
+    "text": "The catch: you can't modify them. Found one yet? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 SECRET",
+   "text": [
+    "GOLD GUNS",
+    "*NEVER LOST*"
+   ],
+   "sub": "Legendary weapons",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "ON YOUR MAP",
+   "big": "*GOLD ICON*",
+   "sub": "That's a legendary weapon"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "PICK IT UP",
+   "big": "*YOURS FOR GOOD*",
+   "sub": "Added to your loadout",
+   "note": "Source: Beebom, GamesFuze, TechWiser, games.gg, KeenGamer"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "WASTED OR BUSTED",
+   "cards": [
+    [
+     "GET IT BACK",
+     "LOCKER"
+    ],
+    [
+     "MODS",
+     "NONE",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "FOUND ONE",
+    "*YET?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

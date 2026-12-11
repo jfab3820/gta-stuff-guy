@@ -2,6 +2,15 @@
 
 Newest first. Each entry: who, the question, what we learned (with sources), and what changed.
 
+## Dec 11, 2026 (Cade)
+
+**Craft lesson 1: the first second.**
+- **Learned:** Viewers decide within about 1 to 2 seconds; one analysis puts the average swipe at 1.7 s. Many watch the first second muted, so the hook has to be on screen as text, not only in the voice. Show the payoff, not the setup, and open on action. Sources: [vidIQ hooks](https://vidiq.com/blog/post/viral-video-hooks-youtube-shorts/), [Hook Engineering, dev.to](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9), [ShortsFast faceless hooks](https://shortsfast.com/blog/faceless-shorts-hooks-retention-2026/).
+- **Changed today:** Each title card now states the reward instead of only a question: "10 SEC FIX", "GOLD GUNS NEVER LOST", "+STAMINA FOREVER". Line 1 of the voice says the same payoff.
+- **Check later:** Compare the first-3-second retention of Shorts 72 to 74 with 66 to 71 once the stats are in (vidIQ credits refill Dec 11, 8:36 PM CT).
+
+**Next craft lesson:** 2 (pacing).
+
 ## Dec 10, 2026 (Cade)
 
 **3D lessons 1 and 2 (Blender).**

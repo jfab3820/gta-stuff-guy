@@ -1,0 +1,84 @@
+{
+ "title": "short72_gas",
+ "renderer": "motion",
+ "theme": "ocean",
+ "voice": {
+  "lines": [
+   {
+    "text": "Your car can run out of gas in GTA 6. Here's the 10-second fix."
+   },
+   {
+    "text": "Press down on the D-pad to see your fuel gauge. It's the gas pump icon by your map."
+   },
+   {
+    "text": "Run the tank dry and the engine cuts out."
+   },
+   {
+    "text": "Pull up to any gas station pump. A fill-up takes about 10 seconds. Electric cars use chargers."
+   },
+   {
+    "text": "Ever run out mid-chase? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 HOW TO",
+   "text": [
+    "OUT OF GAS?",
+    "*10 SEC FIX*"
+   ],
+   "sub": "Yes, cars need fuel now",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "FUEL GAUGE",
+   "cards": [
+    [
+     "PRESS",
+     "D-PAD DOWN"
+    ],
+    [
+     "LOOK FOR",
+     "PUMP ICON",
+     true
+    ]
+   ],
+   "note": "Source: KeenGamer, Beebom, GTABase, Dexerto, Nerdschalk"
+  },
+  {
+   "kind": "item",
+   "badge": "!",
+   "label": "EMPTY TANK",
+   "big": "*ENGINE OFF*",
+   "sub": "Don't run it dry mid-chase"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "FILL UP",
+   "cards": [
+    [
+     "GAS PUMP",
+     "~10 SEC"
+    ],
+    [
+     "ELECTRIC",
+     "CHARGER",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "EVER RUN",
+    "*OUT?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}
