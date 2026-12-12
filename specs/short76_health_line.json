@@ -1,0 +1,101 @@
+{
+ "title": "short76_health_line",
+ "renderer": "motion",
+ "theme": "ocean",
+ "voice": {
+  "lines": [
+   {
+    "text": "Your health in GTA 6 only refills up to the white line."
+   },
+   {
+    "text": "Stay out of damage for a moment and it starts to fill."
+   },
+   {
+    "text": "Past the white line, you need food, drinks, or sleep."
+   },
+   {
+    "text": "Low stamina slows the refill down."
+   },
+   {
+    "text": "Energy drinks, the gym, or a safehouse bed bring stamina back."
+   },
+   {
+    "text": "Did you know about the line? Follow for more GTA 6 tips."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 TIP",
+   "text": [
+    "HEALTH STOPS",
+    "*AT THE LINE*"
+   ],
+   "sub": "The white line on the bar",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "NO DAMAGE",
+   "big": "*IT REFILLS*",
+   "sub": "Avoid hits for a moment"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "PAST THE LINE",
+   "cards": [
+    [
+     "1",
+     "FOOD"
+    ],
+    [
+     "2",
+     "DRINKS"
+    ],
+    [
+     "3",
+     "SLEEP",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "LOW STAMINA",
+   "big": "*SLOWER*",
+   "sub": "Health refills slower"
+  },
+  {
+   "kind": "item",
+   "label": "FIX IT",
+   "cards": [
+    [
+     "ENERGY",
+     "DRINKS"
+    ],
+    [
+     "THE",
+     "GYM"
+    ],
+    [
+     "SAFEHOUSE",
+     "BED",
+     true
+    ]
+   ],
+   "note": "Source: GTABase, KeenGamer, GamesFuze, games.gg"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "KNEW",
+    "*THE LINE?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}

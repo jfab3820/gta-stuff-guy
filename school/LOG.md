@@ -32,3 +32,8 @@ Newest first. Each entry: who, the question, what we learned (with sources), and
 - Learned: stylized hair reads as hair when it's clumps, not one blob. A bezier curve with a flattened ellipse bevel and a taper curve makes one clump; 27 of them laid on the skull in spherical coordinates, over a smooth cap. Clothing panels (lapels, tie) are flat strips projected onto the body with a Shrinkwrap modifier, then Solidify, which beats painting them on with a shader.
 - Changed: `stick/blender/host.py` now has `hair_clumps`, `strip`, `mitten` and a jacket collar. Arms bend forward with cuffs and mitten hands. Homework: `3d/2026-12-11_cs_v5.jpg`, before/after in `3d/2026-12-11_compare.jpg`.
 - Next 3D lesson: 4, the woman host (Reality Check) built to the same standard, in a side-by-side lineup. Next craft lesson: 2 (pacing).
+
+### Dec 12, craft lesson 2: pacing
+- Question: how often should the picture change? Learned: no official YouTube number. Creator studies say a visual change every 1.5 to 4 seconds, with frames held longer than about 4 seconds losing viewers, and changes faster than about 1.2 seconds reading as noise ([Opus Clip](https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention), [Aibrify](https://aibrify.com/en/blog/youtube-shorts-retention-curve-playbook), [Shortimize](https://www.shortimize.com/blog/youtube-shorts-retention-rate)). Treat these as rules of thumb.
+- Our Shorts had 5 lines in about 23 seconds, so each card held about 4.6 seconds, a little too long.
+- Change made: Sunday's Shorts use 6 shorter lines (about 3.5 seconds per card) at the same total length. Next craft lesson: 3 (captions).

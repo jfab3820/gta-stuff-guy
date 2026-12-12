@@ -1,0 +1,84 @@
+{
+ "title": "short77_tower_egg",
+ "renderer": "motion",
+ "theme": "sunset",
+ "voice": {
+  "lines": [
+   {
+    "text": "GTA 6 hides a real Easter egg. You can throw it at a car."
+   },
+   {
+    "text": "Find the tall red and white tower north of Hamlet."
+   },
+   {
+    "text": "Climb all the way up to the nest of colored eggs."
+   },
+   {
+    "text": "Grab an egg and throw it hard, clear of the platform."
+   },
+   {
+    "text": "A cutscene shows it splatter on a driver's windshield."
+   },
+   {
+    "text": "Parachute down from the top. Found it yet? Follow for more."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 SECRET",
+   "text": [
+    "A REAL",
+    "*EASTER EGG*"
+   ],
+   "sub": "Throw it at a car",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "NORTH OF HAMLET",
+   "big": "*RADIO TOWER*",
+   "sub": "The tall red and white one"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "CLIMB TO THE TOP",
+   "big": "*THE NEST*",
+   "sub": "Colored eggs up there"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "THROW IT",
+   "cards": [
+    [
+     "PICK UP",
+     "AN EGG"
+    ],
+    [
+     "THROW",
+     "PAST THE EDGE",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "label": "CUTSCENE",
+   "big": "*SPLAT*",
+   "sub": "Right on a driver's windshield",
+   "note": "Source: Dexerto, Gfinity, Insider Gaming, GTABoom, IBTimes"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "PARACHUTE",
+    "*DOWN*"
+   ],
+   "sub": "Found it yet? Follow for more"
+  }
+ ]
+}

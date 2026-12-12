@@ -1,0 +1,84 @@
+{
+ "title": "short75_practice_safe",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {
+    "text": "Don't skip the practice safe in GTA 6. A unique pistol is inside."
+   },
+   {
+    "text": "It's in Safe Word, a Chapter 3 mission at Raul's compound."
+   },
+   {
+    "text": "When Nicole asks, pick Practice Now."
+   },
+   {
+    "text": "Crack the safe for Gil's unique pistol, plus the cash inside."
+   },
+   {
+    "text": "Fail the minigame? You can retry it."
+   },
+   {
+    "text": "Move on without it, and it may be gone. Got yours? Follow for more."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 WARNING",
+   "text": [
+    "UNIQUE PISTOL",
+    "*DON'T SKIP*"
+   ],
+   "sub": "Inside the practice safe",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "CHAPTER 3",
+   "big": "*SAFE WORD*",
+   "sub": "At Raul's compound"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "NICOLE ASKS",
+   "cards": [
+    [
+     "PRACTICE",
+     "NOW",
+     true
+    ],
+    [
+     "PRACTICE",
+     "LATER"
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "CRACK IT",
+   "big": "*KALINGA .50*",
+   "sub": "Gil's unique pistol, plus cash"
+  },
+  {
+   "kind": "item",
+   "label": "FAILED IT?",
+   "big": "*RETRY*",
+   "sub": "You can try again",
+   "note": "Source: VGC, PowerPyx, GameRiv, GamesFuze, Beebom"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "MISSABLE",
+    "*GOT YOURS?*"
+   ],
+   "sub": "Follow for more GTA 6 tips"
+  }
+ ]
+}
