@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-13",
+ "status": "drafted, waiting for Johnathan's yes",
+ "drafts": [
+  {"id": "short75_practice_safe", "postId": "3aef40b1-54da-4100-9383-e83ab1b19bba", "revision": "1b735c00", "publicationId": "f9ade768-ac54-4ff1-b7c6-19e0a724f342", "uploadId": "92ded43e-1025-467d-bc5c-9d2e36f5a21d", "publishAt": "2026-12-13T12:30:00-06:00"},
+  {"id": "short76_health_line", "postId": "803e603a-cb73-4fdb-b265-665a8616bdff", "revision": "70917684", "publicationId": "aad323c5-d43e-4a8e-87a1-faae3d53d7ed", "uploadId": "eec0acf1-2211-4f89-99ec-102f8196ed73", "publishAt": "2026-12-13T16:30:00-06:00"},
+  {"id": "short77_tower_egg", "postId": "7c6058e7-3777-4a79-9f13-33a480913471", "revision": "ec4bdd0d", "publicationId": "278a0d1d-c44a-4cb2-bea8-c80b390b0998", "uploadId": "f003aa0c-40ef-4071-94e3-7a8e25bff7c4", "publishAt": "2026-12-13T19:30:00-06:00"}
+ ]
+}
