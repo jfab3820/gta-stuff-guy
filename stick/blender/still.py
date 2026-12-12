@@ -1,4 +1,4 @@
-"""Render a portrait still of a host: python3 stick/blender/still.py OUT.png [spp]"""
+"""Render a portrait still of a host: python3 stick/blender/still.py OUT.png [spp] [CS|RC]"""
 import bpy, sys, os, math
 sys.path.insert(0, os.path.dirname(__file__))
 from host import *
@@ -7,8 +7,9 @@ out = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].endswith('.png') else '/t
 spp = int(sys.argv[2]) if len(sys.argv) > 2 else 48
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
-root, objs = build_host(CS)
-root.rotation_euler = (0, 0, 0.32)
+who = sys.argv[3] if len(sys.argv) > 3 else 'CS'
+root, objs = build_host(RC if who == 'RC' else CS)
+root.rotation_euler = (0, 0, -0.32 if who == 'RC' else 0.32)
 # backdrop: curved wall
 bpy.ops.mesh.primitive_plane_add(size=30, location=(0, 6, 0), rotation=(math.pi / 2, 0, 0))
 bpy.context.object.data.materials.append(mat('wall', '#16304d', rough=0.9))

@@ -4,7 +4,7 @@ Shapes are fused primitives (voxel remesh) for a soft vinyl-toy look,
 then smoothed. Run with: python3 stick/blender/still.py
 """
 import bpy, math
-from mathutils import Vector
+from mathutils import Vector, Matrix
 
 def hexc(h, a=1.0):
     h = h.lstrip('#'); r, g, b = (int(h[i:i+2], 16) / 255 for i in (0, 2, 4))
@@ -209,22 +209,54 @@ def mitten(wrist, fwd, skin):
     h.location = wrist; h.data.materials.append(skin)
     return h
 
-CS = dict(skin='#e9b48f', top='#1B3A5C', hair='#2b2230', iris='#5a3a22', tie='#e0392f', glasses='#14161c')
+CS = dict(skin='#e9b48f', top='#1B3A5C', hair='#2b2230', iris='#5a3a22', tie='#e0392f', glasses='#14161c', lid=0.72)
+# Reality Check: original character, teal blazer, warm brown bob, open eyes with lashes
+RC = dict(skin='#c98d6b', top='#2fa3a3', hair='#5a2e1e', iris='#3b6b4a', tie=None, glasses=None,
+          hair_style='bob', lashes=True, lid=0.82, eye_r=0.215, jaw=(0.46, 0.38, 0.3), cheek=(0.33, 0.28, 0.28),
+          nose=(0.12, 0.12, 0.13), lip='#b4474f', brow_w=0.032, brow_arch=0.05, sw=0.9, earrings='#e8c25a')
+
+def hair_bob(H, m):
+    """Chin-length bob: cap, side-swept bangs, and clumps that fall to the jaw and curl in (lesson 4)."""
+    objs = []
+    C = H + Vector((0, 0.08, 0.2)); R = Vector((1.05, 1.07, 1.0))
+    def S(az, el, lift=0.0):
+        a, e = math.radians(az), math.radians(el)
+        d = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e)))
+        return C + Vector((d.x * R.x, d.y * R.y, d.z * R.z)) * (1.0 + lift)
+    tap = taper_curve('bob_taper', [(0, 0.6), (0.3, 1.0), (0.85, 0.95), (1.0, 0.2)])
+    prof = ellipse_curve('bob_prof', 0.22, 0.09)
+    paths = []
+    # bangs: from a part on screen right, swept to screen left across the forehead
+    for i, az in enumerate([30, 14, -2, -18, -34]):
+        paths.append([S(40, 82, 0.03), S(az + 8, 64, 0.1), S(az, 40, 0.08), S(az - 12, 20, 0.04)])
+    # sides and back: fall to the jaw, tips curl in under the chin line
+    for sx in (1, -1):
+        for az in (62, 76, 92, 110, 130, 152, 172):
+            a = sx * az
+            paths.append([S(a * 0.5 + (0 if sx > 0 else 0), 84, 0.03), S(a, 46, 0.07), S(a, 4, 0.13),
+                          S(a, -32, 0.17), S(a * 0.96, -50, 0.08)])
+    for i, pts in enumerate(paths):
+        o = curve('bob%d' % i, pts, 0.0, m)
+        o.data.bevel_mode = 'OBJECT'; o.data.bevel_object = prof; o.data.taper_object = tap
+        o.data.twist_mode = 'MINIMUM'; o.data.use_fill_caps = True; o.data.resolution_u = 16
+        objs.append(o)
+    return objs
 
 def build_host(P, origin=(0, 0, 0)):
     """Returns the list of objects, parented to an empty at origin. Head center is at z=3."""
     skin = mat('skin', P['skin'], rough=0.45, sss=0.25)
     hairm = mat('hair', P['hair'], rough=0.55, sheen=0.25)
-    dark = mat('lip', '#7a3a34', rough=0.4)
+    dark = mat('lip', P.get('lip', '#7a3a34'), rough=0.35, coat=0.3)
+    er = P.get('eye_r', 0.2)
     objs = []
     H = Vector((0, 0, 3))
     # head
     parts = [sph(H + Vector((0, 0.05, 0.12)), (1.0, 1.02, 1.05)),
              sph(H + Vector((0, -0.18, -0.28)), (0.9, 0.82, 0.78)),
-             sph(H + Vector((0, -0.42, -0.66)), (0.52, 0.42, 0.34)),
-             sph(H + Vector((0.44, -0.5, -0.3)), (0.36, 0.3, 0.3)),
-             sph(H + Vector((-0.44, -0.5, -0.3)), (0.36, 0.3, 0.3)),
-             sph(H + Vector((0, -0.98, -0.16)), (0.15, 0.15, 0.17)),
+             sph(H + Vector((0, -0.42, -0.66)), P.get('jaw', (0.52, 0.42, 0.34))),
+             sph(H + Vector((0.44, -0.5, -0.3)), P.get('cheek', (0.36, 0.3, 0.3))),
+             sph(H + Vector((-0.44, -0.5, -0.3)), P.get('cheek', (0.36, 0.3, 0.3))),
+             sph(H + Vector((0, -0.98, -0.16)), P.get('nose', (0.15, 0.15, 0.17))),
              sph(H + Vector((0.97, 0.05, -0.08)), (0.13, 0.2, 0.26)),
              sph(H + Vector((-0.97, 0.05, -0.08)), (0.13, 0.2, 0.26)),
              cyl(H + Vector((0, 0.08, -1.25)), 0.27, 0.9)]
@@ -233,17 +265,33 @@ def build_host(P, origin=(0, 0, 0)):
     # eyes
     em = eye_mat('eye', P['iris'])
     for sx in (1, -1):
-        e = sph(H + Vector((0.36 * sx, -0.83, 0.04)), (0.2, 0.2, 0.2), seg=48)
+        e = sph(H + Vector((0.36 * sx, -0.83, 0.04)), (er, er, er), seg=48)
         bpy.ops.object.shade_smooth(); e.rotation_euler = (0, 0, -0.12 * sx); e.data.materials.append(em); objs.append(e)
         # upper lid: a cap of a slightly bigger sphere
-        lid = sph(H + Vector((0.36 * sx, -0.83, 0.04)), (0.215, 0.215, 0.215), rot=(0.28, 0, -0.12 * sx), seg=48)
+        lr = er + 0.015; cut = P.get('lid', 0.38)
+        lid = sph(H + Vector((0.36 * sx, -0.83, 0.04)), (lr, lr, lr), rot=(0.28, 0, -0.12 * sx), seg=48)
         bpy.ops.object.mode_set(mode='EDIT'); bpy.ops.mesh.select_all(action='DESELECT'); bpy.ops.object.mode_set(mode='OBJECT')
-        for v in lid.data.vertices: v.select = v.co.z < 0.38
+        for v in lid.data.vertices: v.select = v.co.z < cut
         bpy.ops.object.mode_set(mode='EDIT'); bpy.ops.mesh.delete(type='VERT'); bpy.ops.object.mode_set(mode='OBJECT')
         s = lid.modifiers.new('t', 'SOLIDIFY'); s.thickness = 0.02
         bpy.ops.object.shade_smooth(); lid.data.materials.append(skin); objs.append(lid)
+        if P.get('lashes'):
+            # lash line along the lid edge, plus two flicks at the outer corner
+            E = H + Vector((0.36 * sx, -0.83, 0.04)); ce = math.sqrt(1 - cut * cut)
+            rx = Matrix.Rotation(0.28, 3, 'X'); rz = Matrix.Rotation(-0.12 * sx, 3, 'Z')
+            def edge(phi, out=1.0):
+                v = Vector((math.sin(phi) * ce, -math.cos(phi) * ce, cut)) * (lr + 0.006) * out
+                return E + rz @ (rx @ v)
+            lash = mat('lash', '#141016', rough=0.5)
+            objs.append(curve('lashline', [edge(math.radians(a)) for a in range(-70, 71, 20)], 0.016, lash))
+            for a, ln in ((62 * sx, 0.07), (78 * sx, 0.08)):
+                p0 = edge(math.radians(a)); p1 = p0 + (p0 - E).normalized() * ln + Vector((0.03 * sx, 0, 0.03))
+                bpy.ops.mesh.primitive_cone_add(vertices=8, radius1=0.016, radius2=0.002, depth=ln, location=(p0 + p1) / 2)
+                c = bpy.context.object; c.rotation_mode = 'QUATERNION'; c.rotation_quaternion = (p1 - p0).to_track_quat('Z', 'Y')
+                c.data.materials.append(lash); objs.append(c)
         # brow
-        b = curve('brow', [H + Vector((0.16 * sx, -0.98, 0.38)), H + Vector((0.38 * sx, -0.99, 0.47)), H + Vector((0.58 * sx, -0.88, 0.42))], 0.045, hairm)
+        bw = P.get('brow_w', 0.045); ba = P.get('brow_arch', 0.0)
+        b = curve('brow', [H + Vector((0.16 * sx, -0.98, 0.38 + ba * 0.3)), H + Vector((0.38 * sx, -0.99, 0.47 + ba)), H + Vector((0.58 * sx, -0.88, 0.42 + ba * 0.5))], bw, hairm)
         objs.append(b)
     # mouth: a smile line
     objs.append(curve('mouth', [H + Vector((-0.2, -0.93, -0.47)), H + Vector((0, -0.99, -0.55)), H + Vector((0.2, -0.93, -0.47))], 0.022, dark))
@@ -252,18 +300,21 @@ def build_host(P, origin=(0, 0, 0)):
           sph(H + Vector((0, 0.6, 0.0)), (0.93, 0.5, 0.8)),
           sph(H + Vector((0.9, 0.2, 0.36)), (0.16, 0.46, 0.3)),
           sph(H + Vector((-0.9, 0.2, 0.36)), (0.16, 0.46, 0.3))]
+    if P.get('hair_style') == 'bob':
+        hp.append(sph(H + Vector((0, 0.35, -0.15)), (1.1, 0.86, 0.62)))
     hair = fuse(hp, 'hair', voxel=0.012, smooth=40, factor=0.8)
     hair.modifiers.new('sub', 'SUBSURF').levels = 2
     hair.data.materials.append(hairm); objs.append(hair)
-    objs += hair_clumps(H, hairm)
+    objs += (hair_bob(H, hairm) if P.get('hair_style') == 'bob' else hair_clumps(H, hairm))
     # body (bust): torso, shoulders and upper arms in one piece
-    bp = [sph((0, 0.12, 0.95), (0.98, 0.56, 1.15)), cyl((0, 0.12, 0.2), 0.9, 1.0)]
-    bp[1].scale = (1, 0.6, 1)
-    EL = {1: Vector((1.1, -0.12, 0.8)), -1: Vector((-1.1, -0.12, 0.8))}
-    WR = {1: Vector((0.5, -1.0, 0.86)), -1: Vector((-0.5, -1.0, 0.86))}
+    sw = P.get('sw', 1.0)
+    bp = [sph((0, 0.12, 0.95), (0.98 * sw, 0.56, 1.15)), cyl((0, 0.12, 0.2), 0.9, 1.0)]
+    bp[1].scale = (sw, 0.6, 1)
+    EL = {1: Vector((1.1 * sw, -0.12, 0.8)), -1: Vector((-1.1 * sw, -0.12, 0.8))}
+    WR = {1: Vector((0.5 * sw, -1.0, 0.86)), -1: Vector((-0.5 * sw, -1.0, 0.86))}
     for sx in (1, -1):
-        bp += capsule((0.25 * sx, 0.1, 1.85), (1.02 * sx, 0.12, 1.62), 0.27)
-        bp += capsule((1.04 * sx, 0.12, 1.55), EL[sx], 0.25)
+        bp += capsule((0.25 * sx, 0.1, 1.85), (1.02 * sw * sx, 0.12, 1.62), 0.27 * sw)
+        bp += capsule((1.04 * sw * sx, 0.12, 1.55), EL[sx], 0.25 * sw)
     body = fuse(bp, 'body', voxel=0.022, smooth=14); body.modifiers.new('sub', 'SUBSURF').levels = 1
     suit = suit_mat('suit', P['top'], P['tie'])
     body.data.materials.append(suit); objs.append(body)
@@ -300,7 +351,7 @@ def build_host(P, origin=(0, 0, 0)):
     so = col.modifiers.new('so', 'SOLIDIFY'); so.thickness = 0.05; so.offset = 0
     sb = col.modifiers.new('sm', 'SUBSURF'); sb.levels = sb.render_levels = 2
     col.data.materials.append(jacket); select_only([col]); bpy.ops.object.shade_smooth(); objs.append(col)
-    for sx in (1, -1):
+    for sx in ((1, -1) if P.get('tie') else ()):
         bpy.ops.mesh.primitive_cube_add(size=1, location=(0.16 * sx, -0.32, 1.98), rotation=(0.45, 0.0, 0.55 * sx))
         c = bpy.context.object; c.scale = (0.24, 0.05, 0.16)
         bv = c.modifiers.new('b', 'BEVEL'); bv.width = 0.03; bv.segments = 3; c.data.materials.append(shirt); objs.append(c)
@@ -316,6 +367,11 @@ def build_host(P, origin=(0, 0, 0)):
         bv = k.modifiers.new('b', 'BEVEL'); bv.width = 0.025; bv.segments = 3
         k.modifiers.new('sub', 'SUBSURF').levels = 1; k.data.materials.append(tm)
         bpy.ops.object.shade_smooth(); objs.append(k)
+    if P.get('earrings'):
+        gold = mat('gold', P['earrings'], rough=0.2, metal=1.0)
+        for sx in (1, -1):
+            e = sph(H + Vector((1.0 * sx, 0.02, -0.36)), (0.06, 0.06, 0.06), seg=24); bpy.ops.object.shade_smooth()
+            e.data.materials.append(gold); objs.append(e)
     # glasses
     if P.get('glasses'):
         gm = mat('glasses', P['glasses'], rough=0.25, coat=0.6)

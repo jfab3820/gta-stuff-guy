@@ -37,3 +37,8 @@ Newest first. Each entry: who, the question, what we learned (with sources), and
 - Question: how often should the picture change? Learned: no official YouTube number. Creator studies say a visual change every 1.5 to 4 seconds, with frames held longer than about 4 seconds losing viewers, and changes faster than about 1.2 seconds reading as noise ([Opus Clip](https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention), [Aibrify](https://aibrify.com/en/blog/youtube-shorts-retention-curve-playbook), [Shortimize](https://www.shortimize.com/blog/youtube-shorts-retention-rate)). Treat these as rules of thumb.
 - Our Shorts had 5 lines in about 23 seconds, so each card held about 4.6 seconds, a little too long.
 - Change made: Sunday's Shorts use 6 shorter lines (about 3.5 seconds per card) at the same total length. Next craft lesson: 3 (captions).
+
+### Dec 12, 3D lesson 4: the woman host (about 30 min)
+- Learned: the same building blocks make a second character if the differences are in proportions and silhouette (hair shape, eye size, shoulder width), not just colors. Raising the eyelid cut point is what made both faces look awake. The lid had been covering the top of the iris.
+- Changed: `host.py` has `hair_bob`, lashes, earrings and per-host options; `RC` is Reality Check's palette and shape. `still.py` takes CS or RC. Homework: `3d/2026-12-12_lineup.jpg`.
+- Next 3D lesson: 5, the face rig (mouth shapes, blink, brows). Next craft lesson: 3 (captions).
