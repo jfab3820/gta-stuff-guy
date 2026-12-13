@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-14",
+ "status": "drafted Dec 13, waiting on Johnathan's yes",
+ "drafts": [
+  {"id": "short78_pink_growler", "postId": "eb189e1e-ad81-4cd3-b93b-71abc36fc1f5", "revision": "13e365bf", "publicationId": "ce5fde97-b78c-48dd-b4ef-3c7f2bcade18", "uploadId": "953b5a64-de74-429a-b4d1-332d57075987", "publishAt": "2026-12-14T12:30:00-06:00"},
+  {"id": "short79_stash_bags", "postId": "6f5f5892-0ba5-47be-ad2d-4470e4d69a4a", "revision": "fcd6c54b", "publicationId": "ff97e515-592c-45ea-b986-1bb58f98039d", "uploadId": "6b3bf9d7-7626-468f-918a-89a57f6a588e", "publishAt": "2026-12-14T16:30:00-06:00"},
+  {"id": "short80_dye_packs", "postId": "74c710f9-df1e-42e7-85d5-88d010d329e1", "revision": "b5786207", "publicationId": "a4a3520b-4824-45ed-b73c-4b6bb202d48a", "uploadId": "dad7b8a0-d1b1-44b6-81c3-fb94fed9d73c", "publishAt": "2026-12-14T19:30:00-06:00"}
+ ]
+}
