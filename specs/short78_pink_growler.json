@@ -1,0 +1,84 @@
+{
+ "title": "short78_pink_growler",
+ "renderer": "motion",
+ "theme": "money",
+ "voice": {
+  "lines": [
+   {
+    "text": "GTA 6 hides a free pink car and garage. Most people miss it."
+   },
+   {
+    "text": "In Chapter 3, hack the laptop in your Bayside apartment."
+   },
+   {
+    "text": "It leads to a locked garage in La Perle."
+   },
+   {
+    "text": "Open it for Vanessa's pink Growler, and keep the garage."
+   },
+   {
+    "text": "You leave Bayside after Chapter 3, so it's missable."
+   },
+   {
+    "text": "Save before the finale. Got it yet? Follow for more."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 MISSABLE",
+   "text": [
+    "FREE PINK",
+    "*GROWLER*"
+   ],
+   "sub": "Plus a free garage",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "CHAPTER 3",
+   "big": "*THE LAPTOP*",
+   "sub": "In your Bayside apartment"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "IT LEADS TO",
+   "big": "*LA PERLE*",
+   "sub": "A locked garage"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "OPEN IT",
+   "cards": [
+    [
+     "CAR",
+     "PINK GROWLER",
+     true
+    ],
+    [
+     "BONUS",
+     "THE GARAGE"
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "label": "MISSABLE",
+   "big": "*MOVE OUT*",
+   "sub": "Bayside is gone after Chapter 3",
+   "note": "Source: Destructoid, GTABoom, Player.one, Metaforge, AlcastHQ"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "SAVE BEFORE",
+    "*THE FINALE*"
+   ],
+   "sub": "Got it yet? Follow for more"
+  }
+ ]
+}

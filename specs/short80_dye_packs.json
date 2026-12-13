@@ -1,0 +1,84 @@
+{
+ "title": "short80_dye_packs",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {
+    "text": "GTA 6 bank cash can blow up in your hands. Here's why."
+   },
+   {
+    "text": "Bank money can hide dye packs."
+   },
+   {
+    "text": "One bursts, covers you in pink, and ruins the cash."
+   },
+   {
+    "text": "The fix is the Dye Pack Jammer from Karim in Chapter 3."
+   },
+   {
+    "text": "It works on its own, and you keep it for good."
+   },
+   {
+    "text": "Skip banks until then. Lost cash yet? Follow for more."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 WARNING",
+   "text": [
+    "BANK CASH",
+    "*TURNS PINK*"
+   ],
+   "sub": "Here's why",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "IN BANK MONEY",
+   "big": "*DYE PACKS*",
+   "sub": "Not every stack is safe"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "IF ONE BURSTS",
+   "cards": [
+    [
+     "YOU",
+     "PINK"
+    ],
+    [
+     "THE CASH",
+     "RUINED",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "CHAPTER 3: CREDIT CHECK",
+   "big": "*THE JAMMER*",
+   "sub": "Karim gives it to you"
+  },
+  {
+   "kind": "item",
+   "label": "NO BUTTON",
+   "big": "*AUTOMATIC*",
+   "sub": "And it's yours for good",
+   "note": "Source: Insider Gaming, games.gg, Dexerto, xboxplay, GamerBlurb"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "SKIP BANKS",
+    "*UNTIL THEN*"
+   ],
+   "sub": "Lost cash yet? Follow for more"
+  }
+ ]
+}

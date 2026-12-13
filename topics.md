@@ -67,6 +67,16 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Monday Dec 14 (facts checked Dec 13; Kokoro voice; Sunday numbers read, 10 credits)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 78 Pink Growler | Chapter 3: hack the laptop in the Bayside apartment; it leads to a locked garage in La Perle (Del Rio Boulevard); inside is Vanessa's pink Growler, and the garage is yours; you leave Bayside after Chapter 3, so it's missable; save before the finale | Destructoid, GTABoom, Player.one, Metaforge, Of Zen, AlcastHQ, FinalBoss | scheduled. Cut: the laptop answers and keypad code (kept off screen, too fiddly for 20 s) |
+| 79 Stash bags | Robbery loot goes in stash bags that only a fence pays for; wasted or busted while carrying them, they're gone; bags stay in the trunk you put them in; die in that car and they're lost | Shacknews, Dot Esports, GTABoom, KeenGamer, games.gg, Nerdschalk, GameRiv | scheduled |
+| 80 Dye packs | Bank money can hide dye packs; one bursts, turns you pink and ruins the cash; Karim gives the Dye Pack Jammer in the Chapter 3 mission Credit Check; it works without a button and stays with you | Insider Gaming, games.gg, Dexerto wiki, xboxplay, GamerBlurb, Magic Game World | scheduled. Cut: register cash is safe (not enough sources), escaping doesn't stop the burst (one summary) |
+
+Dropped: phone use while driving (sources conflict).
+
 ## Sunday Dec 13 (facts checked Dec 12; Kokoro voice; outliers run, 5 credits)
 
 | Short | Claims | Sources | Status |

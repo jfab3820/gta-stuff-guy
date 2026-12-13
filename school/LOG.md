@@ -2,6 +2,18 @@
 
 Newest first. Each entry: who, the question, what we learned (with sources), and what changed.
 
+### Dec 13, our own numbers (Sunday read, 10 credits; 135 left)
+- Daily views ran about 460 to 1,680 a day from Nov 16 to Dec 4, then fell: 228 (Dec 5), 208, 79, 106, 97, 71 (Dec 10). That is about 85% down. About 9 subscribers gained in the month.
+- Top 3 by views (Nov 15 to Dec 12): Short 4 "3 things to do first" 1,144; Short 6 "box copies have no disc" 1,093; Short 9 "Ultimate Edition" 819 (plus an unmatched video at 1,305).
+- Bottom 3: the voice-free Shorts 48 to 59 (Dec 4 to 7) got 1 to 127 views, and the Kokoro Shorts 60 to 68 (Dec 8 to 10) got 3 to 65. Data for 69 and up is not in yet.
+- Read: where Shorts get views, average view % is still fine, so retention isn't the problem. YouTube stopped showing them. The drop starts with the voice-free run at 3 a day in one repeated look, which fits a "mass-produced" pattern.
+- Change proposed to Johnathan: 1 Short a day plus his own gameplay clips. The cut waits on his answer.
+
+### Dec 13, craft lesson 3: captions
+- Question: do our Shorts need captions, and how should they look? Learned: no official YouTube rule. Creator guides say on-screen words carry the tip for anyone watching muted. Use 2 to 5 word blocks, lower-center and clear of other graphics, bold white with a dark stroke, synced within about half a second ([Opus Clip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [Kapwing](https://www.kapwing.com/resources/social-media-captions-styles-a-complete-guide/), [BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026)). Treat these as rules of thumb.
+- Our renderer has no word-by-word caption track. Each card's big words and subline already carry the line's point.
+- Change made: a muted-viewer check on every spec. Each scene must make sense with the sound off. Shorts 78 to 80 pass it. A synced caption track is a later build, only if the format stays.
+
 ## Dec 11, 2026 (Cade)
 
 **Craft lesson 1: the first second.**

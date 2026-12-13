@@ -1,0 +1,85 @@
+{
+ "title": "short79_stash_bags",
+ "renderer": "motion",
+ "theme": "ocean",
+ "voice": {
+  "lines": [
+   {
+    "text": "GTA 6 stash bags can vanish. Here's how to keep them."
+   },
+   {
+    "text": "Robbery loot goes in stash bags. Only a fence pays for them."
+   },
+   {
+    "text": "Get wasted or busted while carrying them, and they're gone."
+   },
+   {
+    "text": "Bags stay in the trunk you put them in. They don't follow you."
+   },
+   {
+    "text": "Die in that car and the bags are lost too."
+   },
+   {
+    "text": "Fence them early. Lost a bag yet? Follow for more."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 TIP",
+   "text": [
+    "DON'T LOSE",
+    "*YOUR LOOT*"
+   ],
+   "sub": "Stash bags can vanish",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "ROBBERY LOOT",
+   "big": "*STASH BAGS*",
+   "sub": "Only a fence pays for them"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "YOU LOSE THEM IF",
+   "cards": [
+    [
+     "WASTED",
+     "GONE",
+     true
+    ],
+    [
+     "BUSTED",
+     "GONE",
+     true
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "THEY STAY PUT",
+   "big": "*ONE TRUNK*",
+   "sub": "Bags don't follow you"
+  },
+  {
+   "kind": "item",
+   "label": "CAREFUL",
+   "big": "*DIE IN IT*",
+   "sub": "And the bags are lost too",
+   "note": "Source: Shacknews, Dot Esports, GTABoom, KeenGamer, games.gg"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "FENCE THEM",
+    "*EARLY*"
+   ],
+   "sub": "Lost a bag yet? Follow for more"
+  }
+ ]
+}
