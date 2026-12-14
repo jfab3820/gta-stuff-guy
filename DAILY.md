@@ -1,6 +1,6 @@
 # Daily Shorts run
 
-A scheduled session runs this every morning. It makes the day's Shorts, drafts them in vidIQ and waits for one yes from Johnathan. Johnathan set this up on Nov 18, 2026: one yes a day, 2 Shorts a day through Sun Nov 22, 3 a day from Mon Nov 23.
+A scheduled session runs this every morning. It makes the day's Shorts, drafts them in vidIQ and waits for one yes from Johnathan. Johnathan set this up on Nov 18, 2026: one yes a day, 2 Shorts a day through Sun Nov 22, 3 a day from Mon Nov 23, 1 a day from Tue Dec 15 (Johnathan, Dec 14).
 
 The rules in `CLAUDE.md` still hold: original host only, no leaked footage or isolated cutscenes, every fact checked the same day against two sources, and nothing publishes until Johnathan says yes in the Claude app to drafts he has seen.
 
@@ -45,7 +45,8 @@ One Short a week for A Cause for Common Sense, in the stick-figure explainer sty
 - **Research first (5 credits):** run `vidiq_outliers` with keyword "GTA 6 secrets, hidden money, missable things, tips", contentType short, publishedWithin thisWeek, sort viewCount, limit 25. Pick from what is breaking out and not yet in `LOG.md`. Never use or re-upload their footage; we make our own version.
 - **Without gameplay footage,** prefer topics that work as text and voice: warnings ("don't do X in Chapter 1"), step-by-step button tips, best early money methods, settings, missables. Location secrets (where to find X) need Johnathan's own clips; put those in `topics.md` under "needs gameplay".
 
-- Count: 2 through Sun Nov 22, 3 from Mon Nov 23.
+- Count: 1 a day from Tue Dec 15 (Johnathan, Dec 14). The Sunday numbers read on Dec 13 showed views down about 85% since Dec 5, and new Shorts getting 1 to 127 views. 3 a day in one look likely reads as mass-produced.
+- If a drafted Short is already banked for tomorrow, don't make a new one. Re-check its facts today, fix or cut anything that no longer holds, re-render if needed, and ask Johnathan for his yes. Spend the saved time on the format change in `CONTENT_PLAN.md`.
 - Take the top `ready` or `verify` rows from `topics.md`. Skip anything posted already (see `LOG.md`).
 - Check every claim today with WebSearch: two independent sources, one official where possible (Rockstar Newswire, PlayStation Blog, Xbox Wire, YouTube Blog). The container cannot open most pages, so read them through search results. If a claim does not hold up, cut it or pick another topic.
 - Write the sources into the topic's row in `topics.md`.
@@ -74,7 +75,7 @@ One Short a week for A Cause for Common Sense, in the stick-figure explainer sty
   - **Host looks paused (data, Nov 30):** Shorts with the host on screen got 0 to 19 views (Nov 25 "3 things" 0, Nov 26 fishing 2, Nov 27 Zombix 19) while motion Shorts from the same days got 99 to 244. Use look D (motion) for every Short until Johnathan's own gameplay clips arrive; vary themes and layouts instead. Revisit if a host Short ever beats the motion median.
   - **Variety (Johnathan, Nov 22: "all of them looking the same"):** give every Short in a day a different `"theme"` (neon, sunset, ocean, ember, money). Match the topic: money for money tips, ember for warnings, ocean for settings and how-tos, sunset for secrets. Never repeat yesterday's last theme first thing today.
 - Write `batches/YYYY-MM-DD.json`: date, and for each Short its id, spec, slot, title (under 60 characters, starts with "GTA 6"), description (2 lines ending `#gta6 #gtavi #shorts`) and 8 to 12 tags.
-- Slots, Central time: 12:30 and 7:30 PM for 2 a day; 12:30, 4:30 and 7:30 PM for 3 a day.
+- Slots, Central time: 4:30 PM for 1 a day; 12:30 and 7:30 PM for 2 a day; 12:30, 4:30 and 7:30 PM for 3 a day.
 
 ## 3. Make them
 
