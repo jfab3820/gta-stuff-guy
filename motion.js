@@ -12,6 +12,9 @@
 //   {"kind": "cta", "text": ["STANDARD OR", "*ULTIMATE?*"], "sub": "Follow for more GTA 6 answers"}
 // "brand": top-left channel name (default GTA STUFF GUY). "theme": neon (default) | sunset | ocean | ember | money | ink (Common Sense). Rotate themes so Shorts don't all look alike.
 // *word* is highlighted. Scene durations come from batch.py (timed to the voice).
+// Gameplay look (Dec 15): "clip": "clips/NAME.mp4" (Johnathan's own gameplay, never a cutscene) and optional
+// "clip_start": seconds. The clip plays in the lower half over a blurred copy of itself, the cards sit in a dark band
+// on top, and the clip's own audio is dropped (in-game radio music would draw copyright claims).
 const fs = require('fs');
 const { spawn } = require('child_process');
 const { chromium } = require('playwright');
@@ -52,7 +55,7 @@ function sceneHTML(sc, i) {
   return `<section class="scene" data-s="${i}">${parts.join('')}</section>`;
 }
 
-const html = `<!doctype html><html><head><meta charset="utf-8"><style>
+const html = `<!doctype html><html${spec.clip ? ' class="clip"' : ''}><head><meta charset="utf-8"><style>
 @font-face{font-family:P;font-weight:700;src:url(data:font/ttf;base64,${font('Bold')})}
 @font-face{font-family:P;font-weight:500;src:url(data:font/ttf;base64,${font('Medium')})}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -79,7 +82,24 @@ html,body{width:${W}px;height:${H}px;overflow:hidden;background:#0b0820;font-fam
 .sub{font-weight:500;font-size:58px;color:rgba(255,255,255,.9)}
 .note{font-weight:500;font-size:38px;color:rgba(255,255,255,.6)}
 .follow{background:${T.pop};font-weight:700;font-size:64px;letter-spacing:6px;padding:18px 70px;border-radius:80px;box-shadow:0 0 50px rgba(255,46,147,.7)}
-</style></head><body>
+body.clip,html.clip{background:transparent}
+body.clip #bg,body.clip .blob,body.clip #grid{display:none}
+#shade{display:none}
+body.clip #shade{display:block;position:absolute;left:0;right:0;top:0;height:1060px;background:linear-gradient(180deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.66) 78%,rgba(0,0,0,0) 100%)}
+body.clip #brand{top:110px}
+body.clip .scene{top:200px;height:780px;gap:18px}
+body.clip .kicker{font-size:38px}
+body.clip .badge{width:130px;height:130px;font-size:88px;line-height:136px}
+body.clip .label{font-size:66px}
+body.clip .head{font-size:112px}
+body.clip .big{font-size:104px}
+body.clip .card{width:820px;padding:20px 36px;font-size:42px}
+body.clip .card b{font-size:56px}
+body.clip .sub{font-size:48px}
+body.clip .note{font-size:32px}
+body.clip .follow{font-size:52px;padding:14px 56px}
+</style></head><body${spec.clip ? ' class="clip"' : ''}>
+<div id="shade"></div>
 <div id="bg"></div><div class="blob" id="b1"></div><div class="blob" id="b2"></div><div class="blob" id="b3"></div><div id="grid"></div>
 <div id="brand"><i></i>${esc(spec.brand || "GTA STUFF GUY")}</div>
 ${spec.scenes.map(sceneHTML).join('\n')}
@@ -124,7 +144,26 @@ function render(t){
 window.render=render;
 </script></body></html>`;
 
+// Gameplay look: the clip, looped from clip_start. A landscape clip is cropped to 1080x760 (about 80% of a 16:9
+// frame) at y=990 over a blurred copy of itself; a vertical clip fills the frame.
+const CLIP = spec.clip ? require('path').resolve(spec.clip) : null;
+const CLIP_START = Number(spec.clip_start || 0);
+let BASE_VF = null;
+if (CLIP && fs.existsSync(CLIP)) {
+  const [cw, ch] = require('child_process').execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0',
+    '-show_entries', 'stream=width,height', '-of', 'csv=p=0', CLIP]).toString().trim().split(',').map(Number);
+  const cover = 'scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920';
+  BASE_VF = ch > cw ? `[0:v]fps=${FPS},${cover}[base]`
+    : `[0:v]fps=${FPS},split[a][b];[a]${cover},boxblur=30:2,eq=brightness=-0.18[bg];` +
+      `[b]scale=-2:760,crop=1080:760[fg];[bg][fg]overlay=0:990[base]`;
+}
+function ffmpeg(args) {
+  return new Promise((r, j) => { const p = spawn('ffmpeg', args, { stdio: ['ignore', 'inherit', 'inherit'] });
+    p.on('close', (c) => (c === 0 ? r() : j(new Error('ffmpeg ' + c)))); });
+}
+
 (async () => {
+  if (CLIP && !fs.existsSync(CLIP)) throw new Error('clip not found: ' + CLIP);
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: W, height: H } });
   await page.setContent(html);
@@ -134,7 +173,15 @@ window.render=render;
     for (let i = 0; i < spec.scenes.length; i++) {
       for (const [tag, t] of [['mid', starts[i] + Math.min(0.6, spec.scenes[i].dur / 2)], ['end', starts[i] + spec.scenes[i].dur - 0.25]]) {
         await page.evaluate((t) => render(t), t);
-        await page.screenshot({ path: `${stillsDir}/s${i + 1}_${tag}.png` });
+        const shot = `${stillsDir}/s${i + 1}_${tag}.png`;
+        await page.screenshot({ path: shot, omitBackground: !!CLIP });
+        if (CLIP) {
+          const top = shot + '.top.png';
+          fs.renameSync(shot, top);
+          await ffmpeg(['-y', '-v', 'error', '-stream_loop', '-1', '-ss', String(CLIP_START + t), '-i', CLIP, '-i', top,
+            '-filter_complex', BASE_VF + ';[base][1:v]overlay=0:0[v]', '-map', '[v]', '-frames:v', '1', shot]);
+          fs.unlinkSync(top);
+        }
       }
     }
     console.log('stills in', stillsDir);
@@ -142,12 +189,17 @@ window.render=render;
     return;
   }
   const n = Math.round(TOTAL * FPS);
-  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
+  const input = CLIP
+    ? ['-stream_loop', '-1', '-ss', String(CLIP_START), '-i', CLIP, '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-',
+       '-filter_complex', BASE_VF + ';[base][1:v]overlay=0:0:format=auto[v]', '-map', '[v]', '-t', TOTAL.toFixed(3), '-an']
+    : ['-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-'];
+  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', ...input,
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', outPath],
     { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let k = 0; k < n; k++) {
     await page.evaluate((t) => render(t), k / FPS);
-    const buf = await page.screenshot({ type: 'jpeg', quality: 92 });
+    const buf = CLIP ? await page.screenshot({ type: 'png', omitBackground: true })
+                     : await page.screenshot({ type: 'jpeg', quality: 92 });
     if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
   }
   ff.stdin.end();

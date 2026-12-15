@@ -38,6 +38,15 @@ Never spend credits that aren't in the plan without his yes.
 
 One Short a week for A Cause for Common Sense, in the stick-figure explainer style. Always a man and a woman on screen (Johnathan, Dec 9): Common Sense (he, Kokoro am_michael) explains, Reality Check (she, Kokoro af_heart) reacts, jokes and asks the sharp question. Same gate: Johnathan says yes in the Claude app to the draft he has seen. On its day GTA Stuff Guy posts 2 (vidIQ's free plan allows 3 uploads a day). The renderer is in `stick/` (see `stick/README.md`); the first sample is `stick/reels/cs01_mars_units`. Until Johnathan approves the look, skip this step on daily runs. Dec 10: he said the 3D look isn't ready yet; the plan to get there is `school/README.md` track 2 (Blender). After that: fact-check the story against two sources, write `script.json` and `shots.js`, run `python3 stick/make.py stick/reels/NAME`, review stills, then upload `out/NAME.mp4` and draft it for channel UCSaDrg4MJ81wmRueNemmx2Q (connected in vidIQ, can publish). YouTube's AI disclosure stays off and the fictional-characters line stays in the description (Johnathan, Nov 15).
 
+## Gameplay look (G, built Dec 15)
+
+When Johnathan sends his own gameplay clips (the format change in `CONTENT_PLAN.md`):
+- Upload each clip to vidIQ with `vidiq_video_upload` and note its uploadId, date, length and what happens in it in `clips.md`. The vidIQ library is where clips are kept. Don't commit raw clips to the repo, it's already 300 MB.
+- On build days, call `vidiq_video_upload` with the uploadId for a fresh `videoUrl` and download it to `work/clips/NAME.mp4`.
+- In the spec, add `"clip": "work/clips/NAME.mp4"` and, if needed, `"clip_start": seconds` to the motion spec. The clip plays in the lower half (a landscape clip is cropped to 1080x760 over a blurred copy; a vertical one fills the frame). The cards sit in a dark band on top. The clip's own audio is dropped because in-game radio music draws copyright claims.
+- Gameplay only: never a cutscene, never anyone else's footage. The voice and cards are our commentary.
+- Pick a topic his clip actually shows. Location secrets in `topics.md` under "needs gameplay" open up with this look.
+
 ## 1. Pick topics
 
 **Niche (Johnathan, Nov 21):** money, secrets, missable things, warnings and how-to-unlock tips, the things players look up while they play. Our own data agrees: Shorts about the viewer's own game, console or purchase did 500 to 1,300 views; news did under 100. No more news Shorts.
