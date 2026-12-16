@@ -120,7 +120,7 @@ def publish_at(date, slot):
 def mix(base, voice_wav, music, total, out):
     fade = max(0.0, total - 0.8)
     fc = ("[1:a]aformat=sample_rates=48000:channel_layouts=stereo,apad,atrim=0:{T},asplit=2[vo][sc];"
-          "[2:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=0.5,atrim=0:{T},"
+          "[2:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=0.18,atrim=0:{T},"
           "afade=t=out:st={F}:d=0.8[mu];"
           "[mu][sc]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[mud];"
           "[vo][mud]amix=inputs=2:duration=first:normalize=0,"

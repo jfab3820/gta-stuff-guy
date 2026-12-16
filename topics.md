@@ -67,6 +67,12 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Thursday Dec 17 (facts checked Dec 16; Kokoro voice; 1 a day; no outliers run)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 81 Raul's 1922 | Raul's planning room in Stockyard (the heist base) has a small upstairs office; a white folding table there holds Raul's 1922 pistol and his sunglasses side by side; the 1922 is a unique heavy pistol that uses normal pistol ammo | Metaforge, LibertyCity.net, MeowDB | drafted. Cut: when it becomes available (one guide ties the Meet Raul card to Chapter 4, which clashes with Raul's compound appearing in Chapter 3 guides), whether it's missable (no source), "no map marker" (one source) |
+
 ## Monday Dec 14 (facts checked Dec 13; Kokoro voice; Sunday numbers read, 10 credits)
 
 | Short | Claims | Sources | Status |

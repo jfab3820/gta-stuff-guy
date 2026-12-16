@@ -2,6 +2,11 @@
 
 Newest first. Each entry: who, the question, what we learned (with sources), and what changed.
 
+### Dec 16, craft lesson 4: sound
+- Question: how loud should the music be under the voice? Learned: no official YouTube number. Guides agree the voice comes first, the music sits clearly underneath, and sound effects go in between. Suggested gaps run from about 15 dB to 18 to 24 dB under the voice while someone talks ([ShortsFast](https://shortsfast.com/blog/mix-background-music-under-narration-without-masking-speech/), [OverseerOS](https://www.overseeros.com/blog/background-music-volume-under-voiceover), [FluxNote](https://fluxnote.io/guides/faceless-shorts-music-selection-guide-2026), [CapCut](https://www.capcut.com/create/audio-ducking-for-clear-dialogue-in-video)). Treat these as rules of thumb.
+- Our own measurement: on Short 79 the ducked music came out at -23.7 LUFS against a voice at -23.2. The music was as loud as the voice.
+- Change made: music in `batch.py` cut from 0.5 to 0.18. The ducked bed is now about 9 dB under the voice overall, and more under while he talks. Short 81 is the first with it. Compare its average view % with 78 to 80 at the next Sunday read.
+
 ### Dec 13, our own numbers (Sunday read, 10 credits; 135 left)
 - Daily views ran about 460 to 1,680 a day from Nov 16 to Dec 4, then fell: 228 (Dec 5), 208, 79, 106, 97, 71 (Dec 10). That is about 85% down. About 9 subscribers gained in the month.
 - Top 3 by views (Nov 15 to Dec 12): Short 4 "3 things to do first" 1,144; Short 6 "box copies have no disc" 1,093; Short 9 "Ultimate Edition" 819 (plus an unmatched video at 1,305).
