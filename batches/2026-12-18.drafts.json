@@ -1,0 +1,10 @@
+{
+ "short82_speed_limiter": {
+  "postId": "8b9c4f42-4b49-4aef-9605-fb02bc66adc3",
+  "revision": "c8f1a641",
+  "publicationId": "03d61c7d-c469-4001-b284-c38859e085f8",
+  "uploadId": "83759729-697c-4502-9553-f2a76318ce59",
+  "publishAt": "2026-12-18T16:30:00-06:00",
+  "note": "YouTube refuses < or > in descriptions; the menu path uses commas"
+ }
+}
