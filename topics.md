@@ -71,13 +71,13 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 
 | Short | Claims | Sources | Status |
 | --- | --- | --- | --- |
-| 82 Speed limiter | PS5 only: the Adaptive Speed Limiter makes R2 stiffen near the speed limit; pressing past the resistance speeds you up again; turn it off in Pause > Settings > Controller > DualSense Wireless Controller Features; Xbox controllers have no adaptive triggers | Notebookcheck, allthings.how, AltChar, dtgre, twistedvoxel | drafted Dec 17 for Fri Dec 18 4:30 PM. Cut: "on by default" (most guides say yes, TPose Gaming says off), "stuck at 20 MPH" (player reports only) |
+| 82 Speed limiter | PS5 only: the Adaptive Speed Limiter makes R2 stiffen near the speed limit; pressing past the resistance speeds you up again; turn it off in Pause > Settings > Controller > DualSense Wireless Controller Features; Xbox controllers have no adaptive triggers | Notebookcheck, allthings.how, AltChar, dtgre, twistedvoxel | posted (ZxVqsGhe7ts, scheduled Fri Dec 18 4:30 PM). Cut: "on by default" (most guides say yes, TPose Gaming says off), "stuck at 20 MPH" (player reports only) |
 
 ## Thursday Dec 17 (facts checked Dec 16; Kokoro voice; 1 a day; no outliers run)
 
 | Short | Claims | Sources | Status |
 | --- | --- | --- | --- |
-| 81 Raul's 1922 | Raul's planning room in Stockyard (the heist base) has a small upstairs office; a white folding table there holds Raul's 1922 pistol and his sunglasses side by side; the 1922 is a unique heavy pistol that uses normal pistol ammo | Metaforge, LibertyCity.net, MeowDB | approved Dec 16, then held for a recut (Atlas, Dec 16): "Take both on your first visit" and "Most players miss it" had no source. Recut 81b drops all timing claims. Atlas's "still there after the story" line not used: MetaForge says yes, LibertyCity says the spot is only active at one point in the story. Description says guides differ. Cut: when it becomes available (one guide ties the Meet Raul card to Chapter 4, which clashes with Raul's compound appearing in Chapter 3 guides), whether it's missable (no source), "no map marker" (one source) |
+| 81 Raul's 1922 | Raul's planning room in Stockyard (the heist base) has a small upstairs office; a white folding table there holds Raul's 1922 pistol and his sunglasses side by side; the 1922 is a unique heavy pistol that uses normal pistol ammo | Metaforge, LibertyCity.net, MeowDB | posted as 81b (Li93WWY8LVA, Dec 17 4:30 PM); original 81 held Dec 17 on Johnathan's word. Approved Dec 16, then held for a recut (Atlas, Dec 16): "Take both on your first visit" and "Most players miss it" had no source. Recut 81b drops all timing claims. Atlas's "still there after the story" line not used: MetaForge says yes, LibertyCity says the spot is only active at one point in the story. Description says guides differ. Cut: when it becomes available (one guide ties the Meet Raul card to Chapter 4, which clashes with Raul's compound appearing in Chapter 3 guides), whether it's missable (no source), "no map marker" (one source) |
 
 ## Monday Dec 14 (facts checked Dec 13; Kokoro voice; Sunday numbers read, 10 credits)
 
