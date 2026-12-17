@@ -1,0 +1,84 @@
+{
+ "title": "short81b_raul_1922",
+ "renderer": "motion",
+ "theme": "sunset",
+ "voice": {
+  "lines": [
+   {
+    "text": "Raul keeps a unique pistol in GTA 6. Here's where to find it."
+   },
+   {
+    "text": "Go to his planning room in Stockyard, the heist base."
+   },
+   {
+    "text": "Head upstairs to the small office."
+   },
+   {
+    "text": "On a white table: his nineteen twenty-two pistol and sunglasses."
+   },
+   {
+    "text": "It's a unique heavy pistol, and it uses normal pistol ammo."
+   },
+   {
+    "text": "Did you grab both? Follow for more GTA secrets."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "GTA 6 SECRET",
+   "text": [
+    "RAUL'S",
+    "*SECRET GUN*"
+   ],
+   "sub": "Here's where to find it",
+   "instant": true
+  },
+  {
+   "kind": "item",
+   "badge": "1",
+   "label": "GO TO",
+   "big": "*STOCKYARD*",
+   "sub": "Raul's heist base"
+  },
+  {
+   "kind": "item",
+   "badge": "2",
+   "label": "HEAD UPSTAIRS",
+   "big": "*THE OFFICE*",
+   "sub": "The small one"
+  },
+  {
+   "kind": "item",
+   "badge": "3",
+   "label": "ON THE TABLE",
+   "cards": [
+    [
+     "PISTOL",
+     "RAUL'S 1922",
+     true
+    ],
+    [
+     "BONUS",
+     "SUNGLASSES"
+    ]
+   ]
+  },
+  {
+   "kind": "item",
+   "label": "THE GUN",
+   "big": "*UNIQUE*",
+   "sub": "Uses normal pistol ammo",
+   "note": "Source: Metaforge, LibertyCity, MeowDB"
+  },
+  {
+   "kind": "cta",
+   "text": [
+    "TAKE THEM",
+    "*BOTH*"
+   ],
+   "sub": "Grab both? Follow for more"
+  }
+ ]
+}
