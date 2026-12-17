@@ -1,0 +1,23 @@
+{
+ "title": "short82_speed_limiter",
+ "renderer": "motion",
+ "theme": "ocean",
+ "voice": {
+  "lines": [
+   {"text": "Gas trigger going stiff in GTA 6 on PS5? It's not broken."},
+   {"text": "It's the Adaptive Speed Limiter. R2 pushes back near the speed limit."},
+   {"text": "Push past the stiff point and you speed up again."},
+   {"text": "To turn it off: pause, Settings, Controller."},
+   {"text": "Under DualSense features, set the speed limiter to Off."},
+   {"text": "Keeping it on or off? Follow for more GTA tips."}
+  ]
+ },
+ "scenes": [
+  {"kind": "title", "kicker": "GTA 6 PS5 TIP", "text": ["TRIGGER", "*STIFF?*"], "sub": "It's not broken", "instant": true},
+  {"kind": "item", "badge": "1", "label": "ADAPTIVE SPEED LIMITER", "big": "*R2*", "sub": "Pushes back near the limit"},
+  {"kind": "item", "badge": "2", "label": "NEED SPEED?", "big": "*PUSH PAST*", "sub": "Through the stiff point"},
+  {"kind": "item", "badge": "3", "label": "TO TURN IT OFF", "cards": [["STEP 1", "PAUSE"], ["STEP 2", "SETTINGS"], ["STEP 3", "CONTROLLER", true]]},
+  {"kind": "item", "badge": "4", "label": "DUALSENSE FEATURES", "big": "*OFF*", "sub": "Adaptive Speed Limiter", "note": "Source: Notebookcheck, allthings.how, AltChar, dtgre"},
+  {"kind": "cta", "text": ["ON OR", "*OFF?*"], "sub": "Tell me. Follow for more"}
+ ]
+}

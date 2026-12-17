@@ -59,3 +59,8 @@ Newest first. Each entry: who, the question, what we learned (with sources), and
 - Learned: the same building blocks make a second character if the differences are in proportions and silhouette (hair shape, eye size, shoulder width), not just colors. Raising the eyelid cut point is what made both faces look awake. The lid had been covering the top of the iris.
 - Changed: `host.py` has `hair_bob`, lashes, earrings and per-host options; `RC` is Reality Check's palette and shape. `still.py` takes CS or RC. Homework: `3d/2026-12-12_lineup.jpg`.
 - Next 3D lesson: 5, the face rig (mouth shapes, blink, brows). Next craft lesson: 3 (captions).
+
+### Dec 17, craft lesson 5: titles
+- Question: what makes a Shorts title get tapped? Learned: no Shorts-specific consensus. A 2026 study of 18,000 channels found 30 to 50 characters did best, and very short titles won in Gaming ([AIR Media Tech](https://air.io/en/audience-growth/how-to-write-a-youtube-title-that-gets-clicked-research-across-11-niches)). For informational Shorts, a direct, specific promise beats a vague hook, and Shorts titles also show in search, so they must work for searchers ([vidIQ](https://vidiq.com/blog/post/youtube-shorts-titles/), [vidIQ algorithm](https://vidiq.com/blog/post/youtube-shorts-algorithm/)). Misleading titles break YouTube's metadata policy.
+- Change made: titles stay 30 to 50 characters, name the exact problem the viewer has, and never promise more than the video shows ("most players miss" is out unless a source says so). Short 82: "GTA 6, why your PS5 trigger gets stiff" (38), with the searched phrase "speed limiter" in tags and the description's first line.
+- Check at the Sunday read: compare 82+ titles with earlier ones. Next craft lesson: 6 (endings).

@@ -1,0 +1,31 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "model": "Kokoro-82M v1.0 (Apache 2.0)",
+ "lines": [
+  {
+   "text": "Gas trigger going stiff in GTA 6 on PS5? It's not broken.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/ccd763f0564a9469.wav"
+  },
+  {
+   "text": "It's the Adaptive Speed Limiter. R2 pushes back near the speed limit.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/6a535a16ce2b8266.wav"
+  },
+  {
+   "text": "Push past the stiff point and you speed up again.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/9b2dee70e4ba7394.wav"
+  },
+  {
+   "text": "To turn it off: pause, Settings, Controller.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/6b89735676a60805.wav"
+  },
+  {
+   "text": "Under DualSense features, set the speed limiter to Off.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/d873e5cf70cdb72d.wav"
+  },
+  {
+   "text": "Keeping it on or off? Follow for more GTA tips.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/b7ad70dc7aaf2405.wav"
+  }
+ ]
+}

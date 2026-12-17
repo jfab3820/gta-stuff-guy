@@ -67,6 +67,12 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Friday Dec 18 (facts checked Dec 17; Kokoro voice; 1 a day; no outliers run, credits low)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 82 Speed limiter | PS5 only: the Adaptive Speed Limiter makes R2 stiffen near the speed limit; pressing past the resistance speeds you up again; turn it off in Pause > Settings > Controller > DualSense Wireless Controller Features; Xbox controllers have no adaptive triggers | Notebookcheck, allthings.how, AltChar, dtgre, twistedvoxel | drafted Dec 17 for Fri Dec 18 4:30 PM. Cut: "on by default" (most guides say yes, TPose Gaming says off), "stuck at 20 MPH" (player reports only) |
+
 ## Thursday Dec 17 (facts checked Dec 16; Kokoro voice; 1 a day; no outliers run)
 
 | Short | Claims | Sources | Status |
