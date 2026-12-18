@@ -1,9 +1,11 @@
 {
  "short83_boat_cruise": {
   "postId": "157ee7b5-8b9d-48be-afd9-e68dbdf2a001",
-  "revision": "60c1ab8b",
+  "revision": "28a86fdb",
   "publicationId": "45e3d430-969c-4966-9a56-0aa59ada8096",
   "uploadId": "9bf462ea-74b8-484f-b330-4744d128f371",
-  "publishAt": "2026-12-19T16:30:00-06:00"
+  "publishAt": "2026-12-19T16:30:00-06:00",
+  "youtube": "yK__FZ9Fb-k",
+  "status": "approved Dec 18, published to schedule"
  }
 }

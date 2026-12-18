@@ -71,7 +71,7 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 
 | Short | Claims | Sources | Status |
 | --- | --- | --- | --- |
-| 83 Boat cruise | At a boat's wheel, double-tap Triangle (PS5) or Y (Xbox) to leave the helm while the boat keeps moving on its course (an in-game loading-screen tip and Help page, per allthings.how); you can walk around while it moves | allthings.how, GamerBlurb, Playday, KeenGamer | drafted Dec 18 for Sat Dec 19 4:30 PM. Cut: "won't steer around obstacles" (GamerBlurb only), how to take the wheel back (only in an anchor guide) |
+| 83 Boat cruise | At a boat's wheel, double-tap Triangle (PS5) or Y (Xbox) to leave the helm while the boat keeps moving on its course (an in-game loading-screen tip and Help page, per allthings.how); you can walk around while it moves | allthings.how, GamerBlurb, Playday, KeenGamer | posted (yK__FZ9Fb-k, scheduled Sat Dec 19 4:30 PM). Cut: "won't steer around obstacles" (GamerBlurb only), how to take the wheel back (only in an anchor guide) |
 
 ## Friday Dec 18 (facts checked Dec 17; Kokoro voice; 1 a day; no outliers run, credits low)
 
