@@ -67,6 +67,12 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Saturday Dec 19 (facts checked Dec 18; Kokoro voice; 1 a day; no outliers run, credits low)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 83 Boat cruise | At a boat's wheel, double-tap Triangle (PS5) or Y (Xbox) to leave the helm while the boat keeps moving on its course (an in-game loading-screen tip and Help page, per allthings.how); you can walk around while it moves | allthings.how, GamerBlurb, Playday, KeenGamer | drafted Dec 18 for Sat Dec 19 4:30 PM. Cut: "won't steer around obstacles" (GamerBlurb only), how to take the wheel back (only in an anchor guide) |
+
 ## Friday Dec 18 (facts checked Dec 17; Kokoro voice; 1 a day; no outliers run, credits low)
 
 | Short | Claims | Sources | Status |

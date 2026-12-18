@@ -1,0 +1,31 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "model": "Kokoro-82M v1.0 (Apache 2.0)",
+ "lines": [
+  {
+   "text": "In GTA 6, you can let go of your boat's wheel and keep cruising.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/102b386aa5a278fb.wav"
+  },
+  {
+   "text": "At the wheel, double-tap Triangle, or Y on Xbox.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/6d97fea5a6f04b07.wav"
+  },
+  {
+   "text": "You step away, and the boat keeps moving.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/4a672ac46a7bd33e.wav"
+  },
+  {
+   "text": "It holds its course, so point it at open water first.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/b856422d74ada206.wav"
+  },
+  {
+   "text": "Then walk around and enjoy the ride.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/392e88b841cba50e.wav"
+  },
+  {
+   "text": "Where are you cruising first? Follow for more GTA tricks.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/a5199e662db403e3.wav"
+  }
+ ]
+}

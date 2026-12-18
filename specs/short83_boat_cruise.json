@@ -1,0 +1,23 @@
+{
+ "title": "short83_boat_cruise",
+ "renderer": "motion",
+ "theme": "neon",
+ "voice": {
+  "lines": [
+   {"text": "In GTA 6, you can let go of your boat's wheel and keep cruising."},
+   {"text": "At the wheel, double-tap Triangle, or Y on Xbox."},
+   {"text": "You step away, and the boat keeps moving."},
+   {"text": "It holds its course, so point it at open water first."},
+   {"text": "Then walk around and enjoy the ride."},
+   {"text": "Where are you cruising first? Follow for more GTA tricks."}
+  ]
+ },
+ "scenes": [
+  {"kind": "title", "kicker": "GTA 6 BOAT TRICK", "text": ["LET GO OF", "*THE WHEEL*"], "sub": "Your boat keeps going", "instant": true},
+  {"kind": "item", "badge": "1", "label": "AT THE WHEEL, DOUBLE-TAP", "cards": [["PS5", "TRIANGLE", true], ["XBOX", "Y"]]},
+  {"kind": "item", "badge": "2", "label": "YOU STEP AWAY", "big": "*CRUISING*", "sub": "The boat keeps moving"},
+  {"kind": "item", "badge": "3", "label": "HOLDS ITS COURSE", "big": "*AIM FIRST*", "sub": "Point it at open water"},
+  {"kind": "item", "badge": "4", "label": "NOW YOU'RE FREE", "big": "*WALK*", "sub": "Enjoy the ride", "note": "Source: allthings.how (in-game tip), GamerBlurb, Playday, KeenGamer"},
+  {"kind": "cta", "text": ["WHERE TO", "*FIRST?*"], "sub": "Follow for more GTA tricks"}
+ ]
+}
