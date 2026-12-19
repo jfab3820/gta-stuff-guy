@@ -1,0 +1,10 @@
+{
+ "short84_reset_car": {
+  "postId": "8459e511-19c4-4cb0-b7b3-6e5136064c37",
+  "revision": "3eed758e",
+  "publicationId": "3502f8f6-2a06-4350-b3f9-dc0f0c6d6c5c",
+  "uploadId": "df04c8ce-ed37-49c3-8482-341106ab1108",
+  "publishAt": "2026-12-20T16:30:00-06:00",
+  "note": "vidIQ draft response now mentions YouTube's altered/synthetic content answer; containsSyntheticMedia is absent (not settable with our draft tool), same as all earlier Shorts"
+ }
+}
