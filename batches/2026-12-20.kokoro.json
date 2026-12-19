@@ -1,0 +1,31 @@
+{
+ "voice": "am_michael",
+ "speed": 1.02,
+ "model": "Kokoro-82M v1.0 (Apache 2.0)",
+ "lines": [
+  {
+   "text": "Car stuck in GTA 6? There's a reset button.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/071e97ec0fb05cec.wav"
+  },
+  {
+   "text": "Look for Reset in the bottom right corner of the screen.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/2d67991e43a0bd5a.wav"
+  },
+  {
+   "text": "On PS5, hold the touch pad. On Xbox, hold View.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/79075cdfcfc5f0e3.wav"
+  },
+  {
+   "text": "Hold it, don't tap. A tap just opens the map.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/f950325dd5cd5b9c.wav"
+  },
+  {
+   "text": "When the screen fades, your car moves to an open spot nearby.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/426d0657db0d3388.wav"
+  },
+  {
+   "text": "Where did you get stuck? Follow for more GTA fixes.",
+   "audioUrl": "file:///home/user/gta-stuff-guy/work/kokoro/9a02ba32d7498c45.wav"
+  }
+ ]
+}

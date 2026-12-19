@@ -67,6 +67,12 @@ Dropped Nov 25 (sources thin or conflicting): hunting money, buying businesses, 
 | 36 How long | Rob Nelson's playthrough about 80 hours, with optional missions; 100% well past 100 hours per guides | TechRadar, GamesRadar, Vice; Beebom, Gameriv | posted |
 | 37 Outfits | Safehouse wardrobe holds bought outfits; some clothing stores and gyms; outfits can be saved to your car | VGC, Gfinity, allthings.how | posted. Cut: exact car outfit count (sources disagree) |
 
+## Sunday Dec 20 (facts checked Dec 19; Kokoro voice at 1.02; 1 a day; no outliers run, credits low)
+
+| Short | Claims | Sources | Status |
+| --- | --- | --- | --- |
+| 84 Reset car | When a vehicle is stuck, RESET shows in the bottom right with a ringed touch pad icon; hold the touch pad (PS5) or View (Xbox; VGC calls it Back, the same button) until the screen fades; the vehicle moves to a nearby open spot; a quick tap opens the map instead | allthings.how, xboxplay, GamerTweak, VGC | drafted Dec 19 for Sun Dec 20 4:30 PM. Cut: "about 2.5 seconds" and "your mission keeps going" (one guide each) |
+
 ## Saturday Dec 19 (facts checked Dec 18; Kokoro voice; 1 a day; no outliers run, credits low)
 
 | Short | Claims | Sources | Status |

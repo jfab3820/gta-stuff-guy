@@ -1,0 +1,23 @@
+{
+ "title": "short84_reset_car",
+ "renderer": "motion",
+ "theme": "ember",
+ "voice": {
+  "lines": [
+   {"text": "Car stuck in GTA 6? There's a reset button."},
+   {"text": "Look for Reset in the bottom right corner of the screen."},
+   {"text": "On PS5, hold the touch pad. On Xbox, hold View."},
+   {"text": "Hold it, don't tap. A tap just opens the map."},
+   {"text": "When the screen fades, your car moves to an open spot nearby."},
+   {"text": "Where did you get stuck? Follow for more GTA fixes."}
+  ]
+ },
+ "scenes": [
+  {"kind": "title", "kicker": "GTA 6 FIX", "text": ["CAR", "*STUCK?*"], "sub": "There's a reset button", "instant": true},
+  {"kind": "item", "badge": "1", "label": "LOOK BOTTOM RIGHT", "big": "*RESET*", "sub": "It shows when you're stuck"},
+  {"kind": "item", "badge": "2", "label": "HOLD THIS BUTTON", "cards": [["PS5", "TOUCH PAD", true], ["XBOX", "VIEW"]]},
+  {"kind": "item", "badge": "3", "label": "DON'T TAP IT", "big": "*HOLD*", "sub": "A tap opens the map"},
+  {"kind": "item", "badge": "4", "label": "SCREEN FADES", "big": "*UNSTUCK*", "sub": "Moved to an open spot nearby", "note": "Source: allthings.how, xboxplay, GamerTweak, VGC"},
+  {"kind": "cta", "text": ["STUCK", "*WHERE?*"], "sub": "Follow for more GTA fixes"}
+ ]
+}

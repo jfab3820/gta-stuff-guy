@@ -95,6 +95,7 @@ python3 kokoro_voice.py batches/DATE.json           # voice am_michael, speed 1.
 python3 batch.py build batches/DATE.json batches/DATE.kokoro.json --stills   # look at the stills
 python3 batch.py build batches/DATE.json batches/DATE.kokoro.json            # final videos + report
 ```
+- Pace (craft lesson 7, Dec 19): aim for 150 to 170 words a minute. After the voice step, add up the line lengths; if it's over 170, re-run with a lower speed (`python3 kokoro_voice.py batches/DATE.json am_michael 1.02`).
 - Kokoro spells out words it doesn't know letter by letter (WAiNK came out "W A I N K"). Keep app and brand names on screen and say a plain word in the voice line ("the scanner app on your phone"). To check a line: `python3 -c "from kokoro_onnx import Kokoro; k=Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin'); print(k.tokenizer.phonemize('LINE','en-us'))"`.
 - vidIQ voice (Liam) is the old way and costs 28 credits a batch; use it only if Johnathan asks.
 - **Fallback, no voice (Dec 3):** if Kokoro fails, build with `none` in place of the voice file (`python3 batch.py build batches/DATE.json none`). Each scene then holds for a reading time and the Short is text and music only, so the on-screen text must tell the whole tip.
